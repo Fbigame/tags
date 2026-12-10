@@ -5,11 +5,11 @@
 ## 新增或更新标签
 
 1. 在 [`data/tags/`](data/tags/) 中按数字编号、引用名或原始枚举名查找。同一标签已有条目时，在原条目中补充。
-2. 为标签选择稳定的引用名。按[字段来源](docs/data-model.md#字段来源)填写 `enumName` 和 `description`。`appearInStaticData` 由工具生成，提交时无需手改。
+2. 为标签选择稳定的引用名。按[字段来源](docs/data-model.md#字段来源)填写 `enumName` 和 `description`。[标签生成脚本](README.md#从本地客户端生成标签)会为缺失条目生成 `appearInStaticData`。
 3. 在 Pull Request 中注明枚举声明所对应的游戏 build 和相关片段，并说明描述依据哪些线索推断得出。有可用的固定版本链接时附上链接。某个 build 或模式下出现的取值，只能证明在该场景中观察到了这个值。证据不足时，明确标记为推断或未知。
 
 ## 提交改动
 
 在 Pull Request 中列出受影响的标签编号，概述改动，有可用证据时附上链接。纠正条目时，说明证据修正了哪条原有结论。
 
-当前请按[条目结构规范](schema/tag.schema.json)和[数据模型](docs/data-model.md)检查改动。校验、构建和自动生成字段的工具尚待实现，计划将本地构建产物写入 `dist/`。
+当前请按[条目结构规范](schema/tag.schema.json)和[数据模型](docs/data-model.md)检查改动。校验与构建工具尚待实现，计划将本地构建产物写入 `dist/`。
