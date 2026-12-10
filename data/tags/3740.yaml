@@ -5,6 +5,7 @@ enumName: BACON_TRINKETS_ACTIVE
 value:
   type: unknown
 
-description: <TODO>
+description: "BACON_TRINKETS_ACTIVE 是酒馆战棋中控制饰品系统是否启用的布尔型 tag。"
 
 appearInStaticData: true
+firstSeenBuild: 205267

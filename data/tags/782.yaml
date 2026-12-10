@@ -3,8 +3,9 @@ slug: overridecardtextbuilder
 enumName: OVERRIDECARDTEXTBUILDER
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "用于覆盖text builder type"
 
 appearInStaticData: true
+firstSeenBuild: 20457

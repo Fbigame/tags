@@ -4,8 +4,9 @@ enumName: MARK_OF_EVIL
 # GAME_TAG aliases: EVILZUG
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 29933

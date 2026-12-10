@@ -5,6 +5,7 @@ enumName: EMOTECHARACTER
 value:
   type: unknown
 
-description: <TODO>
+description: "皮肤角色"
 
 appearInStaticData: true
+firstSeenBuild: 170824

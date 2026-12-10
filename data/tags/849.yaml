@@ -4,8 +4,9 @@ enumName: MAGNETIC
 # GAME_TAG aliases: MODULAR
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 25770

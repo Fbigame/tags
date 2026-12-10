@@ -3,8 +3,9 @@ slug: interactable-object-cost
 enumName: INTERACTABLE_OBJECT_COST
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 221175

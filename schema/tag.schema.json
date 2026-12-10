@@ -82,6 +82,7 @@
         "subsetId",
         "setId",
         "deckId",
+        "scenarioId",
         "tagId",
         "string",
         "localizedString",

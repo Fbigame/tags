@@ -5,6 +5,7 @@ enumName: ENCHANTMENT_BANNER_TEXT
 value:
   type: unknown
 
-description: <TODO>
+description: "ENCHANTMENT_BANNER_TEXT 为卡牌大图（BigCard）中的附魔横幅提供自定义文本。"
 
 appearInStaticData: true
+firstSeenBuild: 27845

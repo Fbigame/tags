@@ -2,8 +2,9 @@ id: 1910
 slug: tag-1910
 
 value:
-  type: unknown
+  type: scenarioId
 
-description: <TODO>
+description: "冒险大厅"
 
 appearInStaticData: true
+firstSeenBuild: 77662

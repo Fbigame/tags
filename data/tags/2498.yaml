@@ -3,8 +3,9 @@ slug: manathirst
 enumName: MANATHIRST
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 158725

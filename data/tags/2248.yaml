@@ -3,8 +3,9 @@ slug: colossal-limb
 enumName: COLOSSAL_LIMB
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 137436

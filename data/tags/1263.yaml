@@ -3,8 +3,9 @@ slug: empower
 enumName: EMPOWER
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 37060

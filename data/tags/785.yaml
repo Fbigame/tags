@@ -5,6 +5,7 @@ enumName: GHOSTLY
 value:
   type: unknown
 
-description: <TODO>
+description: "回响状态"
 
 appearInStaticData: true
+firstSeenBuild: 23966

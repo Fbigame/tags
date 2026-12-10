@@ -3,8 +3,9 @@ slug: coin-mana-gem
 enumName: COIN_MANA_GEM
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "硬币风格法力水晶"
 
 appearInStaticData: true
+firstSeenBuild: 30795

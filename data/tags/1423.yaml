@@ -3,8 +3,9 @@ slug: bacon-is-kel-thuzad
 enumName: BACON_IS_KEL_THUZAD
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 35747

@@ -3,8 +3,9 @@ slug: fabled
 enumName: FABLED
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 229984

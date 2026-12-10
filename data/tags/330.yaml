@@ -5,6 +5,7 @@ enumName: ENCHANTMENT_BIRTH_VISUAL
 value:
   type: unknown
 
-description: <TODO>
+description: "入场可见附加效果"
 
 appearInStaticData: true
+firstSeenBuild: 3140

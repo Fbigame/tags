@@ -3,8 +3,9 @@ slug: heropower-unlimited-uses
 enumName: HEROPOWER_UNLIMITED_USES
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "此 tag 控制英雄技能或游戏模式按钮是否可以被多次使用"
 
 appearInStaticData: true
+firstSeenBuild: 216423

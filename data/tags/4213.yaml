@@ -3,8 +3,9 @@ slug: suppress-immolate-visual-for-opponent
 enumName: SUPPRESS_IMMOLATE_VISUAL_FOR_OPPONENT
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "此 tag 控制 Immolate（献祭）视觉特效是否对对手显示"
 
 appearInStaticData: true
+firstSeenBuild: 219846

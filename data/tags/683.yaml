@@ -3,8 +3,9 @@ slug: hide-attack
 enumName: HIDE_ATTACK
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "3472只隐藏数值，683还会隐藏图标"
 
 appearInStaticData: true
+firstSeenBuild: 22611

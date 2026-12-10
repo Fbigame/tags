@@ -3,8 +3,9 @@ slug: galakrond-hero-card
 enumName: GALAKROND_HERO_CARD
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 37060

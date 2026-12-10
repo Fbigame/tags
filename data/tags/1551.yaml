@@ -3,8 +3,9 @@ slug: corrupted-card
 enumName: CORRUPTED_CARD
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 65614

@@ -3,8 +3,9 @@ slug: evil-glow
 enumName: EVIL_GLOW
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "曾经是诅咒牌在用。现在似乎是视效，但没找到代码"
 
 appearInStaticData: true
+firstSeenBuild: 8311

@@ -5,6 +5,7 @@ enumName: AFFECTED_BY_SPELL_POWER
 value:
   type: unknown
 
-description: <TODO>
+description: "受到法术伤害加成影响"
 
 appearInStaticData: true
+firstSeenBuild: 4217

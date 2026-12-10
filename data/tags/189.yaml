@@ -3,8 +3,9 @@ slug: windfury
 enumName: WINDFURY
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "曾经超级风怒绑定在这个tag上（tag189=3,但是现在已经没这么操作了）"
 
 appearInStaticData: true
+firstSeenBuild: 3140

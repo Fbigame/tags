@@ -3,8 +3,9 @@ slug: bacon-subset-all
 enumName: BACON_SUBSET_ALL
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: false
+firstSeenBuild: 239550

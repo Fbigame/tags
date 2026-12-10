@@ -3,8 +3,9 @@ slug: bacon-sell-value
 enumName: BACON_SELL_VALUE
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 49534

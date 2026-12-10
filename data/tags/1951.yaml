@@ -3,8 +3,9 @@ slug: spellpower-fel
 enumName: SPELLPOWER_FEL
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 77662

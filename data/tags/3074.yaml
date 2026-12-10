@@ -3,8 +3,9 @@ slug: forges-into
 enumName: FORGES_INTO
 
 value:
-  type: unknown
+  type: cardId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 181554

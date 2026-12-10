@@ -5,6 +5,7 @@ enumName: BACON_FREE_REFRESH_COUNT
 value:
   type: unknown
 
-description: <TODO>
+description: "免费刷新次数"
 
 appearInStaticData: true
+firstSeenBuild: 231720

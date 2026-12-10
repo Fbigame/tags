@@ -3,8 +3,9 @@ slug: disguised
 enumName: DISGUISED
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "可以使用在对战面板的任意一侧。"
 
 appearInStaticData: true
+firstSeenBuild: 245258

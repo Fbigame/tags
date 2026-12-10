@@ -2,8 +2,9 @@ id: 3059
 slug: tag-3059
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 183876

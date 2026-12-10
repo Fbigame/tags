@@ -2,8 +2,9 @@ id: 3444
 slug: tag-3444
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 195635

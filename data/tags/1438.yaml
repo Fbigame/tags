@@ -5,6 +5,7 @@ enumName: GAME_MODE_BUTTON_SLOT
 value:
   type: unknown
 
-description: <TODO>
+description: "GAME_MODE_BUTTON_SLOT 是一个枚举型 tag，指定一张 GAME_MODE_BUTTON 类型的卡牌应该放置在哪个 UI 槽位。"
 
 appearInStaticData: true
+firstSeenBuild: 35747

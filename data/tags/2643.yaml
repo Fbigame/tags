@@ -2,8 +2,9 @@ id: 2643
 slug: tag-2643
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "目标值公式中的种族系数，仅在对应种族被禁用时启动。任务牌与奖励牌各自独立计算。完整公式见 tag 2642。"
 
 appearInStaticData: true
+firstSeenBuild: 148211

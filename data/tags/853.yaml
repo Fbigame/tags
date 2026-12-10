@@ -2,8 +2,9 @@ id: 853
 slug: tag-853
 
 value:
-  type: unknown
+  type: cardId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 25770

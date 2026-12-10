@@ -3,8 +3,9 @@ slug: deck-list-sort-order
 enumName: DECK_LIST_SORT_ORDER
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "默认值int.MaxValue"
 
 appearInStaticData: true
+firstSeenBuild: 27845

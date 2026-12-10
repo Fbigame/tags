@@ -2,8 +2,9 @@ id: 4393
 slug: tag-4393
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "共犯"
 
 appearInStaticData: true
+firstSeenBuild: 228587

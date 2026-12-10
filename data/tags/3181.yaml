@@ -4,6 +4,7 @@ slug: tag-3181
 value:
   type: unknown
 
-description: <TODO>
+description: "酒馆塑造法术相关booltag"
 
 appearInStaticData: true
+firstSeenBuild: 183876

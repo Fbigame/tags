@@ -5,6 +5,7 @@ enumName: PUZZLE_TYPE
 value:
   type: unknown
 
-description: <TODO>
+description: "谜题类型"
 
 appearInStaticData: true
+firstSeenBuild: 25770

@@ -2,8 +2,9 @@ id: 3190
 slug: tag-3190
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "英雄在选人阶段的刷出权重，值越大出现概率越高。常见值: 100(默认), 50(低), 25(最低)"
 
 appearInStaticData: true
+firstSeenBuild: 187190

@@ -1,0 +1,9 @@
+id: 4858
+slug: can-target-self
+enumName: CAN_TARGET_SELF
+
+value:
+  type: unknown
+
+description: <TODO>
+firstSeenBuild: 248348

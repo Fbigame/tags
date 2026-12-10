@@ -4,6 +4,7 @@ slug: tag-480
 value:
   type: unknown
 
-description: <TODO>
+description: "MULTI_CLASS_GROUP多职业分组"
 
 appearInStaticData: true
+firstSeenBuild: 15590

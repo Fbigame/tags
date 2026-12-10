@@ -3,8 +3,9 @@ slug: mini
 enumName: MINI
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "微缩后的1/1"
 
 appearInStaticData: true
+firstSeenBuild: 195635

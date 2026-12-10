@@ -2,8 +2,9 @@ id: 2266
 slug: tag-2266
 
 value:
-  type: unknown
+  type: subsetId
 
-description: <TODO>
+description: "对决可选宝藏"
 
 appearInStaticData: true
+firstSeenBuild: 124497

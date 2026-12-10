@@ -4,6 +4,7 @@ slug: tag-349
 value:
   type: unknown
 
-description: <TODO>
+description: "ImmuneToSpellpower不受法术伤害影响"
 
 appearInStaticData: true
+firstSeenBuild: 3140

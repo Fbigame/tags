@@ -2,8 +2,9 @@ id: 1735
 slug: tag-1735
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 68600

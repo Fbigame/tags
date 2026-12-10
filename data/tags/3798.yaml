@@ -4,6 +4,7 @@ slug: tag-3798
 value:
   type: unknown
 
-description: <TODO>
+description: "酒馆复生保留最大攻击力"
 
 appearInStaticData: true
+firstSeenBuild: 205267

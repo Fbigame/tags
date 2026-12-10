@@ -2,8 +2,9 @@ id: 1506
 slug: tag-1506
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "战斗开始时英雄技能"
 
 appearInStaticData: true
+firstSeenBuild: 37060

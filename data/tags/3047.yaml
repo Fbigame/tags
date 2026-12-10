@@ -3,8 +3,9 @@ slug: bacon-trigger-xy
 enumName: BACON_TRIGGER_XY
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 174258

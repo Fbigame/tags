@@ -3,8 +3,9 @@ slug: display-card-on-mouseover
 enumName: DISPLAY_CARD_ON_MOUSEOVER
 
 value:
-  type: unknown
+  type: cardId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 32708

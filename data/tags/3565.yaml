@@ -3,8 +3,9 @@ slug: bacon-is-magic-item-discover
 enumName: BACON_IS_MAGIC_ITEM_DISCOVER
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 205267

@@ -3,8 +3,9 @@ slug: hero-passive-id
 enumName: HERO_PASSIVE_ID
 
 value:
-  type: unknown
+  type: cardId
 
-description: <TODO>
+description: "绑定对应被动"
 
 appearInStaticData: true
+firstSeenBuild: 198933

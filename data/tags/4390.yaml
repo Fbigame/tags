@@ -2,8 +2,9 @@ id: 4390
 slug: tag-4390
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 226642

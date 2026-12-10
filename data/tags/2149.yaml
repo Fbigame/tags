@@ -3,8 +3,9 @@ slug: spell-weakness-holy
 enumName: SPELL_WEAKNESS_HOLY
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 93227

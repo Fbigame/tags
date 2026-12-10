@@ -3,8 +3,9 @@ slug: non-keyword-poisonous
 enumName: NON_KEYWORD_POISONOUS
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 77662

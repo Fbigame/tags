@@ -2,8 +2,9 @@ id: 890
 slug: tag-890
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "弃牌数量，已经弃用"
 
 appearInStaticData: true
+firstSeenBuild: 22611

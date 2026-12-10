@@ -2,8 +2,9 @@ id: 839
 slug: tag-839
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "必定出现在起始手牌"
 
 appearInStaticData: true
+firstSeenBuild: 25770

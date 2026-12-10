@@ -5,6 +5,7 @@ enumName: MORPH
 value:
   type: unknown
 
-description: <TODO>
+description: "变形为指定随从的附加效果"
 
 appearInStaticData: true
+firstSeenBuild: 3140

@@ -3,8 +3,9 @@ slug: deck-action-cost
 enumName: DECK_ACTION_COST
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 88998

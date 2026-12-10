@@ -5,6 +5,7 @@ enumName: DEATHBLOW
 value:
   type: unknown
 
-description: <TODO>
+description: "佣兵·击杀"
 
 appearInStaticData: true
+firstSeenBuild: 93227

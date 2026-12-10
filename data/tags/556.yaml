@@ -3,8 +3,9 @@ slug: boss
 enumName: BOSS
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "首领，乱斗和冒险用"
 
 appearInStaticData: true
+firstSeenBuild: 17720

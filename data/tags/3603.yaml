@@ -3,8 +3,9 @@ slug: hunter-tourist
 enumName: HUNTER_TOURIST
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 203120

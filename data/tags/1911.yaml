@@ -2,8 +2,9 @@ id: 1911
 slug: tag-1911
 
 value:
-  type: unknown
+  type: scenarioId
 
-description: <TODO>
+description: "冒险场景"
 
 appearInStaticData: true
+firstSeenBuild: 77662

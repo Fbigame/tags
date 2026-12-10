@@ -5,6 +5,7 @@ enumName: AFFECTED_BY_HEALING_DOES_DAMAGE
 value:
   type: unknown
 
-description: <TODO>
+description: "受毒奶影响"
 
 appearInStaticData: true
+firstSeenBuild: 27845

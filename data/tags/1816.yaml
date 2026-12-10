@@ -5,6 +5,7 @@ enumName: SHOW_DISCOVER_FROM_DECK
 value:
   type: unknown
 
-description: <TODO>
+description: "从牌库发现"
 
 appearInStaticData: true
+firstSeenBuild: 68600

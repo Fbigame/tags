@@ -3,8 +3,9 @@ slug: cost-blood
 enumName: COST_BLOOD
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 158725

@@ -5,6 +5,7 @@ enumName: VISIBLE_PLAYER_ENCHANTMENT_CARD
 value:
   type: unknown
 
-description: <TODO>
+description: "可见的玩家附加效果"
 
 appearInStaticData: true
+firstSeenBuild: 229984

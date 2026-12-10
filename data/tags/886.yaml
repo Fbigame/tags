@@ -4,6 +4,7 @@ slug: tag-886
 value:
   type: unknown
 
-description: <TODO>
+description: "触发条件后死亡？"
 
 appearInStaticData: true
+firstSeenBuild: 22611

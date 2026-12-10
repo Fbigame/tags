@@ -3,8 +3,9 @@ slug: cant-be-frozen
 enumName: CANT_BE_FROZEN
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 13921

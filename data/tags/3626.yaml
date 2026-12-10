@@ -3,8 +3,9 @@ slug: imbue
 enumName: IMBUE
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 217964

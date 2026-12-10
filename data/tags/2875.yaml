@@ -5,6 +5,7 @@ enumName: BACON_PUTRICIDES_CREATION_TOOLTIP
 value:
   type: unknown
 
-description: <TODO>
+description: "普崔塞德的作品"
 
 appearInStaticData: true
+firstSeenBuild: 162867

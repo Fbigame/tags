@@ -3,8 +3,9 @@ slug: bacon-rally-cant-be-artificially-triggered
 enumName: BACON_RALLY_CANT_BE_ARTIFICIALLY_TRIGGERED
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "进击不能被人为触发"
 
 appearInStaticData: true
+firstSeenBuild: 248348

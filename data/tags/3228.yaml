@@ -3,8 +3,9 @@ slug: tourist
 enumName: TOURIST
 
 value:
-  type: unknown
+  type: enum
 
-description: <TODO>
+description: "导向目标职业"
 
 appearInStaticData: true
+firstSeenBuild: 203120

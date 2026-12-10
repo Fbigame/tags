@@ -3,8 +3,9 @@ slug: hero-deck-id
 enumName: HERO_DECK_ID
 
 value:
-  type: unknown
+  type: deckId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 22611

@@ -3,8 +3,9 @@ slug: priest-tourist
 enumName: PRIEST_TOURIST
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 203120

@@ -3,8 +3,9 @@ slug: aura
 enumName: AURA
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "光环"
 
 appearInStaticData: true
+firstSeenBuild: 3890

@@ -3,8 +3,9 @@ slug: starship
 enumName: STARSHIP
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 208591

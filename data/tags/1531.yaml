@@ -3,8 +3,9 @@ slug: start-of-combat
 enumName: START_OF_COMBAT
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 42174

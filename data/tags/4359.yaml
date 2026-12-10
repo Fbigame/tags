@@ -5,6 +5,7 @@ enumName: HAMUUL_REQUIREMENT
 value:
   type: unknown
 
-description: <TODO>
+description: "哈缪尔·构筑限制检测用"
 
 appearInStaticData: true
+firstSeenBuild: 245258

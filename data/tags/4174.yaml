@@ -3,8 +3,9 @@ slug: dont-play-vfx-from-extra-triggered-power
 enumName: DONT_PLAY_VFX_FROM_EXTRA_TRIGGERED_POWER
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 219846

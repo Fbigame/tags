@@ -4,6 +4,7 @@ slug: tag-333
 value:
   type: unknown
 
-description: <TODO>
+description: "某种食尸鬼tag"
 
 appearInStaticData: true
+firstSeenBuild: 158725

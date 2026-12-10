@@ -2,8 +2,9 @@ id: 3881
 slug: tag-3881
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "wisp 小精灵"
 
 appearInStaticData: true
+firstSeenBuild: 217964

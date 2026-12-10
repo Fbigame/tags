@@ -3,8 +3,9 @@ slug: collection-related-card-database-id
 enumName: COLLECTION_RELATED_CARD_DATABASE_ID
 
 value:
-  type: unknown
+  type: cardId
 
-description: <TODO>
+description: "这是一个引用型 tag，标记一张卡牌的\"收藏相关卡牌\"的数据库 ID"
 
 appearInStaticData: true
+firstSeenBuild: 34670

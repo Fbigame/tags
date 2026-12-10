@@ -2,8 +2,9 @@ id: 335
 slug: tag-335
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "InvisibleDeathrattle隐形亡语"
 
 appearInStaticData: true
+firstSeenBuild: 3140

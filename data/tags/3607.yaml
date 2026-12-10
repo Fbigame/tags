@@ -3,8 +3,9 @@ slug: paladin-tourist
 enumName: PALADIN_TOURIST
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 203120

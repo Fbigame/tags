@@ -5,6 +5,7 @@ enumName: TARGETING_ARROW_TYPE
 value:
   type: unknown
 
-description: <TODO>
+description: "选择目标箭头类型"
 
 appearInStaticData: true
+firstSeenBuild: 124497

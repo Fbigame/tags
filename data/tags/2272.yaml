@@ -3,8 +3,9 @@ slug: bacon-subset-naga
 enumName: BACON_SUBSET_NAGA
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 137922

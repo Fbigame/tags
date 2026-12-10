@@ -3,8 +3,9 @@ slug: rogue-tourist
 enumName: ROGUE_TOURIST
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 203120

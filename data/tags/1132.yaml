@@ -3,8 +3,9 @@ slug: alternate-mouse-over-card
 enumName: ALTERNATE_MOUSE_OVER_CARD
 
 value:
-  type: unknown
+  type: cardId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 27845

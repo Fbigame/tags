@@ -3,8 +3,9 @@ slug: taunt
 enumName: TAUNT
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 3140

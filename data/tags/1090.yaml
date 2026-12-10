@@ -5,6 +5,7 @@ enumName: DORMANT_VISUAL
 value:
   type: unknown
 
-description: <TODO>
+description: "休眠视效"
 
 appearInStaticData: true
+firstSeenBuild: 27845

@@ -3,8 +3,9 @@ slug: bacon-subset-elementals
 enumName: BACON_SUBSET_ELEMENTALS
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 60352

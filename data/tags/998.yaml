@@ -5,6 +5,7 @@ enumName: FAST_BATTLECRY
 value:
   type: unknown
 
-description: <TODO>
+description: "战吼动画以快速模式播放"
 
 appearInStaticData: true
+firstSeenBuild: 24377

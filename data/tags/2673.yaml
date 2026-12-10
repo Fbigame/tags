@@ -3,8 +3,9 @@ slug: bacon-card-dbid-reward
 enumName: BACON_CARD_DBID_REWARD
 
 value:
-  type: unknown
+  type: cardId
 
-description: <TODO>
+description: "默认的奖励牌card id"
 
 appearInStaticData: true
+firstSeenBuild: 148211

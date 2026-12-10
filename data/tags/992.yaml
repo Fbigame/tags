@@ -5,6 +5,7 @@ enumName: HALL_OF_FAME
 value:
   type: unknown
 
-description: <TODO>
+description: "荣誉室"
 
 appearInStaticData: true
+firstSeenBuild: 24769

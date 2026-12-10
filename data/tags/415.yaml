@@ -3,8 +3,9 @@ slug: discover
 enumName: DISCOVER
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 13921

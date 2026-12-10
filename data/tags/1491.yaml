@@ -3,8 +3,9 @@ slug: bacon-hero-can-be-drafted
 enumName: BACON_HERO_CAN_BE_DRAFTED
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 35747

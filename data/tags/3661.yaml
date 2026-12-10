@@ -3,8 +3,9 @@ slug: bacon-dont-show-pair-triple-discover-vfx
 enumName: BACON_DONT_SHOW_PAIR_TRIPLE_DISCOVER_VFX
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 201108

@@ -3,8 +3,9 @@ slug: enchantment-invisible
 enumName: ENCHANTMENT_INVISIBLE
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "不可见附加效果"
 
 appearInStaticData: true
+firstSeenBuild: 23966

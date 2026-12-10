@@ -3,8 +3,9 @@ slug: bacon-subset-demon
 enumName: BACON_SUBSET_DEMON
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 49534

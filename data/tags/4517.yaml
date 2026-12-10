@@ -5,6 +5,7 @@ enumName: BACON_TIMEWARP_TOOLTIP
 value:
   type: unknown
 
-description: <TODO>
+description: "酒馆·时光扭曲提示"
 
 appearInStaticData: true
+firstSeenBuild: 231720

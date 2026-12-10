@@ -5,6 +5,7 @@ enumName: CANT_BE_DESTROYED
 value:
   type: unknown
 
-description: <TODO>
+description: "无法被摧毁"
 
 appearInStaticData: true
+firstSeenBuild: 13921

@@ -3,8 +3,9 @@ slug: cannot-attack-heroes
 enumName: CANNOT_ATTACK_HEROES
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "不能攻击英雄"
 
 appearInStaticData: true
+firstSeenBuild: 13921

@@ -3,8 +3,9 @@ slug: rarity
 enumName: RARITY
 
 value:
-  type: unknown
+  type: enum
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 3140

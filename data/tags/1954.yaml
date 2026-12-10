@@ -3,8 +3,9 @@ slug: enrage-tooltip
 enumName: ENRAGE_TOOLTIP
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 77662

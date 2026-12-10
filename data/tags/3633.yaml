@@ -2,8 +2,9 @@ id: 3633
 slug: tag-3633
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "克苏恩"
 
 appearInStaticData: true
+firstSeenBuild: 210009

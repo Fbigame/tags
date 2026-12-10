@@ -4,6 +4,7 @@ slug: tag-309
 value:
   type: unknown
 
-description: <TODO>
+description: "疑似某种免疫"
 
 appearInStaticData: true
+firstSeenBuild: 27845

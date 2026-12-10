@@ -4,6 +4,7 @@ slug: tag-2474
 value:
   type: unknown
 
-description: <TODO>
+description: "酒馆跳过回合"
 
 appearInStaticData: true
+firstSeenBuild: 133923

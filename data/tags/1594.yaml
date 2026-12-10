@@ -3,8 +3,9 @@ slug: bacon-subset-beast
 enumName: BACON_SUBSET_BEAST
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 49534

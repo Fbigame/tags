@@ -2,8 +2,9 @@ id: 3132
 slug: tag-3132
 
 value:
-  type: unknown
+  type: enum
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 185749

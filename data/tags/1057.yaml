@@ -3,8 +3,9 @@ slug: shrine
 enumName: SHRINE
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "SHRINE（神龛）是一种特殊卡牌类型标记。"
 
 appearInStaticData: true
+firstSeenBuild: 27845

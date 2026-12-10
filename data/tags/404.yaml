@@ -3,8 +3,9 @@ slug: receives-double-spelldamage-bonus
 enumName: RECEIVES_DOUBLE_SPELLDAMAGE_BONUS
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "法强增益翻倍"
 
 appearInStaticData: true
+firstSeenBuild: 9786

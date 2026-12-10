@@ -3,8 +3,9 @@ slug: should-track-deck-cost-count
 enumName: SHOULD_TRACK_DECK_COST_COUNT
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 239550

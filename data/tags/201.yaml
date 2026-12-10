@@ -5,6 +5,7 @@ enumName: FACTION
 value:
   type: unknown
 
-description: <TODO>
+description: "阵营，其实没啥用"
 
 appearInStaticData: true
+firstSeenBuild: 3140

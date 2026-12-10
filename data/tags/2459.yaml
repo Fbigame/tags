@@ -3,8 +3,9 @@ slug: entity-tag-threshold-tag-id
 enumName: ENTITY_TAG_THRESHOLD_TAG_ID
 
 value:
-  type: unknown
+  type: tagId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 137436

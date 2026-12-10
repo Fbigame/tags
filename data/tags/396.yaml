@@ -5,6 +5,7 @@ enumName: HEROPOWER_DAMAGE
 value:
   type: unknown
 
-description: <TODO>
+description: "英雄技能伤害"
 
 appearInStaticData: true
+firstSeenBuild: 9786

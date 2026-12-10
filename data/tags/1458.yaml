@@ -5,6 +5,7 @@ enumName: SUPPRESS_ALL_SUMMON_VO
 value:
   type: unknown
 
-description: <TODO>
+description: "标记一张随从卡牌的召唤语音不播放召唤台词、不播放召唤音效"
 
 appearInStaticData: true
+firstSeenBuild: 35747

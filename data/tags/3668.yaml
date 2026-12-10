@@ -3,8 +3,9 @@ slug: bacon-fodder
 enumName: BACON_FODDER
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 239550

@@ -2,8 +2,9 @@ id: 4538
 slug: tag-4538
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "兆示+对应巨型"
 
 appearInStaticData: true
+firstSeenBuild: 237510

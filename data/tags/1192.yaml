@@ -3,8 +3,9 @@ slug: side-quest
 enumName: SIDE_QUEST
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 37060

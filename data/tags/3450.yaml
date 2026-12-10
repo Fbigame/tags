@@ -3,8 +3,9 @@ slug: zilliax-customizable-linked-cosmeticmoudle
 enumName: ZILLIAX_CUSTOMIZABLE_LINKED_COSMETICMOUDLE
 
 value:
-  type: unknown
+  type: cardId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 195635

@@ -3,8 +3,9 @@ slug: dungeon-passive-buff
 enumName: DUNGEON_PASSIVE_BUFF
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 22611

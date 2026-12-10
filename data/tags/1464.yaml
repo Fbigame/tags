@@ -5,6 +5,7 @@ enumName: MOVE_MINION_HOVER_TARGET_SLOT
 value:
   type: unknown
 
-description: <TODO>
+description: "酒馆·拖动"
 
 appearInStaticData: true
+firstSeenBuild: 35747

@@ -5,6 +5,7 @@ enumName: CARD_SET
 value:
   type: unknown
 
-description: <TODO>
+description: "set_id，CARD_SET加载后会放到这里来"
 
 appearInStaticData: true
+firstSeenBuild: 13921

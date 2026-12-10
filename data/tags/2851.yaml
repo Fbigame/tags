@@ -5,6 +5,7 @@ enumName: EMOTECLASS
 value:
   type: unknown
 
-description: <TODO>
+description: "表情枚举"
 
 appearInStaticData: true
+firstSeenBuild: 170824

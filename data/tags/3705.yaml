@@ -5,6 +5,7 @@ enumName: BACON_IS_POTENTIAL_TRINKET
 value:
   type: unknown
 
-description: <TODO>
+description: "标记一个实体为\"潜在饰品\""
 
 appearInStaticData: true
+firstSeenBuild: 205267

@@ -3,8 +3,9 @@ slug: armor
 enumName: ARMOR
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "部分卡牌当bool录入了"
 
 appearInStaticData: true
+firstSeenBuild: 13921

@@ -5,6 +5,7 @@ enumName: IMMOLATESTAGE
 value:
   type: unknown
 
-description: <TODO>
+description: "IMMOLATESTAGE 控制献祭（Immolate）动画的当前阶段"
 
 appearInStaticData: true
+firstSeenBuild: 139963

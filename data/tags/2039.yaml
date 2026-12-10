@@ -3,8 +3,9 @@ slug: bacon-skin-parent-id
 enumName: BACON_SKIN_PARENT_ID
 
 value:
-  type: unknown
+  type: cardId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 86601

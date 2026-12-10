@@ -2,8 +2,9 @@ id: 1590
 slug: tag-1590
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 54613

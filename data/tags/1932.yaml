@@ -3,8 +3,9 @@ slug: has-diamond-quality
 enumName: HAS_DIAMOND_QUALITY
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 77662

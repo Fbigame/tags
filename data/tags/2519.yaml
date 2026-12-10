@@ -3,8 +3,9 @@ slug: bacon-evolution-card-id
 enumName: BACON_EVOLUTION_CARD_ID
 
 value:
-  type: unknown
+  type: cardId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 137922

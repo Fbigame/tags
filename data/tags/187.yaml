@@ -3,8 +3,9 @@ slug: durability-deprecated
 enumName: DURABILITY_DEPRECATED
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 3140

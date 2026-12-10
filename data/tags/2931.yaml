@@ -3,8 +3,9 @@ slug: max-sideboard-cards
 enumName: MAX_SIDEBOARD_CARDS
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "MAX_SIDEBOARD_CARDS 定义一张副牌（Sideboard）来源卡牌允许携带的副牌卡牌数量上限"
 
 appearInStaticData: true
+firstSeenBuild: 168788

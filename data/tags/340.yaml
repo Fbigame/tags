@@ -3,8 +3,9 @@ slug: counter
 enumName: COUNTER
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 13921

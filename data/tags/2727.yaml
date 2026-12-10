@@ -2,8 +2,9 @@ id: 2727
 slug: tag-2727
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "酒馆·奖励饰品的战斗开始时"
 
 appearInStaticData: true
+firstSeenBuild: 148211

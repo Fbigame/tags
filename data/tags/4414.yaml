@@ -3,8 +3,9 @@ slug: lock-visual
 enumName: LOCK_VISUAL
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "显示「锁定」视效"
 
 appearInStaticData: true
+firstSeenBuild: 228587

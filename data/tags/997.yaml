@@ -3,8 +3,9 @@ slug: deck-rule-mod-deck-size
 enumName: DECK_RULE_MOD_DECK_SIZE
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 25770

@@ -3,8 +3,9 @@ slug: spell-resistance-fire
 enumName: SPELL_RESISTANCE_FIRE
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 93227

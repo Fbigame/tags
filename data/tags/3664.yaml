@@ -3,8 +3,9 @@ slug: fallback-enchantment-portrait-dbid
 enumName: FALLBACK_ENCHANTMENT_PORTRAIT_DBID
 
 value:
-  type: unknown
+  type: cardId
 
-description: <TODO>
+description: "附加效果的创建者"
 
 appearInStaticData: true
+firstSeenBuild: 201108

@@ -5,6 +5,7 @@ enumName: QUEST_PROGRESS_TOTAL
 value:
   type: unknown
 
-description: <TODO>
+description: "任务所需总次数"
 
 appearInStaticData: true
+firstSeenBuild: 18336

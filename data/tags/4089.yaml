@@ -3,8 +3,9 @@ slug: interactable-object
 enumName: INTERACTABLE_OBJECT
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 221175

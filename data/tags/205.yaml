@@ -3,8 +3,9 @@ slug: summoned
 enumName: SUMMONED
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "召唤失调"
 
 appearInStaticData: true
+firstSeenBuild: 3140

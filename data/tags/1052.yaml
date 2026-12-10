@@ -5,6 +5,7 @@ enumName: GEARS
 value:
   type: unknown
 
-description: <TODO>
+description: "GEARS 是一个发现/选择机制的视觉样式 tag"
 
 appearInStaticData: true
+firstSeenBuild: 25770

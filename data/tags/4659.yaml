@@ -3,8 +3,9 @@ slug: sideboard-ignores-collectible-rule
 enumName: SIDEBOARD_IGNORES_COLLECTIBLE_RULE
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 245258

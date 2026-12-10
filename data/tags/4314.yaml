@@ -3,8 +3,9 @@ slug: bacon-guide-related-card
 enumName: BACON_GUIDE_RELATED_CARD
 
 value:
-  type: unknown
+  type: cardId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 221175

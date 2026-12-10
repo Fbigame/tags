@@ -3,8 +3,9 @@ slug: mercenaries-spell-resistance
 enumName: MERCENARIES_SPELL_RESISTANCE
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 137436

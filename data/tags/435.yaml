@@ -3,8 +3,9 @@ slug: transformed-from-card
 enumName: TRANSFORMED_FROM_CARD
 
 value:
-  type: unknown
+  type: cardId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 13921

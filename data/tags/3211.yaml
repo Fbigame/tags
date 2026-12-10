@@ -3,8 +3,9 @@ slug: hero-doesnt-move-on-attack
 enumName: HERO_DOESNT_MOVE_ON_ATTACK
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "英雄攻击时头像不移动"
 
 appearInStaticData: true
+firstSeenBuild: 185749

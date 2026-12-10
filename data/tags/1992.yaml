@@ -3,8 +3,9 @@ slug: questline-final-reward-database-id
 enumName: QUESTLINE_FINAL_REWARD_DATABASE_ID
 
 value:
-  type: unknown
+  type: cardId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 88998

@@ -3,8 +3,9 @@ slug: demon-hunter-tourist
 enumName: DEMON_HUNTER_TOURIST
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 203120

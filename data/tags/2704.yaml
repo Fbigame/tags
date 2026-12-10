@@ -3,8 +3,9 @@ slug: bacon-stealth-tooltip
 enumName: BACON_STEALTH_TOOLTIP
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 148211

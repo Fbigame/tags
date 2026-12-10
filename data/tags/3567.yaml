@@ -3,8 +3,9 @@ slug: is-nightmare-bonus
 enumName: IS_NIGHTMARE_BONUS
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 216423

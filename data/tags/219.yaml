@@ -3,8 +3,9 @@ slug: secret
 enumName: SECRET
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 3140

@@ -3,8 +3,9 @@ slug: database-id
 enumName: DATABASE_ID
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "平时说的dbfid，初始化阶段会从card.asset加载到GAME_TAG.DATABASE_ID"
 
 appearInStaticData: false
+firstSeenBuild: 22611

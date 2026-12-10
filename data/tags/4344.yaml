@@ -4,6 +4,7 @@ slug: tag-4344
 value:
   type: unknown
 
-description: <TODO>
+description: "多次释放只能生效一次"
 
 appearInStaticData: true
+firstSeenBuild: 226642

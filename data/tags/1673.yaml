@@ -4,6 +4,7 @@ slug: tag-1673
 value:
   type: unknown
 
-description: <TODO>
+description: "对战开始时切换位置"
 
 appearInStaticData: true
+firstSeenBuild: 65614

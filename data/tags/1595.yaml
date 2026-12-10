@@ -3,8 +3,9 @@ slug: bacon-subset-mech
 enumName: BACON_SUBSET_MECH
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 49534

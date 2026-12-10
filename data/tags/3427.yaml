@@ -5,6 +5,7 @@ enumName: SIDEBOARD_TYPE
 value:
   type: unknown
 
-description: <TODO>
+description: "备选栏类型"
 
 appearInStaticData: true
+firstSeenBuild: 195635

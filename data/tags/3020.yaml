@@ -2,8 +2,9 @@ id: 3020
 slug: tag-3020
 
 value:
-  type: unknown
+  type: enum
 
-description: <TODO>
+description: "酒馆畸变·只有[种族]"
 
 appearInStaticData: true
+firstSeenBuild: 183876

@@ -2,8 +2,9 @@ id: 2642
 slug: tag-2642
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "目标值公式中的基础系数，任务牌和奖励牌各自独立应用。公式: tag535 → ×(2642)%任务 → ×∏(2643~2652)%任务 → ×(2642)%奖励 → ×∏(2643~2652)%奖励 → ×(2467)% → clamp(2674, 2795) → 取整"
 
 appearInStaticData: true
+firstSeenBuild: 148211

@@ -2,8 +2,9 @@ id: 1249
 slug: tag-1249
 
 value:
-  type: unknown
+  type: deckId
 
-description: <TODO>
+description: "神龛绑定套牌"
 
 appearInStaticData: true
+firstSeenBuild: 28556

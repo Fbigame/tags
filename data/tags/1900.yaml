@@ -2,8 +2,9 @@ id: 1900
 slug: tag-1900
 
 value:
-  type: unknown
+  type: deckId
 
-description: <TODO>
+description: "冒险·玩家套牌"
 
 appearInStaticData: true
+firstSeenBuild: 74257

@@ -3,8 +3,9 @@ slug: non-keyword-echo
 enumName: NON_KEYWORD_ECHO
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 27845

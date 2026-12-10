@@ -5,6 +5,7 @@ enumName: CANT_BE_FATIGUED
 value:
   type: unknown
 
-description: <TODO>
+description: "不触发疲劳"
 
 appearInStaticData: true
+firstSeenBuild: 13921

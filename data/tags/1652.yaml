@@ -4,6 +4,7 @@ slug: tag-1652
 value:
   type: unknown
 
-description: <TODO>
+description: "入场时休眠"
 
 appearInStaticData: true
+firstSeenBuild: 54613

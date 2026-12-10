@@ -3,8 +3,9 @@ slug: rewind
 enumName: REWIND
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 228587

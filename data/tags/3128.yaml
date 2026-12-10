@@ -3,8 +3,9 @@ slug: summoned-when-drawn
 enumName: SUMMONED_WHEN_DRAWN
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 181554

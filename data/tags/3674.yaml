@@ -2,8 +2,9 @@ id: 3674
 slug: tag-3674
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "安戈洛龟途任务"
 
 appearInStaticData: true
+firstSeenBuild: 226642

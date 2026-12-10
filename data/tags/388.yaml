@@ -3,8 +3,9 @@ slug: spare-part
 enumName: SPARE_PART
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 7234

@@ -3,8 +3,9 @@ slug: charge
 enumName: CHARGE
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 3140

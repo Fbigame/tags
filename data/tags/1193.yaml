@@ -3,8 +3,9 @@ slug: twinspell
 enumName: TWINSPELL
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 29933

@@ -1,9 +1,11 @@
 id: 4867
 slug: tag-4867
+enumName: BACON_ACTIVATE_TOOLTIP
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 248348

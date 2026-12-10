@@ -3,8 +3,9 @@ slug: spell-weakness-arcane
 enumName: SPELL_WEAKNESS_ARCANE
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 93227

@@ -3,8 +3,9 @@ slug: trigger-visual
 enumName: TRIGGER_VISUAL
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "触发视效"
 
 appearInStaticData: true
+firstSeenBuild: 3140

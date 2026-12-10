@@ -5,6 +5,7 @@ enumName: BACON_TIMEWARPED
 value:
   type: unknown
 
-description: <TODO>
+description: "酒馆·时空扭曲·视效"
 
 appearInStaticData: true
+firstSeenBuild: 231720

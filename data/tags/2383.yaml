@@ -2,8 +2,9 @@ id: 2383
 slug: tag-2383
 
 value:
-  type: unknown
+  type: scenarioId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 130051

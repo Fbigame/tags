@@ -3,8 +3,9 @@ slug: custom-keyword-effect
 enumName: CUSTOM_KEYWORD_EFFECT
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "自定义关键字效果"
 
 appearInStaticData: true
+firstSeenBuild: 13921

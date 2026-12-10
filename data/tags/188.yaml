@@ -3,8 +3,9 @@ slug: silenced
 enumName: SILENCED
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "SILENCED 是一个布尔 tag，标记实体是否被沉默。"
 
 appearInStaticData: true
+firstSeenBuild: 13921

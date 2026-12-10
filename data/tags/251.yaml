@@ -4,6 +4,7 @@ slug: tag-251
 value:
   type: unknown
 
-description: <TODO>
+description: "AttackVisualType 攻击特效"
 
 appearInStaticData: true
+firstSeenBuild: 3140

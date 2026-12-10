@@ -3,8 +3,9 @@ slug: infused
 enumName: INFUSED
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 145077

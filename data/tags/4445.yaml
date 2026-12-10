@@ -3,8 +3,9 @@ slug: is-fabled-bundle-card
 enumName: IS_FABLED_BUNDLE_CARD
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 229984

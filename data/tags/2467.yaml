@@ -2,8 +2,9 @@ id: 2467
 slug: tag-2467
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "目标值公式末端的奖励基础系数。完整公式见 tag 2642。"
 
 appearInStaticData: true
+firstSeenBuild: 148211

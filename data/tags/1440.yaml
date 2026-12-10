@@ -3,8 +3,9 @@ slug: tech-level
 enumName: TECH_LEVEL
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 35747

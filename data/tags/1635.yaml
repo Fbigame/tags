@@ -3,8 +3,9 @@ slug: spell-school
 enumName: SPELL_SCHOOL
 
 value:
-  type: unknown
+  type: enum
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 77662

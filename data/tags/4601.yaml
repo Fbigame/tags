@@ -3,8 +3,9 @@ slug: deck-builder-bar-amount
 enumName: DECK_BUILDER_BAR_AMOUNT
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "一个通用筑牌限制标记。tag 值指定\"必须带多少张\""
 
 appearInStaticData: true
+firstSeenBuild: 237510

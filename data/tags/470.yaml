@@ -3,8 +3,9 @@ slug: finish-attack-spell-on-damage
 enumName: FINISH_ATTACK_SPELL_ON_DAMAGE
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "攻击后伤害"
 
 appearInStaticData: true
+firstSeenBuild: 15590

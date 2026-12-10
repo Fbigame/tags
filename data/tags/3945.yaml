@@ -3,8 +3,9 @@ slug: used-rewind
 enumName: USED_REWIND
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 228587

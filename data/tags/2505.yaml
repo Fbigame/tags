@@ -5,6 +5,7 @@ enumName: IMMOLATING
 value:
   type: unknown
 
-description: <TODO>
+description: "每回合升级，3回合后弃掉"
 
 appearInStaticData: true
+firstSeenBuild: 139963

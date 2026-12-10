@@ -3,8 +3,9 @@ slug: terran
 enumName: TERRAN
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 214839

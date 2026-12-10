@@ -2,8 +2,9 @@ id: 4020
 slug: tag-4020
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 216423

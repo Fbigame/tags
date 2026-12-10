@@ -3,8 +3,9 @@ slug: adjacent-buff
 enumName: ADJACENT_BUFF
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "相邻增益"
 
 appearInStaticData: true
+firstSeenBuild: 3140

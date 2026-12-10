@@ -3,8 +3,9 @@ slug: freeze
 enumName: FREEZE
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "这是关键字而非冻结状态"
 
 appearInStaticData: true
+firstSeenBuild: 3140

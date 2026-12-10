@@ -4,6 +4,7 @@ slug: tag-3639
 value:
   type: unknown
 
-description: <TODO>
+description: "饰品相关bool型tag"
 
 appearInStaticData: true
+firstSeenBuild: 205267

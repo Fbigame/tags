@@ -3,8 +3,9 @@ slug: jade-golem
 enumName: JADE_GOLEM
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "青玉模型大小会更新在这个tag上"
 
 appearInStaticData: true
+firstSeenBuild: 15590

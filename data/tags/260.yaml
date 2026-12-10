@@ -3,8 +3,9 @@ slug: frozen
 enumName: FROZEN
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "用于描述已经被冻结的状态，而非关键字"
 
 appearInStaticData: true
+firstSeenBuild: 13921

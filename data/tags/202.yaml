@@ -3,8 +3,9 @@ slug: cardtype
 enumName: CARDTYPE
 
 value:
-  type: unknown
+  type: enum
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 3140

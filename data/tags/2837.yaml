@@ -5,6 +5,7 @@ enumName: CARD_ALTERNATE_COST
 value:
   type: unknown
 
-description: <TODO>
+description: "费用消耗何种资源\n  0 = MANA              — 法力值（正常消耗，非替代）\n  1 = HEALTH            — 生命值\n  2 = ARMOR             — 护甲\n  3 = CORPSES           — 残骸\n  4 = OPPONENTS_HEALTH  — 对手生命值\n  5 = ALT_TAVERN_COIN   — 时光标记"
 
 appearInStaticData: true
+firstSeenBuild: 158725

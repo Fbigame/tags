@@ -3,8 +3,9 @@ slug: kabal
 enumName: KABAL
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 15590

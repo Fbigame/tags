@@ -3,8 +3,9 @@ slug: cardrace
 enumName: CARDRACE
 
 value:
-  type: unknown
+  type: enum
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 3140

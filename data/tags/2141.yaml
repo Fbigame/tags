@@ -3,8 +3,9 @@ slug: spell-resistance-nature
 enumName: SPELL_RESISTANCE_NATURE
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 93227

@@ -2,8 +2,9 @@ id: 2882
 slug: tag-2882
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "酒馆·回合结束时"
 
 appearInStaticData: true
+firstSeenBuild: 162867

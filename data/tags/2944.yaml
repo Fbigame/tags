@@ -2,8 +2,9 @@ id: 2944
 slug: tag-2944
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "酒馆·三连随从继承计数器数值"
 
 appearInStaticData: true
+firstSeenBuild: 174258

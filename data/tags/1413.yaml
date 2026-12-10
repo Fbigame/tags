@@ -2,8 +2,9 @@ id: 1413
 slug: tag-1413
 
 value:
-  type: unknown
+  type: cardId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 34670

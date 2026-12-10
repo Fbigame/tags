@@ -3,8 +3,9 @@ slug: health
 enumName: HEALTH
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 3140

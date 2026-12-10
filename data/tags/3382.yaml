@@ -3,8 +3,9 @@ slug: keep-hero-class
 enumName: KEEP_HERO_CLASS
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "此 tag 标记替换英雄时保留原英雄职业的卡牌。"
 
 appearInStaticData: true
+firstSeenBuild: 190145

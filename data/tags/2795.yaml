@@ -2,8 +2,9 @@ id: 2795
 slug: tag-2795
 
 value:
-  type: unknown
+  type: number
 
-description: <TODO>
+description: "目标值公式的钳制上限。完整公式见 tag 2642。"
 
 appearInStaticData: true
+firstSeenBuild: 149417

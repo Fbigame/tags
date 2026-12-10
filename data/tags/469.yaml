@@ -3,8 +3,9 @@ slug: defining-enchantment
 enumName: DEFINING_ENCHANTMENT
 
 value:
-  type: unknown
+  type: cardId
 
-description: <TODO>
+description: "幻形效果原型"
 
 appearInStaticData: true
+firstSeenBuild: 15590

@@ -3,8 +3,9 @@ slug: player-tag-threshold-tag-id
 enumName: PLAYER_TAG_THRESHOLD_TAG_ID
 
 value:
-  type: unknown
+  type: tagId
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 27845

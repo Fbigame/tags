@@ -3,8 +3,9 @@ slug: bacon-player-results-hero-override
 enumName: BACON_PLAYER_RESULTS_HERO_OVERRIDE
 
 value:
-  type: unknown
+  type: cardId
 
-description: <TODO>
+description: "酒馆结算英雄牌"
 
 appearInStaticData: true
+firstSeenBuild: 49534

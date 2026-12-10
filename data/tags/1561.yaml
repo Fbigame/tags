@@ -5,6 +5,7 @@ enumName: SKIP_MULLIGAN
 value:
   type: unknown
 
-description: <TODO>
+description: "跳过起手换牌"
 
 appearInStaticData: true
+firstSeenBuild: 44222

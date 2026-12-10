@@ -3,8 +3,9 @@ slug: dont-pick-from-subsets
 enumName: DONT_PICK_FROM_SUBSETS
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 18336

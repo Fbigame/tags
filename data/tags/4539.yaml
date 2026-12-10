@@ -2,8 +2,9 @@ id: 4539
 slug: tag-4539
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "时光扭曲+复仇"
 
 appearInStaticData: true
+firstSeenBuild: 231720

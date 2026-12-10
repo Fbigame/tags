@@ -2,8 +2,9 @@ id: 2819
 slug: tag-2819
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 170824

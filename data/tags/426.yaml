@@ -3,8 +3,9 @@ slug: appear-functionally-dead
 enumName: APPEAR_FUNCTIONALLY_DEAD
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "条件死亡"
 
 appearInStaticData: true
+firstSeenBuild: 13921

@@ -3,8 +3,9 @@ slug: is-shop-choice
 enumName: IS_SHOP_CHOICE
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "时光扭曲商店"
 
 appearInStaticData: true
+firstSeenBuild: 231720

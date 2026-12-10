@@ -3,8 +3,9 @@ slug: spellpower
 enumName: SPELLPOWER
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "具有法强就会有这个tag"
 
 appearInStaticData: true
+firstSeenBuild: 3140

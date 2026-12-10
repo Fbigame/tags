@@ -3,8 +3,9 @@ slug: bacon-bob-skin
 enumName: BACON_BOB_SKIN
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 86601

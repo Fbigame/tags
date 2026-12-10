@@ -3,8 +3,9 @@ slug: bacon-turns-till-active
 enumName: BACON_TURNS_TILL_ACTIVE
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 216423

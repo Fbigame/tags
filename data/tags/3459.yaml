@@ -3,8 +3,9 @@ slug: min-sideboard-cards
 enumName: MIN_SIDEBOARD_CARDS
 
 value:
-  type: unknown
+  type: number
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 195635

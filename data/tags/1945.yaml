@@ -3,8 +3,9 @@ slug: spellpower-arcane
 enumName: SPELLPOWER_ARCANE
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 77662

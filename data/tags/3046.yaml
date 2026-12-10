@@ -3,8 +3,9 @@ slug: bacon-trigger-upbeat
 enumName: BACON_TRIGGER_UPBEAT
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 174258

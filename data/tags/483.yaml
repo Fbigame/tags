@@ -3,8 +3,9 @@ slug: jade-lotus
 enumName: JADE_LOTUS
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 15590

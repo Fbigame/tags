@@ -2,8 +2,9 @@ id: 960
 slug: tag-960
 
 value:
-  type: unknown
+  type: boolean
 
-description: <TODO>
+description: "不记录自身，防止死循环"
 
 appearInStaticData: true
+firstSeenBuild: 23966

@@ -3,8 +3,9 @@ slug: zilliax-customizable-cosmeticmodule
 enumName: ZILLIAX_CUSTOMIZABLE_COSMETICMODULE
 
 value:
-  type: unknown
+  type: boolean
 
 description: <TODO>
 
 appearInStaticData: true
+firstSeenBuild: 195635
