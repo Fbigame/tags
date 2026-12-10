@@ -1,0 +1,10 @@
+id: 426
+slug: appear-functionally-dead
+enumName: APPEAR_FUNCTIONALLY_DEAD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

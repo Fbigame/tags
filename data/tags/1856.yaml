@@ -1,0 +1,10 @@
+id: 1856
+slug: lettuce-equipment-id
+enumName: LETTUCE_EQUIPMENT_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

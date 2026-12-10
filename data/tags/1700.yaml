@@ -1,0 +1,10 @@
+id: 1700
+slug: action-step-type
+enumName: ACTION_STEP_TYPE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

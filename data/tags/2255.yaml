@@ -1,0 +1,10 @@
+id: 2255
+slug: current-temp-spellpower-holy
+enumName: CURRENT_TEMP_SPELLPOWER_HOLY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

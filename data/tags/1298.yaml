@@ -1,0 +1,10 @@
+id: 1298
+slug: ui-buff-cost-up
+enumName: UI_BUFF_COST_UP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

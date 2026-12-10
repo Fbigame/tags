@@ -1,0 +1,10 @@
+id: 3054
+slug: cthun-attack-buff
+enumName: CTHUN_ATTACK_BUFF
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

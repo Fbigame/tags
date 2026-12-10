@@ -1,0 +1,10 @@
+id: 1670
+slug: lettuce-current-cooldown
+enumName: LETTUCE_CURRENT_COOLDOWN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

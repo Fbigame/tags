@@ -1,0 +1,10 @@
+id: 2185
+slug: deathblow
+enumName: DEATHBLOW
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

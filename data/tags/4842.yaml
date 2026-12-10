@@ -1,0 +1,10 @@
+id: 4842
+slug: baku-odd-requirement
+enumName: BAKU_ODD_REQUIREMENT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

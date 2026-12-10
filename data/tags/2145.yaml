@@ -1,0 +1,10 @@
+id: 2145
+slug: spell-weakness-arcane
+enumName: SPELL_WEAKNESS_ARCANE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

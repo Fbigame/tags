@@ -1,0 +1,10 @@
+id: 1027
+slug: turn-indicator-alternative-appearance
+enumName: TURN_INDICATOR_ALTERNATIVE_APPEARANCE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

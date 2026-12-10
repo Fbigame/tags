@@ -1,0 +1,10 @@
+id: 2637
+slug: card-back-override
+enumName: CARD_BACK_OVERRIDE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

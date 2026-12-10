@@ -1,0 +1,10 @@
+id: 419
+slug: choose-both
+enumName: CHOOSE_BOTH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 1116
+slug: player-tag-threshold-value
+enumName: PLAYER_TAG_THRESHOLD_VALUE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

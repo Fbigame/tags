@@ -1,0 +1,10 @@
+id: 1456
+slug: is-bacon-pool-minion
+enumName: IS_BACON_POOL_MINION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

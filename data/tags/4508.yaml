@@ -1,0 +1,10 @@
+id: 4508
+slug: visible-player-enchantment-card
+enumName: VISIBLE_PLAYER_ENCHANTMENT_CARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

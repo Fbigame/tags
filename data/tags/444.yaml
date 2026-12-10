@@ -1,0 +1,10 @@
+id: 444
+slug: extra-attacks-this-turn
+enumName: EXTRA_ATTACKS_THIS_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

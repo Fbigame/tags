@@ -1,0 +1,10 @@
+id: 425
+slug: prehealing
+enumName: PREHEALING
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

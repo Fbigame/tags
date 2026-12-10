@@ -1,0 +1,10 @@
+id: 2214
+slug: lettuce-bleed
+enumName: LETTUCE_BLEED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

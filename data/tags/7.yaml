@@ -1,0 +1,10 @@
+id: 7
+slug: timeout
+enumName: TIMEOUT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

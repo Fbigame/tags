@@ -1,0 +1,10 @@
+id: 114
+slug: elite
+enumName: ELITE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

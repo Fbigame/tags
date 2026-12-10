@@ -1,0 +1,10 @@
+id: 2138
+slug: spell-resistance-arcane
+enumName: SPELL_RESISTANCE_ARCANE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

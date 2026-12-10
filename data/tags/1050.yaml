@@ -1,0 +1,10 @@
+id: 1050
+slug: hide-out-of-cards-warning
+enumName: HIDE_OUT_OF_CARDS_WARNING
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

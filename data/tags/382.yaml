@@ -1,0 +1,10 @@
+id: 382
+slug: deathrattle-return-zone
+enumName: DEATHRATTLE_RETURN_ZONE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

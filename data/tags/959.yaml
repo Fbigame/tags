@@ -1,0 +1,10 @@
+id: 959
+slug: suppress-death-sound
+enumName: SUPPRESS_DEATH_SOUND
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

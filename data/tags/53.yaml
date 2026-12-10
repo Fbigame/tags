@@ -1,0 +1,10 @@
+id: 53
+slug: entity-id
+enumName: ENTITY_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

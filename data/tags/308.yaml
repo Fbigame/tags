@@ -1,0 +1,10 @@
+id: 308
+slug: charge-ready
+enumName: CHARGE_READY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 482
+slug: grimy-goons
+enumName: GRIMY_GOONS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

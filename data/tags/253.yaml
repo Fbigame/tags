@@ -1,0 +1,10 @@
+id: 253
+slug: cant-be-summoning-sick
+enumName: CANT_BE_SUMMONING_SICK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

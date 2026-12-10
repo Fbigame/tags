@@ -1,0 +1,10 @@
+id: 4620
+slug: can-not-be-redrafted
+enumName: CAN_NOT_BE_REDRAFTED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

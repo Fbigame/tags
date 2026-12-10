@@ -1,0 +1,10 @@
+id: 998
+slug: fast-battlecry
+enumName: FAST_BATTLECRY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 3913
+slug: bg-combat-speed-attacks-remaining-before-slow-down-min
+enumName: BG_COMBAT_SPEED_ATTACKS_REMAINING_BEFORE_SLOW_DOWN_MIN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

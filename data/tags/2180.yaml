@@ -1,0 +1,10 @@
+id: 2180
+slug: vulnerable
+enumName: VULNERABLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

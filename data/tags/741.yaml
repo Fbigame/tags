@@ -1,0 +1,10 @@
+id: 741
+slug: override-emote-1
+enumName: OVERRIDE_EMOTE_1
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

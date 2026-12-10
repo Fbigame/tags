@@ -1,0 +1,10 @@
+id: 406
+slug: heropower-activations-this-turn
+enumName: HEROPOWER_ACTIVATIONS_THIS_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

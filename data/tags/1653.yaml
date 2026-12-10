@@ -1,0 +1,10 @@
+id: 1653
+slug: lettuce-controller
+enumName: LETTUCE_CONTROLLER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

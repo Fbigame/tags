@@ -1,0 +1,10 @@
+id: 475
+slug: modify-definition-cost
+enumName: MODIFY_DEFINITION_COST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

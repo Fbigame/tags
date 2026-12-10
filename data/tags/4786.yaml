@@ -1,0 +1,10 @@
+id: 4786
+slug: activatable-minion
+enumName: ACTIVATABLE_MINION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

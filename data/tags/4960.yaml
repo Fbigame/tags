@@ -1,0 +1,10 @@
+id: 4960
+slug: objective-countdown
+enumName: OBJECTIVE_COUNTDOWN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

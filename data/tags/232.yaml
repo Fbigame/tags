@@ -1,0 +1,10 @@
+id: 232
+slug: cant-draw
+enumName: CANT_DRAW
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 5004
+slug: premium-variant-id
+enumName: PREMIUM_VARIANT_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

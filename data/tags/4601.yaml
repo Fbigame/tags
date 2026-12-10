@@ -1,0 +1,10 @@
+id: 4601
+slug: deck-builder-bar-amount
+enumName: DECK_BUILDER_BAR_AMOUNT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

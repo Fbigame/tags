@@ -1,0 +1,10 @@
+id: 1966
+slug: bacon-blood-gem-tooltip
+enumName: BACON_BLOOD_GEM_TOOLTIP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 3052
+slug: fan-link
+enumName: FAN_LINK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

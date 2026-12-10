@@ -1,0 +1,10 @@
+id: 3078
+slug: ritualist-minion
+enumName: RITUALIST_MINION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

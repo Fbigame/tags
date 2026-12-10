@@ -1,0 +1,10 @@
+id: 37
+slug: proposed-defender
+enumName: PROPOSED_DEFENDER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

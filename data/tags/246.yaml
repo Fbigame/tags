@@ -1,0 +1,10 @@
+id: 246
+slug: cant-be-targeted
+enumName: CANT_BE_TARGETED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

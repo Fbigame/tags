@@ -1,0 +1,10 @@
+id: 189
+slug: windfury
+enumName: WINDFURY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

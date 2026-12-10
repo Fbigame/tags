@@ -1,0 +1,10 @@
+id: 2146
+slug: spell-weakness-fire
+enumName: SPELL_WEAKNESS_FIRE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

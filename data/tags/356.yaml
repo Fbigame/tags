@@ -1,0 +1,10 @@
+id: 356
+slug: spellpower-double
+enumName: SPELLPOWER_DOUBLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

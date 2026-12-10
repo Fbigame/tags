@@ -1,0 +1,10 @@
+id: 957
+slug: collectionmanager-filter-mana-odd
+enumName: COLLECTIONMANAGER_FILTER_MANA_ODD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 340
+slug: counter
+enumName: COUNTER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

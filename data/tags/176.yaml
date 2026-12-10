@@ -1,0 +1,10 @@
+id: 176
+slug: maxresources
+enumName: MAXRESOURCES
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

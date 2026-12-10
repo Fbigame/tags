@@ -1,0 +1,10 @@
+id: 685
+slug: lifesteal
+enumName: LIFESTEAL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

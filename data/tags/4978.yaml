@@ -1,0 +1,10 @@
+id: 4978
+slug: replace-nameplate
+enumName: REPLACE_NAMEPLATE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 2349
+slug: damage-dealt-to-hero-last-turn
+enumName: DAMAGE_DEALT_TO_HERO_LAST_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

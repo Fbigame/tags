@@ -1,0 +1,10 @@
+id: 2032
+slug: fake-controller
+enumName: FAKE_CONTROLLER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

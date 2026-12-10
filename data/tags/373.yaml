@@ -1,0 +1,10 @@
+id: 373
+slug: immune-while-attacking
+enumName: IMMUNE_WHILE_ATTACKING
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

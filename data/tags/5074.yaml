@@ -1,0 +1,10 @@
+id: 5074
+slug: spellpower-shadow-tooltip
+enumName: SPELLPOWER_SHADOW_TOOLTIP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 3399
+slug: gigantify
+enumName: GIGANTIFY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

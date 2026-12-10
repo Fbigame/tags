@@ -1,0 +1,10 @@
+id: 4906
+slug: bacon-evolution-card-overwrite-atk
+enumName: BACON_EVOLUTION_CARD_OVERWRITE_ATK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

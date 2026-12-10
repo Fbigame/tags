@@ -1,0 +1,10 @@
+id: 263
+slug: zone-position
+enumName: ZONE_POSITION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

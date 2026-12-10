@@ -1,0 +1,10 @@
+id: 326
+slug: healing-does-damage
+enumName: HEALING_DOES_DAMAGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

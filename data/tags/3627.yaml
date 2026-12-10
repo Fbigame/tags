@@ -1,0 +1,10 @@
+id: 3627
+slug: dark-gift
+enumName: DARK_GIFT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 680
+slug: is-vampire
+enumName: IS_VAMPIRE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 190
+slug: taunt
+enumName: TAUNT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

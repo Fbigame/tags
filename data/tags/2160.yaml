@@ -1,0 +1,10 @@
+id: 2160
+slug: lettuce-keyword-spell-combo
+enumName: LETTUCE_KEYWORD_SPELL_COMBO
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

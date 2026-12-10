@@ -1,0 +1,10 @@
+id: 3607
+slug: paladin-tourist
+enumName: PALADIN_TOURIST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

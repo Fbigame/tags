@@ -1,0 +1,10 @@
+id: 991
+slug: wild
+enumName: WILD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

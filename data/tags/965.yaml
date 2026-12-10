@@ -1,0 +1,10 @@
+id: 965
+slug: zombeast-debug-current-iteration
+enumName: ZOMBEAST_DEBUG_CURRENT_ITERATION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 1172
+slug: is-adventure-scenario
+enumName: IS_ADVENTURE_SCENARIO
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 532
+slug: elemental-powered-up
+enumName: ELEMENTAL_POWERED_UP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

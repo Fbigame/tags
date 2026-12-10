@@ -1,0 +1,10 @@
+id: 3093
+slug: suppres-all-sounds-for-entity
+enumName: SUPPRES_ALL_SOUNDS_FOR_ENTITY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

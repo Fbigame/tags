@@ -1,0 +1,10 @@
+id: 3603
+slug: hunter-tourist
+enumName: HUNTER_TOURIST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

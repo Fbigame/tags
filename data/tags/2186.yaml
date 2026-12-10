@@ -1,0 +1,10 @@
+id: 2186
+slug: corpses
+enumName: CORPSES
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

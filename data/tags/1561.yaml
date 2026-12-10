@@ -1,0 +1,10 @@
+id: 1561
+slug: skip-mulligan
+enumName: SKIP_MULLIGAN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

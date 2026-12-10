@@ -1,0 +1,10 @@
+id: 4865
+slug: dark-gift-entity
+enumName: DARK_GIFT_ENTITY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

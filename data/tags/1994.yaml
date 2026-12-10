@@ -1,0 +1,10 @@
+id: 1994
+slug: questline-requirement-met-1
+enumName: QUESTLINE_REQUIREMENT_MET_1
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

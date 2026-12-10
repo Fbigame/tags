@@ -1,0 +1,10 @@
+id: 2468
+slug: bacon-quests-active
+enumName: BACON_QUESTS_ACTIVE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

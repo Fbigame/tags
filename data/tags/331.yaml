@@ -1,0 +1,10 @@
+id: 331
+slug: enchantment-idle-visual
+enumName: ENCHANTMENT_IDLE_VISUAL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

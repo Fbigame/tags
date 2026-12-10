@@ -1,0 +1,10 @@
+id: 2639
+slug: corpses-spent-this-game
+enumName: CORPSES_SPENT_THIS_GAME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

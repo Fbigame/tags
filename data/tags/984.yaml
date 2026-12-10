@@ -1,0 +1,10 @@
+id: 984
+slug: puzzle-completed
+enumName: PUZZLE_COMPLETED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

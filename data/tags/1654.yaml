@@ -1,0 +1,10 @@
+id: 1654
+slug: lettuce-ability-owner
+enumName: LETTUCE_ABILITY_OWNER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

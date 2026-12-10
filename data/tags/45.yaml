@@ -1,0 +1,10 @@
+id: 45
+slug: health
+enumName: HEALTH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

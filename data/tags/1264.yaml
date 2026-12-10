@@ -1,0 +1,10 @@
+id: 1264
+slug: empower-priest
+enumName: EMPOWER_PRIEST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

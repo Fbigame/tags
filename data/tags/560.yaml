@@ -1,0 +1,10 @@
+id: 560
+slug: treasure-defintional-health
+enumName: TREASURE_DEFINTIONAL_HEALTH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

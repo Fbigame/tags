@@ -1,0 +1,10 @@
+id: 880
+slug: ethereal
+enumName: ETHEREAL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

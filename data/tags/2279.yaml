@@ -1,0 +1,10 @@
+id: 2279
+slug: lettuce-alliance
+enumName: LETTUCE_ALLIANCE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

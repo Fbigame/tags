@@ -1,0 +1,10 @@
+id: 785
+slug: ghostly
+enumName: GHOSTLY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 218
+slug: battlecry
+enumName: BATTLECRY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 337
+slug: health-minimum
+enumName: HEALTH_MINIMUM
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

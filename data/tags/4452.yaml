@@ -1,0 +1,10 @@
+id: 4452
+slug: pet-leveloverride
+enumName: PET_LEVELOVERRIDE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

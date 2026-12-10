@@ -1,0 +1,10 @@
+id: 203
+slug: rarity
+enumName: RARITY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 9
+slug: turn-timer-slush
+enumName: TURN_TIMER_SLUSH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4873
+slug: game-mode-button-is-exhaustable
+enumName: GAME_MODE_BUTTON_IS_EXHAUSTABLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

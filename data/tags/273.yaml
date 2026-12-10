@@ -1,0 +1,10 @@
+id: 273
+slug: num-turns-in-hand
+enumName: NUM_TURNS_IN_HAND
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

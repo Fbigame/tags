@@ -1,0 +1,10 @@
+id: 1199
+slug: coin-mana-gem
+enumName: COIN_MANA_GEM
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

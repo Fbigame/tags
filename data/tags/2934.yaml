@@ -1,0 +1,10 @@
+id: 2934
+slug: bonus-effects
+enumName: BONUS_EFFECTS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

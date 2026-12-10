@@ -1,0 +1,10 @@
+id: 264
+slug: cant-be-frozen
+enumName: CANT_BE_FROZEN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

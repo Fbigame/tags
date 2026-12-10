@@ -1,0 +1,10 @@
+id: 3195
+slug: tutorial-play-minion-anim
+enumName: TUTORIAL_PLAY_MINION_ANIM
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 3070
+slug: forge-revealed
+enumName: FORGE_REVEALED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

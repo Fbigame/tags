@@ -1,0 +1,10 @@
+id: 557
+slug: treasure
+enumName: TREASURE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

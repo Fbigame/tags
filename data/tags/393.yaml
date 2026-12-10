@@ -1,0 +1,10 @@
+id: 393
+slug: overload-locked
+enumName: OVERLOAD_LOCKED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

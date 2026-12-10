@@ -1,0 +1,10 @@
+id: 1628
+slug: use-leaderboard-as-spawn-origin
+enumName: USE_LEADERBOARD_AS_SPAWN_ORIGIN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

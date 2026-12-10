@@ -1,0 +1,10 @@
+id: 777
+slug: hero-power-disabled
+enumName: HERO_POWER_DISABLED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

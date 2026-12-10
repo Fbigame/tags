@@ -1,0 +1,10 @@
+id: 3193
+slug: tutorial-target-minion-anim
+enumName: TUTORIAL_TARGET_MINION_ANIM
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

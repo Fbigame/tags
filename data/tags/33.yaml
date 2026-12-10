@@ -1,0 +1,10 @@
+id: 33
+slug: recently-arrived
+enumName: RECENTLY_ARRIVED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

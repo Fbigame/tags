@@ -1,0 +1,10 @@
+id: 305
+slug: mulligan-state
+enumName: MULLIGAN_STATE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

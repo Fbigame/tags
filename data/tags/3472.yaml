@@ -1,0 +1,10 @@
+id: 3472
+slug: hide-attack-number
+enumName: HIDE_ATTACK_NUMBER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

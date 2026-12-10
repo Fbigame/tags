@@ -1,0 +1,10 @@
+id: 205
+slug: summoned
+enumName: SUMMONED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 400
+slug: ai-one-shot-kill
+enumName: AI_ONE_SHOT_KILL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

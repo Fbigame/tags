@@ -1,0 +1,10 @@
+id: 204
+slug: state
+enumName: STATE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

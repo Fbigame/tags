@@ -1,0 +1,10 @@
+id: 411
+slug: extra-battlecries-base
+enumName: EXTRA_BATTLECRIES_BASE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

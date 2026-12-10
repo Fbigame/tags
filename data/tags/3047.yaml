@@ -1,0 +1,10 @@
+id: 3047
+slug: bacon-trigger-xy
+enumName: BACON_TRIGGER_XY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

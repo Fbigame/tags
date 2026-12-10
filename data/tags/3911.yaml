@@ -1,0 +1,10 @@
+id: 3911
+slug: bg-combat-speed-deceleration
+enumName: BG_COMBAT_SPEED_DECELERATION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

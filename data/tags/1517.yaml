@@ -1,0 +1,10 @@
+id: 1517
+slug: watermark-override-card-set
+enumName: WATERMARK_OVERRIDE_CARD_SET
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

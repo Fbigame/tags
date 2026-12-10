@@ -1,0 +1,10 @@
+id: 403
+slug: inspire
+enumName: INSPIRE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 2434
+slug: lettuce-keyword-healing-power
+enumName: LETTUCE_KEYWORD_HEALING_POWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

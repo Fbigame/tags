@@ -1,0 +1,10 @@
+id: 2633
+slug: bacon-quest-completed
+enumName: BACON_QUEST_COMPLETED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 447
+slug: minion-type-reference
+enumName: MINION_TYPE_REFERENCE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

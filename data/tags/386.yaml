@@ -1,0 +1,10 @@
+id: 386
+slug: powered-up
+enumName: POWERED_UP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

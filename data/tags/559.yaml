@@ -1,0 +1,10 @@
+id: 559
+slug: treasure-defintional-cost
+enumName: TREASURE_DEFINTIONAL_COST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

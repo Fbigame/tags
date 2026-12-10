@@ -1,0 +1,10 @@
+id: 3640
+slug: starship-launch-cost-discount
+enumName: STARSHIP_LAUNCH_COST_DISCOUNT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

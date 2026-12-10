@@ -1,0 +1,10 @@
+id: 3837
+slug: skip-armor-animation
+enumName: SKIP_ARMOR_ANIMATION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

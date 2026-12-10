@@ -1,0 +1,10 @@
+id: 2464
+slug: mercenaries-spell-weakness
+enumName: MERCENARIES_SPELL_WEAKNESS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 35
+slug: protected
+enumName: PROTECTED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

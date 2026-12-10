@@ -1,0 +1,10 @@
+id: 2658
+slug: cardtext-entity-3
+enumName: CARDTEXT_ENTITY_3
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

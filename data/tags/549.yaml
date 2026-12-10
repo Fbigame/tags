@@ -1,0 +1,10 @@
+id: 549
+slug: shifting-minion
+enumName: SHIFTING_MINION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

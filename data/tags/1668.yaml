@@ -1,0 +1,10 @@
+id: 1668
+slug: lettuce-is-combat-action-taken
+enumName: LETTUCE_IS_COMBAT_ACTION_TAKEN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

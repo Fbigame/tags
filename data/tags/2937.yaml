@@ -1,0 +1,10 @@
+id: 2937
+slug: bacon-buy-buddy
+enumName: BACON_BUY_BUDDY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

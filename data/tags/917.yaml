@@ -1,0 +1,10 @@
+id: 917
+slug: health-display
+enumName: HEALTH_DISPLAY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

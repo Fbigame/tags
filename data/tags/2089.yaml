@@ -1,0 +1,10 @@
+id: 2089
+slug: bacon-combat-damage-cap
+enumName: BACON_COMBAT_DAMAGE_CAP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 216
+slug: loyalty
+enumName: LOYALTY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

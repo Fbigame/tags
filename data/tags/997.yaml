@@ -1,0 +1,10 @@
+id: 997
+slug: deck-rule-mod-deck-size
+enumName: DECK_RULE_MOD_DECK_SIZE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

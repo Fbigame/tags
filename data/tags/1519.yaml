@@ -1,0 +1,10 @@
+id: 1519
+slug: dormant-awaken-condition-enchant
+enumName: DORMANT_AWAKEN_CONDITION_ENCHANT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

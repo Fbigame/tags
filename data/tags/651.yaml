@@ -1,0 +1,10 @@
+id: 651
+slug: current-negative-spellpower
+enumName: CURRENT_NEGATIVE_SPELLPOWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 27
+slug: hero-entity
+enumName: HERO_ENTITY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

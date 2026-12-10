@@ -1,0 +1,10 @@
+id: 4355
+slug: tho-unpassable
+enumName: THO_UNPASSABLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

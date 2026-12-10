@@ -1,0 +1,10 @@
+id: 1716
+slug: pending-transform-to-card
+enumName: PENDING_TRANSFORM_TO_CARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 979
+slug: puzzle
+enumName: PUZZLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

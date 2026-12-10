@@ -1,0 +1,10 @@
+id: 338
+slug: tag-one-turn-effect
+enumName: TAG_ONE_TURN_EFFECT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

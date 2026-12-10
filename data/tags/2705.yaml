@@ -1,0 +1,10 @@
+id: 2705
+slug: bacon-quest-tooltip
+enumName: BACON_QUEST_TOOLTIP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 421
+slug: heavily-armored
+enumName: HEAVILY_ARMORED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

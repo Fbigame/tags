@@ -1,0 +1,10 @@
+id: 1350
+slug: squelch-lifetime-effects
+enumName: SQUELCH_LIFETIME_EFFECTS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

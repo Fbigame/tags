@@ -1,0 +1,10 @@
+id: 5035
+slug: bacon-elemental-invocation
+enumName: BACON_ELEMENTAL_INVOCATION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

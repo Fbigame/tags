@@ -1,0 +1,10 @@
+id: 2329
+slug: objective-aura
+enumName: OBJECTIVE_AURA
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

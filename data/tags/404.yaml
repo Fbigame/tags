@@ -1,0 +1,10 @@
+id: 404
+slug: receives-double-spelldamage-bonus
+enumName: RECEIVES_DOUBLE_SPELLDAMAGE_BONUS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

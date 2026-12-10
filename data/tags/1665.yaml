@@ -1,0 +1,10 @@
+id: 1665
+slug: lettuce-mercenary
+enumName: LETTUCE_MERCENARY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

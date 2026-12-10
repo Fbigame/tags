@@ -1,0 +1,10 @@
+id: 401
+slug: evil-glow
+enumName: EVIL_GLOW
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

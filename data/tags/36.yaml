@@ -1,0 +1,10 @@
+id: 36
+slug: defending
+enumName: DEFENDING
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

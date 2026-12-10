@@ -1,0 +1,10 @@
+id: 4628
+slug: skip-hero-tween
+enumName: SKIP_HERO_TWEEN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

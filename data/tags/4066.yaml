@@ -1,0 +1,10 @@
+id: 4066
+slug: immune-to-fire-spells
+enumName: IMMUNE_TO_FIRE_SPELLS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4800
+slug: cosmetic-action
+enumName: COSMETIC_ACTION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

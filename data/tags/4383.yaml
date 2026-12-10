@@ -1,0 +1,10 @@
+id: 4383
+slug: bacon-faction-banners-enabled
+enumName: BACON_FACTION_BANNERS_ENABLED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

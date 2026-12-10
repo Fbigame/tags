@@ -1,0 +1,10 @@
+id: 1342
+slug: use-discover-visuals
+enumName: USE_DISCOVER_VISUALS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

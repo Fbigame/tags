@@ -1,0 +1,10 @@
+id: 2905
+slug: quickdraw
+enumName: QUICKDRAW
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

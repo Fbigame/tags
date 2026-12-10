@@ -1,0 +1,10 @@
+id: 202
+slug: cardtype
+enumName: CARDTYPE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

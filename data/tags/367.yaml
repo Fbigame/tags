@@ -1,0 +1,10 @@
+id: 367
+slug: ai-must-play
+enumName: AI_MUST_PLAY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

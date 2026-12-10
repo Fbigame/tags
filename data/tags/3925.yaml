@@ -1,0 +1,10 @@
+id: 3925
+slug: bacon-portal-in-solo
+enumName: BACON_PORTAL_IN_SOLO
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

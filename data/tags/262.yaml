@@ -1,0 +1,10 @@
+id: 262
+slug: linked-entity
+enumName: LINKED_ENTITY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

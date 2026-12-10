@@ -1,0 +1,10 @@
+id: 2779
+slug: lettuce-charge
+enumName: LETTUCE_CHARGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 437
+slug: cast-random-spells
+enumName: CAST_RANDOM_SPELLS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

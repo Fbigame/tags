@@ -1,0 +1,10 @@
+id: 3668
+slug: bacon-fodder
+enumName: BACON_FODDER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

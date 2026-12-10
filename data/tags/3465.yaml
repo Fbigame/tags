@@ -1,0 +1,10 @@
+id: 3465
+slug: extra-turns-spell-override
+enumName: EXTRA_TURNS_SPELL_OVERRIDE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

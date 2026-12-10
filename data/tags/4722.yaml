@@ -1,0 +1,10 @@
+id: 4722
+slug: handfull-spell-override
+enumName: HANDFULL_SPELL_OVERRIDE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

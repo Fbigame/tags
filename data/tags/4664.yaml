@@ -1,0 +1,11 @@
+id: 4664
+slug: bacon-fodder-tooltip
+enumName: BACON_FODDER_TOOLTIP
+# GAME_TAG aliases: BACON_FODDERS_IN_REFRESH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

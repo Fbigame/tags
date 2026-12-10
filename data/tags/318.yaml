@@ -1,0 +1,10 @@
+id: 318
+slug: predamage
+enumName: PREDAMAGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

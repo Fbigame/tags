@@ -1,0 +1,10 @@
+id: 38
+slug: attacking
+enumName: ATTACKING
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

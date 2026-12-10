@@ -1,0 +1,10 @@
+id: 4711
+slug: bacon-evolution-card-text-additional-atk
+enumName: BACON_EVOLUTION_CARD_TEXT_ADDITIONAL_ATK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

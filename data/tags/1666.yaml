@@ -1,0 +1,10 @@
+id: 1666
+slug: lettuce-role
+enumName: LETTUCE_ROLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

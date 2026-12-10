@@ -1,0 +1,10 @@
+id: 20
+slug: turn
+enumName: TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

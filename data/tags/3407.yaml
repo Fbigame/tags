@@ -1,0 +1,10 @@
+id: 3407
+slug: bacon-trinket
+enumName: BACON_TRINKET
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

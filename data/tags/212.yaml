@@ -1,0 +1,10 @@
+id: 212
+slug: enraged
+enumName: ENRAGED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 456
+slug: cant-be-fatigued
+enumName: CANT_BE_FATIGUED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

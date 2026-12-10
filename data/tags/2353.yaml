@@ -1,0 +1,10 @@
+id: 2353
+slug: location-action-cooldown
+enumName: LOCATION_ACTION_COOLDOWN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

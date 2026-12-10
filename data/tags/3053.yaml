@@ -1,0 +1,10 @@
+id: 3053
+slug: cthun-health-buff
+enumName: CTHUN_HEALTH_BUFF
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

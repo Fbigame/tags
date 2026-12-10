@@ -1,0 +1,10 @@
+id: 3912
+slug: bg-combat-speed-max-speed
+enumName: BG_COMBAT_SPEED_MAX_SPEED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

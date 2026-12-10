@@ -1,0 +1,10 @@
+id: 51
+slug: owner
+enumName: OWNER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

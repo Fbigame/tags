@@ -1,0 +1,10 @@
+id: 418
+slug: num-resources-spent-this-game
+enumName: NUM_RESOURCES_SPENT_THIS_GAME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

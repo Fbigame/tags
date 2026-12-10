@@ -1,0 +1,10 @@
+id: 2802
+slug: cardtext-entity-as-numbers
+enumName: CARDTEXT_ENTITY_AS_NUMBERS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

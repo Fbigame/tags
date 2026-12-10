@@ -1,0 +1,10 @@
+id: 1016
+slug: treat-as-played-hero-card
+enumName: TREAT_AS_PLAYED_HERO_CARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 2322
+slug: lettuce-elves
+enumName: LETTUCE_ELVES
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

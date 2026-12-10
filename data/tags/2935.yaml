@@ -1,0 +1,10 @@
+id: 2935
+slug: bacon-use-coin-based-buddy-meter
+enumName: BACON_USE_COIN_BASED_BUDDY_METER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

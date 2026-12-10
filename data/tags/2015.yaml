@@ -1,0 +1,10 @@
+id: 2015
+slug: dont-show-in-history
+enumName: DONT_SHOW_IN_HISTORY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

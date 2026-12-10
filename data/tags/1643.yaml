@@ -1,0 +1,10 @@
+id: 1643
+slug: coin-mana-gem-for-choice-cards
+enumName: COIN_MANA_GEM_FOR_CHOICE_CARDS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

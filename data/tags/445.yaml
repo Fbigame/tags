@@ -1,0 +1,10 @@
+id: 445
+slug: seen-cthun
+enumName: SEEN_CTHUN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

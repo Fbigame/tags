@@ -1,0 +1,10 @@
+id: 3894
+slug: shifting-top
+enumName: SHIFTING_TOP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

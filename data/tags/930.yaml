@@ -1,0 +1,10 @@
+id: 930
+slug: attackable-by-rush
+enumName: ATTACKABLE_BY_RUSH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4949
+slug: uldir-quarantine-pip-frost
+enumName: ULDIR_QUARANTINE_PIP_FROST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

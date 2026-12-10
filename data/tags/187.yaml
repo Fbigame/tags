@@ -1,0 +1,10 @@
+id: 187
+slug: durability-deprecated
+enumName: DURABILITY_DEPRECATED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

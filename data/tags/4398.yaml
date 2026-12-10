@@ -1,0 +1,10 @@
+id: 4398
+slug: player-deathrattle
+enumName: PLAYER_DEATHRATTLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

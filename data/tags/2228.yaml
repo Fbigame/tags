@@ -1,0 +1,10 @@
+id: 2228
+slug: lettuce-versus-spell-state
+enumName: LETTUCE_VERSUS_SPELL_STATE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 1720
+slug: tradeable
+enumName: TRADEABLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

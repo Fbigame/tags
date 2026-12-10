@@ -1,0 +1,10 @@
+id: 3692
+slug: cares-about-imbue-cards
+enumName: CARES_ABOUT_IMBUE_CARDS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

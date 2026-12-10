@@ -1,0 +1,10 @@
+id: 857
+slug: ignore-hide-stats-for-big-card
+enumName: IGNORE_HIDE_STATS_FOR_BIG_CARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

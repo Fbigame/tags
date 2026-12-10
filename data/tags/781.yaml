@@ -1,0 +1,10 @@
+id: 781
+slug: overridecardname
+enumName: OVERRIDECARDNAME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

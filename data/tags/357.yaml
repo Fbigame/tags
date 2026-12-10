@@ -1,0 +1,10 @@
+id: 357
+slug: spell-healing-double
+enumName: SPELL_HEALING_DOUBLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

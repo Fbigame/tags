@@ -1,0 +1,10 @@
+id: 3672
+slug: show-sleep-zzz-override
+enumName: SHOW_SLEEP_ZZZ_OVERRIDE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

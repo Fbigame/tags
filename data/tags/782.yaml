@@ -1,0 +1,10 @@
+id: 782
+slug: overridecardtextbuilder
+enumName: OVERRIDECARDTEXTBUILDER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

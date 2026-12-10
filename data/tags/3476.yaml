@@ -1,0 +1,10 @@
+id: 3476
+slug: allowed-sideboard-subset
+enumName: ALLOWED_SIDEBOARD_SUBSET
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

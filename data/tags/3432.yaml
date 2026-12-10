@@ -1,0 +1,10 @@
+id: 3432
+slug: created-by-twinspell
+enumName: CREATED_BY_TWINSPELL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

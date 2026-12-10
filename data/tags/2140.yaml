@@ -1,0 +1,10 @@
+id: 2140
+slug: spell-resistance-frost
+enumName: SPELL_RESISTANCE_FROST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

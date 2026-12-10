@@ -1,0 +1,10 @@
+id: 956
+slug: collectionmanager-filter-mana-even
+enumName: COLLECTIONMANAGER_FILTER_MANA_EVEN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

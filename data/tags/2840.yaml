@@ -1,0 +1,10 @@
+id: 2840
+slug: has-activate-power
+enumName: HAS_ACTIVATE_POWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

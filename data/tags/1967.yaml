@@ -1,0 +1,10 @@
+id: 1967
+slug: lettuce-has-manually-selected-ability
+enumName: LETTUCE_HAS_MANUALLY_SELECTED_ABILITY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

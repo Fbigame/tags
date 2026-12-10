@@ -1,0 +1,10 @@
+id: 1458
+slug: suppress-all-summon-vo
+enumName: SUPPRESS_ALL_SUMMON_VO
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

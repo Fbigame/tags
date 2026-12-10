@@ -1,0 +1,10 @@
+id: 2148
+slug: spell-weakness-nature
+enumName: SPELL_WEAKNESS_NATURE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

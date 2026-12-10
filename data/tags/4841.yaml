@@ -1,0 +1,10 @@
+id: 4841
+slug: genn-even-requirement
+enumName: GENN_EVEN_REQUIREMENT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

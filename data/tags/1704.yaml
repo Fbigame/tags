@@ -1,0 +1,10 @@
+id: 1704
+slug: lettuce-max-in-play-mercenaries
+enumName: LETTUCE_MAX_IN_PLAY_MERCENARIES
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 1740
+slug: player-id-lookup
+enumName: PLAYER_ID_LOOKUP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

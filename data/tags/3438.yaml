@@ -1,0 +1,10 @@
+id: 3438
+slug: suppress-hero-standard-summon-fx
+enumName: SUPPRESS_HERO_STANDARD_SUMMON_FX
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

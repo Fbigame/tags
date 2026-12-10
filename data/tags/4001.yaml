@@ -1,0 +1,10 @@
+id: 4001
+slug: bacon-elemental-buffhealthvalue
+enumName: BACON_ELEMENTAL_BUFFHEALTHVALUE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

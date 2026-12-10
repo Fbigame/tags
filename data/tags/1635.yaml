@@ -1,0 +1,10 @@
+id: 1635
+slug: spell-school
+enumName: SPELL_SCHOOL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

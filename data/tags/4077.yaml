@@ -1,0 +1,10 @@
+id: 4077
+slug: pet-medium-xp-trigger-count
+enumName: PET_MEDIUM_XP_TRIGGER_COUNT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

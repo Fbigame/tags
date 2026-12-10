@@ -1,0 +1,10 @@
+id: 2189
+slug: maxresources-frost
+enumName: MAXRESOURCES_FROST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

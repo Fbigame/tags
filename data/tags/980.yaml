@@ -1,0 +1,10 @@
+id: 980
+slug: puzzle-progress
+enumName: PUZZLE_PROGRESS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4013
+slug: starship-launch-trigger
+enumName: STARSHIP_LAUNCH_TRIGGER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

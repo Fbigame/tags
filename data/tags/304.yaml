@@ -1,0 +1,10 @@
+id: 304
+slug: first-card-played-this-turn
+enumName: FIRST_CARD_PLAYED_THIS_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

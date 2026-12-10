@@ -1,0 +1,10 @@
+id: 52
+slug: definition
+enumName: DEFINITION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

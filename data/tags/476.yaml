@@ -1,0 +1,10 @@
+id: 476
+slug: multiple-classes
+enumName: MULTIPLE_CLASSES
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

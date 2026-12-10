@@ -1,0 +1,10 @@
+id: 4213
+slug: suppress-immolate-visual-for-opponent
+enumName: SUPPRESS_IMMOLATE_VISUAL_FOR_OPPONENT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

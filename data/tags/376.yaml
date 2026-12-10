@@ -1,0 +1,10 @@
+id: 376
+slug: custom-keyword-effect
+enumName: CUSTOM_KEYWORD_EFFECT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

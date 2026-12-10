@@ -1,0 +1,10 @@
+id: 3481
+slug: suppress-mill-animation
+enumName: SUPPRESS_MILL_ANIMATION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

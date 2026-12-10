@@ -1,0 +1,10 @@
+id: 3600
+slug: shaman-tourist
+enumName: SHAMAN_TOURIST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

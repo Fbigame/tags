@@ -1,0 +1,10 @@
+id: 1398
+slug: bacon-hero-power-activated
+enumName: BACON_HERO_POWER_ACTIVATED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 2038
+slug: bacon-skin
+enumName: BACON_SKIN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

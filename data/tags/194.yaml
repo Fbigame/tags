@@ -1,0 +1,10 @@
+id: 194
+slug: divine-shield
+enumName: DIVINE_SHIELD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

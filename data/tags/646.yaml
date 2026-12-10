@@ -1,0 +1,10 @@
+id: 646
+slug: empowered-treasure
+enumName: EMPOWERED_TREASURE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

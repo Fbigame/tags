@@ -1,0 +1,10 @@
+id: 4503
+slug: bacon-timewarped
+enumName: BACON_TIMEWARPED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

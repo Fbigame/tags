@@ -1,0 +1,10 @@
+id: 374
+slug: multiply-hero-damage
+enumName: MULTIPLY_HERO_DAMAGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

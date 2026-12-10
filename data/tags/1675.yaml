@@ -1,0 +1,10 @@
+id: 1675
+slug: lifesteal-damages-opposing-hero
+enumName: LIFESTEAL_DAMAGES_OPPOSING_HERO
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

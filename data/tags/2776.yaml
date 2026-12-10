@@ -1,0 +1,10 @@
+id: 2776
+slug: hero-attack-given-additional
+enumName: HERO_ATTACK_GIVEN_ADDITIONAL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

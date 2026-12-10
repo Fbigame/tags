@@ -1,0 +1,10 @@
+id: 1831
+slug: cant-trigger-deathrattle
+enumName: CANT_TRIGGER_DEATHRATTLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4029
+slug: additional-hero-power-entity-1
+enumName: ADDITIONAL_HERO_POWER_ENTITY_1
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

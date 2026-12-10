@@ -1,0 +1,10 @@
+id: 4058
+slug: corpse-spender
+enumName: CORPSE_SPENDER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

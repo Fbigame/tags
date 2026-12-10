@@ -1,0 +1,10 @@
+id: 4942
+slug: bmec-early-concede-warning-available
+enumName: BMEC_EARLY_CONCEDE_WARNING_AVAILABLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

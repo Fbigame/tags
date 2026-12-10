@@ -1,0 +1,10 @@
+id: 4529
+slug: bacon-turns-until-alt-tavern
+enumName: BACON_TURNS_UNTIL_ALT_TAVERN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

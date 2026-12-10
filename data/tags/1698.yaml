@@ -1,0 +1,10 @@
+id: 1698
+slug: lettuce-ability-tile-visual-all-visible
+enumName: LETTUCE_ABILITY_TILE_VISUAL_ALL_VISIBLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 199
+slug: class
+enumName: CLASS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

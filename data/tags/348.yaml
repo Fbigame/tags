@@ -1,0 +1,10 @@
+id: 348
+slug: zones-revealed
+enumName: ZONES_REVEALED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

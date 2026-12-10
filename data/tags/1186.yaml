@@ -1,0 +1,10 @@
+id: 1186
+slug: deprecated-twinspell-copy
+enumName: DEPRECATED_TWINSPELL_COPY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

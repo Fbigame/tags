@@ -1,0 +1,10 @@
+id: 2346
+slug: bacon-player-num-hero-buddies-gained
+enumName: BACON_PLAYER_NUM_HERO_BUDDIES_GAINED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

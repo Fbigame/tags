@@ -1,0 +1,10 @@
+id: 4069
+slug: bacon-turns-till-active
+enumName: BACON_TURNS_TILL_ACTIVE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

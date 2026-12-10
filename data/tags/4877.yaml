@@ -1,0 +1,10 @@
+id: 4877
+slug: was-ever-an-interactable-object
+enumName: WAS_EVER_AN_INTERACTABLE_OBJECT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

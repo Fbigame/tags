@@ -1,0 +1,10 @@
+id: 2509
+slug: was-discover-option
+enumName: WAS_DISCOVER_OPTION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

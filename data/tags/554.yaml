@@ -1,0 +1,10 @@
+id: 554
+slug: death-knight
+enumName: DEATH_KNIGHT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

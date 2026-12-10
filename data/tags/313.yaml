@@ -1,0 +1,10 @@
+id: 313
+slug: creator
+enumName: CREATOR
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

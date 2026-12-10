@@ -1,0 +1,10 @@
+id: 3982
+slug: bacon-show-refresh-left-banner
+enumName: BACON_SHOW_REFRESH_LEFT_BANNER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 2859
+slug: magnetic-to-race
+enumName: MAGNETIC_TO_RACE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

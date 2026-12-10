@@ -1,0 +1,10 @@
+id: 1508
+slug: can-target-cards-in-hand
+enumName: CAN_TARGET_CARDS_IN_HAND
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

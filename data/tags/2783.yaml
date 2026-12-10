@@ -1,0 +1,10 @@
+id: 2783
+slug: shifting-location
+enumName: SHIFTING_LOCATION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

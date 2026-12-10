@@ -1,0 +1,10 @@
+id: 1807
+slug: lettuce-ability-used-last-turn
+enumName: LETTUCE_ABILITY_USED_LAST_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

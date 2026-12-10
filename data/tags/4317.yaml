@@ -1,0 +1,10 @@
+id: 4317
+slug: tho-ally-ended-turn
+enumName: THO_ALLY_ENDED_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

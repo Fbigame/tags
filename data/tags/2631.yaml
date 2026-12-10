@@ -1,0 +1,10 @@
+id: 2631
+slug: lettuce-keyword-silence
+enumName: LETTUCE_KEYWORD_SILENCE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

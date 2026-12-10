@@ -1,0 +1,10 @@
+id: 1125
+slug: deck-list-sort-order
+enumName: DECK_LIST_SORT_ORDER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

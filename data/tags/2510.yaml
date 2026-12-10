@@ -1,0 +1,10 @@
+id: 2510
+slug: mercs-explorer
+enumName: MERCS_EXPLORER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 4359
+slug: hamuul-requirement
+enumName: HAMUUL_REQUIREMENT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

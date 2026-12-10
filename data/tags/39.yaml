@@ -1,0 +1,10 @@
+id: 39
+slug: proposed-attacker
+enumName: PROPOSED_ATTACKER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

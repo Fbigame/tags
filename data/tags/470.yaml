@@ -1,0 +1,10 @@
+id: 470
+slug: finish-attack-spell-on-damage
+enumName: FINISH_ATTACK_SPELL_ON_DAMAGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

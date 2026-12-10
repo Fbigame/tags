@@ -1,0 +1,10 @@
+id: 2785
+slug: forge
+enumName: FORGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

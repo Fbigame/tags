@@ -1,0 +1,10 @@
+id: 791
+slug: rush
+enumName: RUSH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 2355
+slug: whelp
+enumName: WHELP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

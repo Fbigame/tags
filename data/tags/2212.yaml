@@ -1,0 +1,10 @@
+id: 2212
+slug: has-frost-plague
+enumName: HAS_FROST_PLAGUE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

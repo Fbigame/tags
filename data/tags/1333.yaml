@@ -1,0 +1,10 @@
+id: 1333
+slug: outcast
+enumName: OUTCAST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

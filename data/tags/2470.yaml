@@ -1,0 +1,10 @@
+id: 2470
+slug: lettuce-ability-tile-visual-public-speed
+enumName: LETTUCE_ABILITY_TILE_VISUAL_PUBLIC_SPEED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

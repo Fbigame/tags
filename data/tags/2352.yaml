@@ -1,0 +1,10 @@
+id: 2352
+slug: location-action-cost
+enumName: LOCATION_ACTION_COST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

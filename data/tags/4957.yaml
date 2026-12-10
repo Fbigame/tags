@@ -1,0 +1,10 @@
+id: 4957
+slug: assembled-minion
+enumName: ASSEMBLED_MINION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

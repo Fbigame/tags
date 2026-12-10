@@ -1,0 +1,10 @@
+id: 297
+slug: num-attacks-this-turn
+enumName: NUM_ATTACKS_THIS_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 2312
+slug: lettuce-refresh
+enumName: LETTUCE_REFRESH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

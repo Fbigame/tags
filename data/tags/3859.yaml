@@ -1,0 +1,10 @@
+id: 3859
+slug: divine-shield-damage
+enumName: DIVINE_SHIELD_DAMAGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

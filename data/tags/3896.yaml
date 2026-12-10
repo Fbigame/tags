@@ -1,0 +1,10 @@
+id: 3896
+slug: bacon-unlock-mulligan-hero-enabled
+enumName: BACON_UNLOCK_MULLIGAN_HERO_ENABLED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

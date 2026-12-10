@@ -1,0 +1,10 @@
+id: 1743
+slug: deck-action-cost
+enumName: DECK_ACTION_COST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

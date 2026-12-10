@@ -1,0 +1,10 @@
+id: 4076
+slug: pet-small-xp-trigger-count
+enumName: PET_SMALL_XP_TRIGGER_COUNT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

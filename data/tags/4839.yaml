@@ -1,0 +1,10 @@
+id: 4839
+slug: interactable-object-passive-animation-type
+enumName: INTERACTABLE_OBJECT_PASSIVE_ANIMATION_TYPE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

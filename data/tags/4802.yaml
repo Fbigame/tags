@@ -1,0 +1,10 @@
+id: 4802
+slug: sideboard-cards-count-as-max
+enumName: SIDEBOARD_CARDS_COUNT_AS_MAX
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

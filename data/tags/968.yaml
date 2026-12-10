@@ -1,0 +1,10 @@
+id: 968
+slug: start-of-game-keyword
+enumName: START_OF_GAME_KEYWORD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

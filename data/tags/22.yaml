@@ -1,0 +1,10 @@
+id: 22
+slug: fatigue
+enumName: FATIGUE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 3456
+slug: bacon-show-cost-on-discover
+enumName: BACON_SHOW_COST_ON_DISCOVER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

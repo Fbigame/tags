@@ -1,0 +1,10 @@
+id: 2570
+slug: mercs-bench
+enumName: MERCS_BENCH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 789
+slug: secret-deathrattle
+enumName: SECRET_DEATHRATTLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

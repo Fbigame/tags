@@ -1,0 +1,10 @@
+id: 1042
+slug: previous-puzzle-completed
+enumName: PREVIOUS_PUZZLE_COMPLETED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

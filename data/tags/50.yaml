@@ -1,0 +1,10 @@
+id: 50
+slug: controller
+enumName: CONTROLLER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

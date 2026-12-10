@@ -1,0 +1,10 @@
+id: 2387
+slug: bacon-omit-when-out-of-rotation
+enumName: BACON_OMIT_WHEN_OUT_OF_ROTATION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

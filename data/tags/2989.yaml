@@ -1,0 +1,10 @@
+id: 2989
+slug: bacon-current-combat-player-id
+enumName: BACON_CURRENT_COMBAT_PLAYER_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

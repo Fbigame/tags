@@ -1,0 +1,10 @@
+id: 1514
+slug: disable-nonhero-golden-animations
+enumName: DISABLE_NONHERO_GOLDEN_ANIMATIONS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

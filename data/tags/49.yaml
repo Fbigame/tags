@@ -1,0 +1,10 @@
+id: 49
+slug: zone
+enumName: ZONE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 389
+slug: forgetful
+enumName: FORGETFUL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

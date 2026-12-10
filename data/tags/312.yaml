@@ -1,0 +1,10 @@
+id: 312
+slug: shouldexitcombat
+enumName: SHOULDEXITCOMBAT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

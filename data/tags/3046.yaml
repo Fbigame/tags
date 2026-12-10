@@ -1,0 +1,10 @@
+id: 3046
+slug: bacon-trigger-upbeat
+enumName: BACON_TRIGGER_UPBEAT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

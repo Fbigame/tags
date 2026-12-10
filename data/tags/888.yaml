@@ -1,0 +1,10 @@
+id: 888
+slug: phased-restart
+enumName: PHASED_RESTART
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 1356
+slug: allow-move-minion
+enumName: ALLOW_MOVE_MINION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

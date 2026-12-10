@@ -1,0 +1,10 @@
+id: 2144
+slug: spell-resistance-fel
+enumName: SPELL_RESISTANCE_FEL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

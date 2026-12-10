@@ -1,0 +1,10 @@
+id: 243
+slug: cant-be-readied
+enumName: CANT_BE_READIED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

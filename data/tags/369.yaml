@@ -1,0 +1,10 @@
+id: 369
+slug: num-minions-killed-this-turn
+enumName: NUM_MINIONS_KILLED_THIS_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

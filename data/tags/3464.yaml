@@ -1,0 +1,10 @@
+id: 3464
+slug: num-turns-last-affected-by
+enumName: NUM_TURNS_LAST_AFFECTED_BY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

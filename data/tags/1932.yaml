@@ -1,0 +1,10 @@
+id: 1932
+slug: has-diamond-quality
+enumName: HAS_DIAMOND_QUALITY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

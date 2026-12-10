@@ -1,0 +1,10 @@
+id: 4806
+slug: silver-hand-recruit-hp-buff
+enumName: SILVER_HAND_RECRUIT_HP_BUFF
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

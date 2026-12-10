@@ -1,0 +1,10 @@
+id: 54
+slug: history-proxy
+enumName: HISTORY_PROXY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

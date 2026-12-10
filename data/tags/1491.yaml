@@ -1,0 +1,10 @@
+id: 1491
+slug: bacon-hero-can-be-drafted
+enumName: BACON_HERO_CAN_BE_DRAFTED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

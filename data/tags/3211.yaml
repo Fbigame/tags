@@ -1,0 +1,10 @@
+id: 3211
+slug: hero-doesnt-move-on-attack
+enumName: HERO_DOESNT_MOVE_ON_ATTACK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

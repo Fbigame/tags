@@ -1,0 +1,10 @@
+id: 5069
+slug: spellpower-arcane-tooltip
+enumName: SPELLPOWER_ARCANE_TOOLTIP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 3905
+slug: bacon-num-paid-rerolls-used
+enumName: BACON_NUM_PAID_REROLLS_USED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

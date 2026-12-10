@@ -1,0 +1,10 @@
+id: 1471
+slug: bacon-tripled-base-minion-id
+enumName: BACON_TRIPLED_BASE_MINION_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

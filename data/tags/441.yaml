@@ -1,0 +1,10 @@
+id: 441
+slug: jade-golem
+enumName: JADE_GOLEM
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

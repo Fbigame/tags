@@ -1,0 +1,10 @@
+id: 4690
+slug: disguised
+enumName: DISGUISED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

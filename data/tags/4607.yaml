@@ -1,0 +1,10 @@
+id: 4607
+slug: bacon-mission
+enumName: BACON_MISSION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

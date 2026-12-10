@@ -1,0 +1,10 @@
+id: 2483
+slug: bacon-died-last-combat
+enumName: BACON_DIED_LAST_COMBAT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 370
+slug: affected-by-spell-power
+enumName: AFFECTED_BY_SPELL_POWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 247
+slug: cant-be-destroyed
+enumName: CANT_BE_DESTROYED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

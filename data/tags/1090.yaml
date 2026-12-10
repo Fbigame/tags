@@ -1,0 +1,10 @@
+id: 1090
+slug: dormant-visual
+enumName: DORMANT_VISUAL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

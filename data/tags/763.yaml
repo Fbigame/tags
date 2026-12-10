@@ -1,0 +1,10 @@
+id: 763
+slug: recruit
+enumName: RECRUIT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

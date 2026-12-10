@@ -1,0 +1,10 @@
+id: 2219
+slug: lettuce-keyword-critical-damage
+enumName: LETTUCE_KEYWORD_CRITICAL_DAMAGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

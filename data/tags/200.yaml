@@ -1,0 +1,10 @@
+id: 200
+slug: cardrace
+enumName: CARDRACE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

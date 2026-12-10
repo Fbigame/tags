@@ -1,0 +1,10 @@
+id: 1614
+slug: force-no-custom-summon-spells
+enumName: FORCE_NO_CUSTOM_SUMMON_SPELLS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

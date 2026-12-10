@@ -1,0 +1,10 @@
+id: 217
+slug: deathrattle
+enumName: DEATHRATTLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

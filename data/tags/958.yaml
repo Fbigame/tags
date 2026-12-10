@@ -1,0 +1,10 @@
+id: 958
+slug: amount-healed-this-game
+enumName: AMOUNT_HEALED_THIS_GAME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

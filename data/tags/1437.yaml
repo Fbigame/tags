@@ -1,0 +1,10 @@
+id: 1437
+slug: bacon-action-card
+enumName: BACON_ACTION_CARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

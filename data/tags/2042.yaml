@@ -1,0 +1,10 @@
+id: 2042
+slug: game-seed
+enumName: GAME_SEED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

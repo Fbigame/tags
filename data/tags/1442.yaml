@@ -1,0 +1,10 @@
+id: 1442
+slug: tech-level-mana-gem
+enumName: TECH_LEVEL_MANA_GEM
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

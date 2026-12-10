@@ -1,0 +1,10 @@
+id: 1075
+slug: card-does-nothing
+enumName: CARD_DOES_NOTHING
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

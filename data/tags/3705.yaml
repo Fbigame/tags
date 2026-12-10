@@ -1,0 +1,10 @@
+id: 3705
+slug: bacon-is-potential-trinket
+enumName: BACON_IS_POTENTIAL_TRINKET
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

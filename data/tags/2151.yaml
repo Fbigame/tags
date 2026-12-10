@@ -1,0 +1,10 @@
+id: 2151
+slug: spell-weakness-fel
+enumName: SPELL_WEAKNESS_FEL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

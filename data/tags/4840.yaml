@@ -1,0 +1,10 @@
+id: 4840
+slug: darkbishop-requirement
+enumName: DARKBISHOP_REQUIREMENT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

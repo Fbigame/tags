@@ -1,0 +1,10 @@
+id: 1565
+slug: copied-from-entity-id
+enumName: COPIED_FROM_ENTITY_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4483
+slug: sideboard-ignores-class-rule
+enumName: SIDEBOARD_IGNORES_CLASS_RULE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

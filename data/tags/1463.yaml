@@ -1,0 +1,10 @@
+id: 1463
+slug: battlegrounds-premium-emotes
+enumName: BATTLEGROUNDS_PREMIUM_EMOTES
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

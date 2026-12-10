@@ -1,0 +1,10 @@
+id: 1429
+slug: bacon-triple-upgrade-minion-id
+enumName: BACON_TRIPLE_UPGRADE_MINION_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

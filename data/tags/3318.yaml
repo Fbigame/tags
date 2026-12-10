@@ -1,0 +1,10 @@
+id: 3318
+slug: miniaturize
+enumName: MINIATURIZE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

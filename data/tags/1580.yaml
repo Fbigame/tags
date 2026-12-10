@@ -1,0 +1,10 @@
+id: 1580
+slug: battlegrounds-hero-override-4
+enumName: BATTLEGROUNDS_HERO_OVERRIDE_4
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

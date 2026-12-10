@@ -1,0 +1,10 @@
+id: 227
+slug: cant-attack
+enumName: CANT_ATTACK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

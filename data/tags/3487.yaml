@@ -1,0 +1,10 @@
+id: 3487
+slug: hero-passive-id
+enumName: HERO_PASSIVE_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

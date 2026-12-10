@@ -1,0 +1,10 @@
+id: 2518
+slug: bacon-buddy-enabled
+enumName: BACON_BUDDY_ENABLED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

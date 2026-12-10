@@ -1,0 +1,10 @@
+id: 1693
+slug: force-green-glow-active
+enumName: FORCE_GREEN_GLOW_ACTIVE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

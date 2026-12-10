@@ -1,0 +1,10 @@
+id: 1452
+slug: collection-related-card-database-id
+enumName: COLLECTION_RELATED_CARD_DATABASE_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

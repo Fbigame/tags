@@ -1,0 +1,10 @@
+id: 1816
+slug: show-discover-from-deck
+enumName: SHOW_DISCOVER_FROM_DECK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

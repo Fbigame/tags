@@ -1,0 +1,10 @@
+id: 433
+slug: ignore-taunt
+enumName: IGNORE_TAUNT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

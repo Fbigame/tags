@@ -1,0 +1,10 @@
+id: 832
+slug: hero-emote-silenced
+enumName: HERO_EMOTE_SILENCED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 564
+slug: stampede
+enumName: STAMPEDE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

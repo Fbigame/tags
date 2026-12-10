@@ -1,0 +1,10 @@
+id: 3601
+slug: demon-hunter-tourist
+enumName: DEMON_HUNTER_TOURIST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

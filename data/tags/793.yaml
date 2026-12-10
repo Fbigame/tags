@@ -1,0 +1,10 @@
+id: 793
+slug: hero-deck-id
+enumName: HERO_DECK_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

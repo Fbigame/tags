@@ -1,0 +1,10 @@
+id: 2347
+slug: bacon-subset-undead
+enumName: BACON_SUBSET_UNDEAD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

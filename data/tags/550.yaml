@@ -1,0 +1,10 @@
+id: 550
+slug: shifting-weapon
+enumName: SHIFTING_WEAPON
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

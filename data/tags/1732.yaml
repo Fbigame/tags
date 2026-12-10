@@ -1,0 +1,10 @@
+id: 1732
+slug: lettuce-skip-mercenary-reserve
+enumName: LETTUCE_SKIP_MERCENARY_RESERVE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

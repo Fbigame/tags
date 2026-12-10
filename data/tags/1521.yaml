@@ -1,0 +1,10 @@
+id: 1521
+slug: suppress-summon-vo-for-player
+enumName: SUPPRESS_SUMMON_VO_FOR_PLAYER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

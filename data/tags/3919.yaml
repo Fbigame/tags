@@ -1,0 +1,10 @@
+id: 3919
+slug: additional-hero-power-index
+enumName: ADDITIONAL_HERO_POWER_INDEX
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

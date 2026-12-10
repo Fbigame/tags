@@ -1,0 +1,10 @@
+id: 23
+slug: current-player
+enumName: CURRENT_PLAYER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4947
+slug: uldir-quarantine-tracker
+enumName: ULDIR_QUARANTINE_TRACKER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

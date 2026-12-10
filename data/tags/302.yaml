@@ -1,0 +1,10 @@
+id: 302
+slug: next-ally-buff
+enumName: NEXT_ALLY_BUFF
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

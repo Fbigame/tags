@@ -1,0 +1,10 @@
+id: 2191
+slug: maxresources-death
+enumName: MAXRESOURCES_DEATH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

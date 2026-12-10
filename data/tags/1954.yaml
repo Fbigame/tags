@@ -1,0 +1,10 @@
+id: 1954
+slug: enrage-tooltip
+enumName: ENRAGE_TOOLTIP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

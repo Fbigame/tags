@@ -1,0 +1,10 @@
+id: 272
+slug: num-turns-left
+enumName: NUM_TURNS_LEFT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

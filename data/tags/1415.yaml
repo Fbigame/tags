@@ -1,0 +1,10 @@
+id: 1415
+slug: bacon-odd-player-out
+enumName: BACON_ODD_PLAYER_OUT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

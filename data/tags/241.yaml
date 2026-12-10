@@ -1,0 +1,10 @@
+id: 241
+slug: cant-be-set-aside
+enumName: CANT_BE_SET_ASIDE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

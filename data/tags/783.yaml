@@ -1,0 +1,10 @@
+id: 783
+slug: dungeon-passive-buff
+enumName: DUNGEON_PASSIVE_BUFF
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

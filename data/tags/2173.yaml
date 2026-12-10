@@ -1,0 +1,10 @@
+id: 2173
+slug: lettuce-spelldamagefire
+enumName: LETTUCE_SPELLDAMAGEFIRE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

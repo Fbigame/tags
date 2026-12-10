@@ -1,0 +1,10 @@
+id: 2911
+slug: bacon-costs-health-to-buy
+enumName: BACON_COSTS_HEALTH_TO_BUY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

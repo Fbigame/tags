@@ -1,0 +1,10 @@
+id: 2224
+slug: lettuce-show-opposing-fake-hand
+enumName: LETTUCE_SHOW_OPPOSING_FAKE_HAND
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

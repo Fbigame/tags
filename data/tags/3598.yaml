@@ -1,0 +1,10 @@
+id: 3598
+slug: warlock-tourist
+enumName: WARLOCK_TOURIST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 219
+slug: secret
+enumName: SECRET
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

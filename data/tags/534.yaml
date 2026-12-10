@@ -1,0 +1,10 @@
+id: 534
+slug: quest-progress
+enumName: QUEST_PROGRESS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

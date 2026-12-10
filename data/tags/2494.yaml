@@ -1,0 +1,10 @@
+id: 2494
+slug: lettuce-equipment-tier
+enumName: LETTUCE_EQUIPMENT_TIER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

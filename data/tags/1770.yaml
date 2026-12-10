@@ -1,0 +1,10 @@
+id: 1770
+slug: progressbar-progress
+enumName: PROGRESSBAR_PROGRESS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

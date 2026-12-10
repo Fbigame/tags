@@ -1,0 +1,10 @@
+id: 325
+slug: targeting-arrow-text
+enumName: TARGETING_ARROW_TEXT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

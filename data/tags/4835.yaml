@@ -1,0 +1,10 @@
+id: 4835
+slug: chef-nethrek-requirement
+enumName: CHEF_NETHREK_REQUIREMENT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 3626
+slug: imbue
+enumName: IMBUE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

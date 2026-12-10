@@ -1,0 +1,10 @@
+id: 4195
+slug: spell-shield
+enumName: SPELL_SHIELD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

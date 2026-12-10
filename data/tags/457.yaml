@@ -1,0 +1,10 @@
+id: 457
+slug: auto-attack
+enumName: AUTO_ATTACK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

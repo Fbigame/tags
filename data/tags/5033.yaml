@@ -1,0 +1,10 @@
+id: 5033
+slug: banned-in-free-tavern-brawl
+enumName: BANNED_IN_FREE_TAVERN_BRAWL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

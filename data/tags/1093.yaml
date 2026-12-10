@@ -1,0 +1,10 @@
+id: 1093
+slug: customtext1
+enumName: CUSTOMTEXT1
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

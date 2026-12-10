@@ -1,0 +1,10 @@
+id: 4286
+slug: bacon-player-extra-gold-next-turn
+enumName: BACON_PLAYER_EXTRA_GOLD_NEXT_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

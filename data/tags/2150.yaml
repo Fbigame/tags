@@ -1,0 +1,10 @@
+id: 2150
+slug: spell-weakness-shadow
+enumName: SPELL_WEAKNESS_SHADOW
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

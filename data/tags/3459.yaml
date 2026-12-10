@@ -1,0 +1,10 @@
+id: 3459
+slug: min-sideboard-cards
+enumName: MIN_SIDEBOARD_CARDS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 2890
+slug: card-name-data-1
+enumName: CARD_NAME_DATA_1
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

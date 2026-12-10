@@ -1,0 +1,10 @@
+id: 350
+slug: adjacent-buff
+enumName: ADJACENT_BUFF
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 477
+slug: all-targets-random
+enumName: ALL_TARGETS_RANDOM
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 473
+slug: modify-definition-attack
+enumName: MODIFY_DEFINITION_ATTACK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

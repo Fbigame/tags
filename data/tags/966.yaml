@@ -1,0 +1,10 @@
+id: 966
+slug: zombeast-debug-max-iterations
+enumName: ZOMBEAST_DEBUG_MAX_ITERATIONS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 330
+slug: enchantment-birth-visual
+enumName: ENCHANTMENT_BIRTH_VISUAL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

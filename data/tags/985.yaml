@@ -1,0 +1,10 @@
+id: 985
+slug: concede-button-alternative-text
+enumName: CONCEDE_BUTTON_ALTERNATIVE_TEXT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 1529
+slug: force-no-custom-spells
+enumName: FORCE_NO_CUSTOM_SPELLS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

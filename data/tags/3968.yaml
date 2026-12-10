@@ -1,0 +1,10 @@
+id: 3968
+slug: non-keyword-charge
+enumName: NON_KEYWORD_CHARGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

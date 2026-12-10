@@ -1,0 +1,10 @@
+id: 4444
+slug: bacon-alt-tavern-coin-used
+enumName: BACON_ALT_TAVERN_COIN_USED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

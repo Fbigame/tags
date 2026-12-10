@@ -1,0 +1,10 @@
+id: 4805
+slug: silver-hand-recruit-atk-buff
+enumName: SILVER_HAND_RECRUIT_ATK_BUFF
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

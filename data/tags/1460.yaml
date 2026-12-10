@@ -1,0 +1,10 @@
+id: 1460
+slug: bacon-triple-candidate
+enumName: BACON_TRIPLE_CANDIDATE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

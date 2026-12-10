@@ -1,0 +1,10 @@
+id: 221
+slug: cant-heal
+enumName: CANT_HEAL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

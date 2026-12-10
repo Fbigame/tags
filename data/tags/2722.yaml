@@ -1,0 +1,10 @@
+id: 2722
+slug: death-spell-override
+enumName: DEATH_SPELL_OVERRIDE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 1595
+slug: bacon-subset-mech
+enumName: BACON_SUBSET_MECH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

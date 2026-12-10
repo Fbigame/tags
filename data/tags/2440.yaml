@@ -1,0 +1,10 @@
+id: 2440
+slug: dont-suppress-summon-vo
+enumName: DONT_SUPPRESS_SUMMON_VO
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

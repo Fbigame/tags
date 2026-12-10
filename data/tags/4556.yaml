@@ -1,0 +1,11 @@
+id: 4556
+slug: craft
+enumName: CRAFT
+# GAME_TAG aliases: ASSEMBLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

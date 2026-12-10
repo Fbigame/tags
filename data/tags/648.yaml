@@ -1,0 +1,10 @@
+id: 648
+slug: one-sided-ghostly
+enumName: ONE_SIDED_GHOSTLY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 2630
+slug: bacon-subset-totem
+enumName: BACON_SUBSET_TOTEM
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

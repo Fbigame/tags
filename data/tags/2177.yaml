@@ -1,0 +1,10 @@
+id: 2177
+slug: lettuce-spelldamageshadow
+enumName: LETTUCE_SPELLDAMAGESHADOW
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

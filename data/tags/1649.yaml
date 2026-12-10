@@ -1,0 +1,10 @@
+id: 1649
+slug: bacon-player-results-hero-override
+enumName: BACON_PLAYER_RESULTS_HERO_OVERRIDE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

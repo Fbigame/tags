@@ -1,0 +1,10 @@
+id: 399
+slug: num-cards-drawn-this-turn
+enumName: NUM_CARDS_DRAWN_THIS_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

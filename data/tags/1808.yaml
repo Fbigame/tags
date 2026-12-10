@@ -1,0 +1,10 @@
+id: 1808
+slug: lettuce-node-type
+enumName: LETTUCE_NODE_TYPE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

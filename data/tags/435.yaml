@@ -1,0 +1,10 @@
+id: 435
+slug: transformed-from-card
+enumName: TRANSFORMED_FROM_CARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

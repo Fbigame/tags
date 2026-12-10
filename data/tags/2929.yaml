@@ -1,0 +1,10 @@
+id: 2929
+slug: deck-swap-active
+enumName: DECK_SWAP_ACTIVE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

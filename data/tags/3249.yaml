@@ -1,0 +1,10 @@
+id: 3249
+slug: current-excavate-tier
+enumName: CURRENT_EXCAVATE_TIER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

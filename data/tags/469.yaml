@@ -1,0 +1,10 @@
+id: 469
+slug: defining-enchantment
+enumName: DEFINING_ENCHANTMENT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

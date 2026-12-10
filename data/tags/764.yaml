@@ -1,0 +1,10 @@
+id: 764
+slug: loot-card-1
+enumName: LOOT_CARD_1
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

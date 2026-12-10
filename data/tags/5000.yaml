@@ -1,0 +1,10 @@
+id: 5000
+slug: bacon-global-old-god-summon-req
+enumName: BACON_GLOBAL_OLD_GOD_SUMMON_REQ
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

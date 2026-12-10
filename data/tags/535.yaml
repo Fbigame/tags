@@ -1,0 +1,10 @@
+id: 535
+slug: quest-progress-total
+enumName: QUEST_PROGRESS_TOTAL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

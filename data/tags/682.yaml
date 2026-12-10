@@ -1,0 +1,10 @@
+id: 682
+slug: hide-health
+enumName: HIDE_HEALTH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

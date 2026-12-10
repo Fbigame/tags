@@ -1,0 +1,10 @@
+id: 2105
+slug: banned-in-wild
+enumName: BANNED_IN_WILD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

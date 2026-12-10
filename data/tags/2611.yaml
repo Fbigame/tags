@@ -1,0 +1,10 @@
+id: 2611
+slug: evil-twin-mustache
+enumName: EVIL_TWIN_MUSTACHE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

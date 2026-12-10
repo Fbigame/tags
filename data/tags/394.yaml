@@ -1,0 +1,10 @@
+id: 394
+slug: num-times-hero-power-used-this-game
+enumName: NUM_TIMES_HERO_POWER_USED_THIS_GAME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 1280
+slug: drustvar-horror-debug-current-spell-database-id
+enumName: DRUSTVAR_HORROR_DEBUG_CURRENT_SPELL_DATABASE_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

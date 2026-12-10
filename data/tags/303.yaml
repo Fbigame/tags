@@ -1,0 +1,10 @@
+id: 303
+slug: magnet
+enumName: MAGNET
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

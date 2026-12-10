@@ -1,0 +1,10 @@
+id: 1467
+slug: bacon-coin-on-enemy-minions
+enumName: BACON_COIN_ON_ENEMY_MINIONS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

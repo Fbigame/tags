@@ -1,0 +1,10 @@
+id: 2458
+slug: has-drag-to-buy
+enumName: HAS_DRAG_TO_BUY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4238
+slug: repeatable
+enumName: REPEATABLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

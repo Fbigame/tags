@@ -1,0 +1,10 @@
+id: 379
+slug: cant-be-targeted-by-battlecries
+enumName: CANT_BE_TARGETED_BY_BATTLECRIES
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

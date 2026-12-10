@@ -1,0 +1,10 @@
+id: 924
+slug: prophecy
+enumName: PROPHECY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

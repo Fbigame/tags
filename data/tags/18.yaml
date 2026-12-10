@@ -1,0 +1,10 @@
+id: 18
+slug: last-affected-by
+enumName: LAST_AFFECTED_BY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

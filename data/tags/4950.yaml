@@ -1,0 +1,10 @@
+id: 4950
+slug: uldir-quarantine-pip-unholy
+enumName: ULDIR_QUARANTINE_PIP_UNHOLY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

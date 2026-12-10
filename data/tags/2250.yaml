@@ -1,0 +1,10 @@
+id: 2250
+slug: current-temp-spellpower-arcane
+enumName: CURRENT_TEMP_SPELLPOWER_ARCANE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4078
+slug: pet-large-xp-trigger-count
+enumName: PET_LARGE_XP_TRIGGER_COUNT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4785
+slug: war-mode-active
+enumName: WAR_MODE_ACTIVE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

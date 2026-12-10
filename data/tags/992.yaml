@@ -1,0 +1,10 @@
+id: 992
+slug: hall-of-fame
+enumName: HALL_OF_FAME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

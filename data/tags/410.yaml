@@ -1,0 +1,10 @@
+id: 410
+slug: revealed
+enumName: REVEALED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

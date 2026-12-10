@@ -1,0 +1,10 @@
+id: 3471
+slug: hide-health-number
+enumName: HIDE_HEALTH_NUMBER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

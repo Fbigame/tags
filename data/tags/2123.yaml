@@ -1,0 +1,10 @@
+id: 2123
+slug: lettuce-overtime
+enumName: LETTUCE_OVERTIME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

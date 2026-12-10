@@ -1,0 +1,10 @@
+id: 222
+slug: cant-damage
+enumName: CANT_DAMAGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

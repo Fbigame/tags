@@ -1,0 +1,10 @@
+id: 3565
+slug: bacon-is-magic-item-discover
+enumName: BACON_IS_MAGIC_ITEM_DISCOVER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

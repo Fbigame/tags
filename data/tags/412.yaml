@@ -1,0 +1,10 @@
+id: 412
+slug: num-friendly-minions-that-died-this-game
+enumName: NUM_FRIENDLY_MINIONS_THAT_DIED_THIS_GAME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

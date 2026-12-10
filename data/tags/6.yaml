@@ -1,0 +1,10 @@
+id: 6
+slug: mission-event
+enumName: MISSION_EVENT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

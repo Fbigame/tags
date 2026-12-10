@@ -1,0 +1,10 @@
+id: 1524
+slug: corrupt
+enumName: CORRUPT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

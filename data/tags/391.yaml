@@ -1,0 +1,10 @@
+id: 391
+slug: obfuscated
+enumName: OBFUSCATED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

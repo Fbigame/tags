@@ -1,0 +1,10 @@
+id: 1424
+slug: highlight-attacking-minion-during-combat
+enumName: HIGHLIGHT_ATTACKING_MINION_DURING_COMBAT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

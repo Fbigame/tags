@@ -1,0 +1,10 @@
+id: 372
+slug: start-with-1-health
+enumName: START_WITH_1_HEALTH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 2196
+slug: cost-blood
+enumName: COST_BLOOD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

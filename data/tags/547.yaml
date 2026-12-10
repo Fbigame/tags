@@ -1,0 +1,10 @@
+id: 547
+slug: is-current-turn-an-extra-turn
+enumName: IS_CURRENT_TURN_AN_EXTRA_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

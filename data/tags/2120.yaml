@@ -1,0 +1,10 @@
+id: 2120
+slug: lettuce-current-bounty-id
+enumName: LETTUCE_CURRENT_BOUNTY_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

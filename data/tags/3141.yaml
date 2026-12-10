@@ -1,0 +1,10 @@
+id: 3141
+slug: activatable-minion-ability-used-2
+enumName: ACTIVATABLE_MINION_ABILITY_USED_2
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

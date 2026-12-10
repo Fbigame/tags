@@ -1,0 +1,10 @@
+id: 4169
+slug: is-extra-triggered-power
+enumName: IS_EXTRA_TRIGGERED_POWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 1828
+slug: armor-gained-this-game
+enumName: ARMOR_GAINED_THIS_GAME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

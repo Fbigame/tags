@@ -1,0 +1,10 @@
+id: 2139
+slug: spell-resistance-fire
+enumName: SPELL_RESISTANCE_FIRE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

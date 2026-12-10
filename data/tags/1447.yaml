@@ -1,0 +1,10 @@
+id: 1447
+slug: player-triples
+enumName: PLAYER_TRIPLES
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 3848
+slug: bacon-num-max-reroll-per-hero
+enumName: BACON_NUM_MAX_REROLL_PER_HERO
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4415
+slug: lock-visual-state
+enumName: LOCK_VISUAL_STATE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

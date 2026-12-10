@@ -1,0 +1,10 @@
+id: 2778
+slug: hero-armor-given-additional
+enumName: HERO_ARMOR_GIVEN_ADDITIONAL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

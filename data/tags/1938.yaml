@@ -1,0 +1,10 @@
+id: 1938
+slug: current-spellpower-frost
+enumName: CURRENT_SPELLPOWER_FROST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

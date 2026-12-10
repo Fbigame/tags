@@ -1,0 +1,10 @@
+id: 29
+slug: starthandsize
+enumName: STARTHANDSIZE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

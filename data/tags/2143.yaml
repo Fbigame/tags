@@ -1,0 +1,10 @@
+id: 2143
+slug: spell-resistance-shadow
+enumName: SPELL_RESISTANCE_SHADOW
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

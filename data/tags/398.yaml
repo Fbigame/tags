@@ -1,0 +1,10 @@
+id: 398
+slug: num-friendly-minions-that-died-this-turn
+enumName: NUM_FRIENDLY_MINIONS_THAT_DIED_THIS_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

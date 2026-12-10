@@ -1,0 +1,10 @@
+id: 4448
+slug: azure-arcane-spell-buff
+enumName: AZURE_ARCANE_SPELL_BUFF
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

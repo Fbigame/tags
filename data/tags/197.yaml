@@ -1,0 +1,10 @@
+id: 197
+slug: charge
+enumName: CHARGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

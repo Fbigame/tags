@@ -1,0 +1,10 @@
+id: 2493
+slug: lettuce-ability-tier
+enumName: LETTUCE_ABILITY_TIER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 43
+slug: exhausted
+enumName: EXHAUSTED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

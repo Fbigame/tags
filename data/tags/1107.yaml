@@ -1,0 +1,10 @@
+id: 1107
+slug: hide-watermark
+enumName: HIDE_WATERMARK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

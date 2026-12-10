@@ -1,0 +1,10 @@
+id: 321
+slug: collectible
+enumName: COLLECTIBLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

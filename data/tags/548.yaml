@@ -1,0 +1,10 @@
+id: 548
+slug: extra-turns-taken-this-game
+enumName: EXTRA_TURNS_TAKEN_THIS_GAME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

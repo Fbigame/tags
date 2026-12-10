@@ -1,0 +1,10 @@
+id: 2188
+slug: maxresources-blood
+enumName: MAXRESOURCES_BLOOD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

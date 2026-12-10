@@ -1,0 +1,10 @@
+id: 3847
+slug: draenei-trigger-hint
+enumName: DRAENEI_TRIGGER_HINT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

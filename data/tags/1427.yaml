@@ -1,0 +1,10 @@
+id: 1427
+slug: spellburst
+enumName: SPELLBURST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

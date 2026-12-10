@@ -1,0 +1,10 @@
+id: 362
+slug: aura
+enumName: AURA
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

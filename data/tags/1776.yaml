@@ -1,0 +1,10 @@
+id: 1776
+slug: darkmoon-ticket
+enumName: DARKMOON_TICKET
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

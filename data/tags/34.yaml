@@ -1,0 +1,10 @@
+id: 34
+slug: protecting
+enumName: PROTECTING
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

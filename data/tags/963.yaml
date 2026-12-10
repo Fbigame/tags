@@ -1,0 +1,10 @@
+id: 963
+slug: echoing-ooze-spell
+enumName: ECHOING_OOZE_SPELL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

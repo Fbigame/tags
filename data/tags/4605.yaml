@@ -1,0 +1,10 @@
+id: 4605
+slug: bacon-maneuver
+enumName: BACON_MANEUVER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 2088
+slug: coin-card
+enumName: COIN_CARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

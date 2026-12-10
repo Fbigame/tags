@@ -1,0 +1,10 @@
+id: 420
+slug: electric-charge-level
+enumName: ELECTRIC_CHARGE_LEVEL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

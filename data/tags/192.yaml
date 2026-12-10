@@ -1,0 +1,10 @@
+id: 192
+slug: spellpower
+enumName: SPELLPOWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

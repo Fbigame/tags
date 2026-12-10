@@ -1,0 +1,10 @@
+id: 558
+slug: treasure-defintional-attack
+enumName: TREASURE_DEFINTIONAL_ATTACK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

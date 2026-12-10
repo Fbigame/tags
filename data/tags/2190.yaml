@@ -1,0 +1,10 @@
+id: 2190
+slug: maxresources-unholy
+enumName: MAXRESOURCES_UNHOLY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

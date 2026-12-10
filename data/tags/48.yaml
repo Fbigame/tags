@@ -1,0 +1,10 @@
+id: 48
+slug: cost
+enumName: COST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

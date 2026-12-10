@@ -1,0 +1,10 @@
+id: 3034
+slug: cthun-taunt-buff
+enumName: CTHUN_TAUNT_BUFF
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

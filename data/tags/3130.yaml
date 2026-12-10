@@ -1,0 +1,10 @@
+id: 3130
+slug: is-alternate-heropower
+enumName: IS_ALTERNATE_HEROPOWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

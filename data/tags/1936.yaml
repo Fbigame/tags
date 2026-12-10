@@ -1,0 +1,10 @@
+id: 1936
+slug: current-spellpower-arcane
+enumName: CURRENT_SPELLPOWER_ARCANE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

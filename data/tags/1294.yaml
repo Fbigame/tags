@@ -1,0 +1,10 @@
+id: 1294
+slug: ui-buff-health-up
+enumName: UI_BUFF_HEALTH_UP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

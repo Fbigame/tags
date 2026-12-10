@@ -1,0 +1,10 @@
+id: 2704
+slug: bacon-stealth-tooltip
+enumName: BACON_STEALTH_TOOLTIP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

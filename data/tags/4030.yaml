@@ -1,0 +1,10 @@
+id: 4030
+slug: is-relaunched-starship
+enumName: IS_RELAUNCHED_STARSHIP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

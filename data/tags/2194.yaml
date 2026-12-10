@@ -1,0 +1,10 @@
+id: 2194
+slug: resources-unholy
+enumName: RESOURCES_UNHOLY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

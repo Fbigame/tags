@@ -1,0 +1,10 @@
+id: 1283
+slug: drustvar-horror-debug-max-iterations
+enumName: DRUSTVAR_HORROR_DEBUG_MAX_ITERATIONS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

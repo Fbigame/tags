@@ -1,0 +1,10 @@
+id: 1099
+slug: player-base-shrine-deck-id
+enumName: PLAYER_BASE_SHRINE_DECK_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

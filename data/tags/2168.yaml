@@ -1,0 +1,10 @@
+id: 2168
+slug: lettuce-bounty-boss
+enumName: LETTUCE_BOUNTY_BOSS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

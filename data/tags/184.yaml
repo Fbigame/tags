@@ -1,0 +1,10 @@
+id: 184
+slug: cardtext
+enumName: CARDTEXT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

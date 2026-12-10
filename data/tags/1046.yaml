@@ -1,0 +1,10 @@
+id: 1046
+slug: health-display-color
+enumName: HEALTH_DISPLAY_COLOR
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

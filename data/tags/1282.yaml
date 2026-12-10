@@ -1,0 +1,10 @@
+id: 1282
+slug: heroic-hero-power
+enumName: HEROIC_HERO_POWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

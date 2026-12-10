@@ -1,0 +1,10 @@
+id: 845
+slug: minion-in-hand-buff
+enumName: MINION_IN_HAND_BUFF
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

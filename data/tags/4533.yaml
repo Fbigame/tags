@@ -1,0 +1,10 @@
+id: 4533
+slug: craftable-output-power
+enumName: CRAFTABLE_OUTPUT_POWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

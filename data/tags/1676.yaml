@@ -1,0 +1,10 @@
+id: 1676
+slug: lettuce-ability-summoned-minion
+enumName: LETTUCE_ABILITY_SUMMONED_MINION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

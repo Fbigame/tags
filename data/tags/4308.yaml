@@ -1,0 +1,10 @@
+id: 4308
+slug: bacon-player-enchantment-display-enabled
+enumName: BACON_PLAYER_ENCHANTMENT_DISPLAY_ENABLED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

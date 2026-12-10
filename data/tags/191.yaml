@@ -1,0 +1,10 @@
+id: 191
+slug: stealth
+enumName: STEALTH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

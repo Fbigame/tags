@@ -1,0 +1,10 @@
+id: 2130
+slug: bacon-companion-id
+enumName: BACON_COMPANION_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

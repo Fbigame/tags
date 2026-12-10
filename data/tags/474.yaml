@@ -1,0 +1,10 @@
+id: 474
+slug: modify-definition-health
+enumName: MODIFY_DEFINITION_HEALTH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

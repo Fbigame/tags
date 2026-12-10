@@ -1,0 +1,10 @@
+id: 2280
+slug: lettuce-horde
+enumName: LETTUCE_HORDE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

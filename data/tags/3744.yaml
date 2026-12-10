@@ -1,0 +1,10 @@
+id: 3744
+slug: end-of-turn-trigger
+enumName: END_OF_TURN_TRIGGER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

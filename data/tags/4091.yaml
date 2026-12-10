@@ -1,0 +1,10 @@
+id: 4091
+slug: arcane-ticket
+enumName: ARCANE_TICKET
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

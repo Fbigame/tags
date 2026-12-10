@@ -1,0 +1,10 @@
+id: 2220
+slug: lettuce-keyword-root
+enumName: LETTUCE_KEYWORD_ROOT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

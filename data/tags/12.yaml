@@ -1,0 +1,10 @@
+id: 12
+slug: premium
+enumName: PREMIUM
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 405
+slug: heropower-additional-activations
+enumName: HEROPOWER_ADDITIONAL_ACTIVATIONS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

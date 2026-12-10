@@ -1,0 +1,10 @@
+id: 242
+slug: cant-be-removed-from-game
+enumName: CANT_BE_REMOVED_FROM_GAME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

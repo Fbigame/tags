@@ -1,0 +1,10 @@
+id: 4935
+slug: bacon-mystery-tier-in-card-export
+enumName: BACON_MYSTERY_TIER_IN_CARD_EXPORT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

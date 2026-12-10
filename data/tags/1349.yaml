@@ -1,0 +1,10 @@
+id: 1349
+slug: bacon-dummy-player
+enumName: BACON_DUMMY_PLAYER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

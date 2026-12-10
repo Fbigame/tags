@@ -1,0 +1,10 @@
+id: 4334
+slug: tho-teammate-player-id
+enumName: THO_TEAMMATE_PLAYER_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

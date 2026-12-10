@@ -1,0 +1,10 @@
+id: 4516
+slug: display-entity-on-mouseover
+enumName: DISPLAY_ENTITY_ON_MOUSEOVER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 676
+slug: dont-pick-from-subsets
+enumName: DONT_PICK_FROM_SUBSETS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

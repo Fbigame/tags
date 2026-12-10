@@ -1,0 +1,10 @@
+id: 882
+slug: extra-deathrattles-base
+enumName: EXTRA_DEATHRATTLES_BASE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

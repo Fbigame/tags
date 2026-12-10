@@ -1,0 +1,10 @@
+id: 1942
+slug: current-spellpower-fel
+enumName: CURRENT_SPELLPOWER_FEL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

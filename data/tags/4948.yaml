@@ -1,0 +1,10 @@
+id: 4948
+slug: uldir-quarantine-pip-blood
+enumName: ULDIR_QUARANTINE_PIP_BLOOD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

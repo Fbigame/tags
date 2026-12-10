@@ -1,0 +1,10 @@
+id: 1965
+slug: imp
+enumName: IMP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

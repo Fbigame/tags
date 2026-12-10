@@ -1,0 +1,10 @@
+id: 380
+slug: hero-power
+enumName: HERO_POWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

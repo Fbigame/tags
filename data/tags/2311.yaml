@@ -1,0 +1,10 @@
+id: 2311
+slug: objective
+enumName: OBJECTIVE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 2142
+slug: spell-resistance-holy
+enumName: SPELL_RESISTANCE_HOLY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

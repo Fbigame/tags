@@ -1,0 +1,10 @@
+id: 2045
+slug: is-using-trade-option
+enumName: IS_USING_TRADE_OPTION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

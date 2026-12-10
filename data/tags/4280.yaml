@@ -1,0 +1,10 @@
+id: 4280
+slug: pet-treats-fed
+enumName: PET_TREATS_FED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

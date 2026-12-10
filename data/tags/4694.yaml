@@ -1,0 +1,10 @@
+id: 4694
+slug: assemble-target
+enumName: ASSEMBLE_TARGET
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

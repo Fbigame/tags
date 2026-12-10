@@ -1,0 +1,10 @@
+id: 1080
+slug: deck-power-up
+enumName: DECK_POWER_UP
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

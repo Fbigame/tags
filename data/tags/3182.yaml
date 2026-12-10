@@ -1,0 +1,10 @@
+id: 3182
+slug: anomaly1
+enumName: ANOMALY1
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 3567
+slug: is-nightmare-bonus
+enumName: IS_NIGHTMARE_BONUS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 1293
+slug: hero-flying
+enumName: HERO_FLYING
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

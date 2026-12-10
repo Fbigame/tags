@@ -1,0 +1,10 @@
+id: 294
+slug: is-morphed
+enumName: IS_MORPHED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

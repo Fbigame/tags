@@ -1,0 +1,10 @@
+id: 4174
+slug: dont-play-vfx-from-extra-triggered-power
+enumName: DONT_PLAY_VFX_FROM_EXTRA_TRIGGERED_POWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

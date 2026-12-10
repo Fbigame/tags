@@ -1,0 +1,10 @@
+id: 375
+slug: multiply-buff-value
+enumName: MULTIPLY_BUFF_VALUE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

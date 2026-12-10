@@ -1,0 +1,10 @@
+id: 751
+slug: score-footerid
+enumName: SCORE_FOOTERID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

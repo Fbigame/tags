@@ -1,0 +1,10 @@
+id: 2369
+slug: revive
+enumName: REVIVE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

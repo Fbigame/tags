@@ -1,0 +1,10 @@
+id: 788
+slug: disguised-twin
+enumName: DISGUISED_TWIN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

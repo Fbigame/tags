@@ -1,0 +1,10 @@
+id: 3480
+slug: player-abandoned-by-teammate
+enumName: PLAYER_ABANDONED_BY_TEAMMATE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

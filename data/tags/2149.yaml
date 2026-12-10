@@ -1,0 +1,10 @@
+id: 2149
+slug: spell-weakness-holy
+enumName: SPELL_WEAKNESS_HOLY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

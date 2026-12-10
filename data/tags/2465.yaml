@@ -1,0 +1,10 @@
+id: 2465
+slug: mercenaries-spell-resistance
+enumName: MERCENARIES_SPELL_RESISTANCE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

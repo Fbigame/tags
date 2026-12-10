@@ -1,0 +1,10 @@
+id: 1132
+slug: alternate-mouse-over-card
+enumName: ALTERNATE_MOUSE_OVER_CARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

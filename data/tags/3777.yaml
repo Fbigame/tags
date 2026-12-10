@@ -1,0 +1,10 @@
+id: 3777
+slug: bacon-override-cost-color
+enumName: BACON_OVERRIDE_COST_COLOR
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 307
+slug: stealth-ready
+enumName: STEALTH_READY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

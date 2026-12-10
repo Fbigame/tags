@@ -1,0 +1,10 @@
+id: 4414
+slug: lock-visual
+enumName: LOCK_VISUAL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

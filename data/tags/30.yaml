@@ -1,0 +1,10 @@
+id: 30
+slug: player-id
+enumName: PLAYER_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

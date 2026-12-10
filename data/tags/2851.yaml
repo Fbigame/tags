@@ -1,0 +1,10 @@
+id: 2851
+slug: emoteclass
+enumName: EMOTECLASS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 955
+slug: use-alternate-card-text
+enumName: USE_ALTERNATE_CARD_TEXT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

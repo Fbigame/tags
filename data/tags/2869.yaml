@@ -1,0 +1,10 @@
+id: 2869
+slug: is-using-forge-option
+enumName: IS_USING_FORGE_OPTION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

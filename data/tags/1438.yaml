@@ -1,0 +1,10 @@
+id: 1438
+slug: game-mode-button-slot
+enumName: GAME_MODE_BUTTON_SLOT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

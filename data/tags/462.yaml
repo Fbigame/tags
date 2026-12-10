@@ -1,0 +1,10 @@
+id: 462
+slug: quest
+enumName: QUEST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

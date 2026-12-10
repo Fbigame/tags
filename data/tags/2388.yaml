@@ -1,0 +1,10 @@
+id: 2388
+slug: allied
+enumName: ALLIED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 395
+slug: current-heropower-damage-bonus
+enumName: CURRENT_HEROPOWER_DAMAGE_BONUS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

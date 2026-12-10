@@ -1,0 +1,10 @@
+id: 2376
+slug: bacon-heropower-base-hero-id
+enumName: BACON_HEROPOWER_BASE_HERO_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

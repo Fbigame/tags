@@ -1,0 +1,10 @@
+id: 1708
+slug: lettuce-cooldown-while-benched
+enumName: LETTUCE_COOLDOWN_WHILE_BENCHED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

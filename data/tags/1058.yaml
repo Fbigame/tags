@@ -1,0 +1,10 @@
+id: 1058
+slug: all-healing-double
+enumName: ALL_HEALING_DOUBLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

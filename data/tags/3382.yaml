@@ -1,0 +1,10 @@
+id: 3382
+slug: keep-hero-class
+enumName: KEEP_HERO_CLASS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

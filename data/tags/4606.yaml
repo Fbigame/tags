@@ -1,0 +1,10 @@
+id: 4606
+slug: dormant-awakened-this-turn
+enumName: DORMANT_AWAKENED_THIS_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

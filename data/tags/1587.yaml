@@ -1,0 +1,10 @@
+id: 1587
+slug: bacon-sell-value
+enumName: BACON_SELL_VALUE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

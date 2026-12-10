@@ -1,0 +1,10 @@
+id: 4352
+slug: locked
+enumName: LOCKED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

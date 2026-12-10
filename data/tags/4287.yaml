@@ -1,0 +1,10 @@
+id: 4287
+slug: bacon-player-overdrawn-gold-next-turn
+enumName: BACON_PLAYER_OVERDRAWN_GOLD_NEXT_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

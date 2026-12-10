@@ -1,0 +1,10 @@
+id: 353
+slug: low-health-threshold
+enumName: LOW_HEALTH_THRESHOLD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

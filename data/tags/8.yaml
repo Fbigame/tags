@@ -1,0 +1,10 @@
+id: 8
+slug: turn-start
+enumName: TURN_START
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

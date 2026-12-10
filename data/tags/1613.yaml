@@ -1,0 +1,10 @@
+id: 1613
+slug: force-no-custom-lifetime-spells
+enumName: FORCE_NO_CUSTOM_LIFETIME_SPELLS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

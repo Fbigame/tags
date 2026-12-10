@@ -1,0 +1,10 @@
+id: 2571
+slug: bacon-minion-type-reward
+enumName: BACON_MINION_TYPE_REWARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

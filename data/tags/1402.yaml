@@ -1,0 +1,10 @@
+id: 1402
+slug: use-fast-actor-transition-animations
+enumName: USE_FAST_ACTOR_TRANSITION_ANIMATIONS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

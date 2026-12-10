@@ -1,0 +1,10 @@
+id: 396
+slug: heropower-damage
+enumName: HEROPOWER_DAMAGE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

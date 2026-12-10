@@ -1,0 +1,10 @@
+id: 3740
+slug: bacon-trinkets-active
+enumName: BACON_TRINKETS_ACTIVE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

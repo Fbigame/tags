@@ -1,0 +1,10 @@
+id: 990
+slug: hide-restart-button
+enumName: HIDE_RESTART_BUTTON
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

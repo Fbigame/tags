@@ -1,0 +1,10 @@
+id: 267
+slug: card-target
+enumName: CARD_TARGET
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

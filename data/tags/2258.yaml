@@ -1,0 +1,10 @@
+id: 2258
+slug: current-temp-spellpower-base
+enumName: CURRENT_TEMP_SPELLPOWER_BASE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

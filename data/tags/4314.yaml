@@ -1,0 +1,10 @@
+id: 4314
+slug: bacon-guide-related-card
+enumName: BACON_GUIDE_RELATED_CARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 1047
+slug: health-display-negative
+enumName: HEALTH_DISPLAY_NEGATIVE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

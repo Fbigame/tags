@@ -1,0 +1,10 @@
+id: 4486
+slug: is-a-shop-choice-card
+enumName: IS_A_SHOP_CHOICE_CARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

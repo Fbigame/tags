@@ -1,0 +1,10 @@
+id: 1078
+slug: display-card-on-mouseover
+enumName: DISPLAY_CARD_ON_MOUSEOVER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

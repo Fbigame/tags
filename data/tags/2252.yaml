@@ -1,0 +1,10 @@
+id: 2252
+slug: current-temp-spellpower-fire
+enumName: CURRENT_TEMP_SPELLPOWER_FIRE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 417
+slug: num-friendly-minions-that-attacked-this-turn
+enumName: NUM_FRIENDLY_MINIONS_THAT_ATTACKED_THIS_TURN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

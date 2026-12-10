@@ -1,0 +1,10 @@
+id: 2672
+slug: non-keyword-spellburst
+enumName: NON_KEYWORD_SPELLBURST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 1077
+slug: casts-when-drawn
+enumName: CASTS_WHEN_DRAWN
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

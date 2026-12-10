@@ -1,0 +1,10 @@
+id: 1295
+slug: ui-buff-set-cost-zero
+enumName: UI_BUFF_SET_COST_ZERO
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

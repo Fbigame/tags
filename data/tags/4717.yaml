@@ -1,0 +1,10 @@
+id: 4717
+slug: godfrey-overdraw-protection
+enumName: GODFREY_OVERDRAW_PROTECTION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4659
+slug: sideboard-ignores-collectible-rule
+enumName: SIDEBOARD_IGNORES_COLLECTIBLE_RULE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

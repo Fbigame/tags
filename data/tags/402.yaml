@@ -1,0 +1,10 @@
+id: 402
+slug: hide-stats
+enumName: HIDE_STATS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

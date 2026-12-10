@@ -1,0 +1,10 @@
+id: 3990
+slug: tavern-spell-health-increase
+enumName: TAVERN_SPELL_HEALTH_INCREASE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

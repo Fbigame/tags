@@ -1,0 +1,10 @@
+id: 4281
+slug: pet-treats-generated
+enumName: PET_TREATS_GENERATED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

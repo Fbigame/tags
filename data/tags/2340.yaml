@@ -1,0 +1,10 @@
+id: 2340
+slug: early-concede-popup-available
+enumName: EARLY_CONCEDE_POPUP_AVAILABLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

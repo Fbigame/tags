@@ -1,0 +1,10 @@
+id: 2254
+slug: current-temp-spellpower-nature
+enumName: CURRENT_TEMP_SPELLPOWER_NATURE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

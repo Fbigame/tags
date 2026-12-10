@@ -1,0 +1,10 @@
+id: 976
+slug: enchantment-invisible
+enumName: ENCHANTMENT_INVISIBLE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

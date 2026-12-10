@@ -1,0 +1,10 @@
+id: 3677
+slug: client-list-replacements-when-played
+enumName: CLIENT_LIST_REPLACEMENTS_WHEN_PLAYED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

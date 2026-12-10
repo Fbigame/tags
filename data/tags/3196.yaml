@@ -1,0 +1,10 @@
+id: 3196
+slug: tutorial-hero-power-target-minion-anim
+enumName: TUTORIAL_HERO_POWER_TARGET_MINION_ANIM
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 3909
+slug: bg-combat-speed-start-time
+enumName: BG_COMBAT_SPEED_START_TIME
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

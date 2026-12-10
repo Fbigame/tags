@@ -1,0 +1,10 @@
+id: 332
+slug: cant-be-targeted-by-hero-powers
+enumName: CANT_BE_TARGETED_BY_HERO_POWERS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

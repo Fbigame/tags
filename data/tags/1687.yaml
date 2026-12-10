@@ -1,0 +1,10 @@
+id: 1687
+slug: choice-name-display-type
+enumName: CHOICE_NAME_DISPLAY_TYPE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

@@ -1,0 +1,10 @@
+id: 3265
+slug: cutscene-card-type
+enumName: CUTSCENE_CARD_TYPE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 3914
+slug: bacon-mulligan-hero-reroll-active
+enumName: BACON_MULLIGAN_HERO_REROLL_ACTIVE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

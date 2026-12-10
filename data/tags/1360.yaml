@@ -1,0 +1,10 @@
+id: 1360
+slug: next-opponent-player-id
+enumName: NEXT_OPPONENT_PLAYER_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

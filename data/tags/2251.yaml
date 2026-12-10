@@ -1,0 +1,10 @@
+id: 2251
+slug: current-temp-spellpower-fel
+enumName: CURRENT_TEMP_SPELLPOWER_FEL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

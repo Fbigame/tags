@@ -1,0 +1,11 @@
+id: 849
+slug: magnetic
+enumName: MAGNETIC
+# GAME_TAG aliases: MODULAR
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

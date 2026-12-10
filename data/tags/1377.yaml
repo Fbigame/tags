@@ -1,0 +1,10 @@
+id: 1377
+slug: player-tech-level
+enumName: PLAYER_TECH_LEVEL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

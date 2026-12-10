@@ -1,0 +1,10 @@
+id: 3523
+slug: quest-hide-progress
+enumName: QUEST_HIDE_PROGRESS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

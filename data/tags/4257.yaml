@@ -1,0 +1,10 @@
+id: 4257
+slug: uses-charges
+enumName: USES_CHARGES
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

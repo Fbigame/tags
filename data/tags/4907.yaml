@@ -1,0 +1,10 @@
+id: 4907
+slug: bacon-evolution-card-overwrite-health
+enumName: BACON_EVOLUTION_CARD_OVERWRITE_HEALTH
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

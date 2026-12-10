@@ -1,0 +1,10 @@
+id: 4087
+slug: bacon-dont-display-hp-in-leaderboard-or-stats
+enumName: BACON_DONT_DISPLAY_HP_IN_LEADERBOARD_OR_STATS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

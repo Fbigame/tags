@@ -1,0 +1,10 @@
+id: 3802
+slug: minion-type-mask
+enumName: MINION_TYPE_MASK
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

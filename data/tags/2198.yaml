@@ -1,0 +1,10 @@
+id: 2198
+slug: cost-unholy
+enumName: COST_UNHOLY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

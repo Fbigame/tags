@@ -1,0 +1,10 @@
+id: 4700
+slug: should-track-deck-cost-count
+enumName: SHOULD_TRACK_DECK_COST_COUNT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

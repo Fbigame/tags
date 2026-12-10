@@ -1,0 +1,9 @@
+id: 2345
+slug: tag-2345
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

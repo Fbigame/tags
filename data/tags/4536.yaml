@@ -1,0 +1,10 @@
+id: 4536
+slug: bacon-free-refresh-count
+enumName: BACON_FREE_REFRESH_COUNT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

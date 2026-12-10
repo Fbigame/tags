@@ -1,0 +1,10 @@
+id: 32
+slug: trigger-visual
+enumName: TRIGGER_VISUAL
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

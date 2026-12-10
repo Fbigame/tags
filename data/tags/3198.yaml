@@ -1,0 +1,10 @@
+id: 3198
+slug: suppress-evil-twin-mustache-sound
+enumName: SUPPRESS_EVIL_TWIN_MUSTACHE_SOUND
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

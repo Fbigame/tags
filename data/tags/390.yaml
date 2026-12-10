@@ -1,0 +1,10 @@
+id: 390
+slug: can-summon-maxplusone-minion
+enumName: CAN_SUMMON_MAXPLUSONE_MINION
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

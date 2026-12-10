@@ -1,0 +1,10 @@
+id: 2752
+slug: mercenaries-discover-source
+enumName: MERCENARIES_DISCOVER_SOURCE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

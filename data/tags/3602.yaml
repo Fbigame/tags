@@ -1,0 +1,10 @@
+id: 3602
+slug: priest-tourist
+enumName: PRIEST_TOURIST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

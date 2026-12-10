@@ -1,0 +1,10 @@
+id: 2147
+slug: spell-weakness-frost
+enumName: SPELL_WEAKNESS_FROST
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

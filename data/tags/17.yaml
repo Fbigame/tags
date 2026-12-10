@@ -1,0 +1,10 @@
+id: 17
+slug: playstate
+enumName: PLAYSTATE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

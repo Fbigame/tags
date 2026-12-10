@@ -1,0 +1,11 @@
+id: 4528
+slug: old-god-text
+enumName: OLD_GOD_TEXT
+# GAME_TAG aliases: UNDECIPHERED
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

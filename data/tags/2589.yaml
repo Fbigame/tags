@@ -1,0 +1,10 @@
+id: 2589
+slug: has-signature-quality
+enumName: HAS_SIGNATURE_QUALITY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

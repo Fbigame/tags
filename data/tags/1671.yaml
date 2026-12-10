@@ -1,0 +1,10 @@
+id: 1671
+slug: lettuce-passive-ability
+enumName: LETTUCE_PASSIVE_ABILITY
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

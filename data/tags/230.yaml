@@ -1,0 +1,10 @@
+id: 230
+slug: cant-discard
+enumName: CANT_DISCARD
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

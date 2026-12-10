@@ -1,0 +1,10 @@
+id: 2333
+slug: current-healing-power
+enumName: CURRENT_HEALING_POWER
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

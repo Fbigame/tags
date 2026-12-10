@@ -1,0 +1,10 @@
+id: 1531
+slug: start-of-combat
+enumName: START_OF_COMBAT
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

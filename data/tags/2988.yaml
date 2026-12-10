@@ -1,0 +1,10 @@
+id: 2988
+slug: next-opponent-teammate-player-id
+enumName: NEXT_OPPONENT_TEAMMATE_PLAYER_ID
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

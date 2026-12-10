@@ -1,0 +1,10 @@
+id: 1448
+slug: disable-turn-indicators
+enumName: DISABLE_TURN_INDICATORS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false

@@ -1,0 +1,10 @@
+id: 4515
+slug: madness
+enumName: MADNESS
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: true

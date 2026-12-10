@@ -1,0 +1,10 @@
+id: 1347
+slug: board-visual-state
+enumName: BOARD_VISUAL_STATE
+
+value:
+  type: unknown
+
+description: <TODO>
+
+appearInStaticData: false
