@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "炉石传说标签条目",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "slug"],
+  "properties": {
+    "id": {"type": "integer", "minimum": 0},
+    "slug": {
+      "description": "供读者称呼和程序引用的稳定名称。",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$"
+    },
+    "enumName": {
+      "description": "游戏中的原始枚举名，保留拼写和大小写。",
+      "$ref": "#/$defs/nonEmptyString"
+    },
+    "description": {"$ref": "#/$defs/nonEmptyString"},
+    "appearInStaticData": {
+      "description": "是否在所覆盖的游戏静态数据中出现。字段缺省表示未知。",
+      "type": "boolean"
+    },
+    "firstSeenBuild": {
+      "description": "目前能确认标签出现的最早游戏 build。",
+      "$ref": "#/$defs/build"
+    },
+    "history": {
+      "description": "按 build 记录已确认的枚举名或值类型变化。",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["build"],
+        "anyOf": [{"required": ["enumName"]}, {"required": ["value"]}],
+        "properties": {
+          "build": {"$ref": "#/$defs/build"},
+          "enumName": {"$ref": "#/$defs/nonEmptyString"},
+          "value": {
+            "type": "object",
+            "additionalProperties": false,
+            "minProperties": 1,
+            "properties": {
+              "encoding": {"$ref": "#/$defs/valueEncoding"},
+              "type": {"$ref": "#/$defs/valueType"}
+            }
+          }
+        }
+      }
+    },
+    "value": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "encoding": {"$ref": "#/$defs/valueEncoding"},
+        "type": {"$ref": "#/$defs/valueType"},
+        "min": {"type": "number", "description": "已知最小值，含边界。"},
+        "max": {"type": "number", "description": "已知最大值，含边界。"}
+      }
+    }
+  },
+  "$defs": {
+    "nonEmptyString": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "build": {"type": "integer", "minimum": 1},
+    "valueEncoding": {
+      "description": "值在数据中的表示形式。",
+      "enum": ["integer", "boolean", "string", "localizedString", "cardReference", "json"]
+    },
+    "valueType": {
+      "description": "值所表达的语义。",
+      "enum": [
+        "integer",
+        "number",
+        "boolean",
+        "enum",
+        "bitmask",
+        "entityReference",
+        "cardReference",
+        "cardDbfId",
+        "cardId",
+        "subsetId",
+        "setId",
+        "deckId",
+        "tagId",
+        "string",
+        "localizedString",
+        "multipurpose",
+        "unknown"
+      ]
+    }
+  }
+}
