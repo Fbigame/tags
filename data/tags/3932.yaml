@@ -5,7 +5,8 @@ enumName: BACON_TRIGGER_XY_STAY
 value:
   type: unknown
 
-description: <TODO>
+description: 计数器持续倒数
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 212197

@@ -5,6 +5,7 @@ value:
   type: boolean
 
 description: "酒馆·三连随从继承计数器数值"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 174258

@@ -4,7 +4,8 @@ slug: tag-4231
 value:
   type: boolean
 
-description: <TODO>
+description: 悬赏令
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 221175

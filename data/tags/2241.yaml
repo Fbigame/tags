@@ -5,7 +5,8 @@ enumName: LETTUCE_START_OF_GAME_ABILITY
 value:
   type: unknown
 
-description: <TODO>
+description: 对战开始时
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

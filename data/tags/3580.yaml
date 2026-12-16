@@ -5,6 +5,7 @@ value:
   type: unknown
 
 description: "恩佐斯的鱼"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 198933

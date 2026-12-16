@@ -5,7 +5,7 @@ enumName: CORPSE_SPENDER
 value:
   type: boolean
 
-description: <TODO>
+description: 残骸消耗者
 
 appearInStaticData: true
 firstSeenBuild: 217964

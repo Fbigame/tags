@@ -5,7 +5,8 @@ enumName: BACON_FODDER
 value:
   type: boolean
 
-description: <TODO>
+description: 饲料
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 239550

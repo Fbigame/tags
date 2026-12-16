@@ -5,7 +5,7 @@ enumName: SPELLPOWER_NATURE
 value:
   type: boolean
 
-description: <TODO>
+description: 自然法术伤害
 
 appearInStaticData: true
 firstSeenBuild: 77662

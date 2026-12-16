@@ -5,7 +5,8 @@ enumName: LETTUCE_EQUIPMENT_TIER
 value:
   type: unknown
 
-description: <TODO>
+description: 装备等级
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 165029

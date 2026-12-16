@@ -5,7 +5,8 @@ enumName: BACON_SKIN_PARENT_ID
 value:
   type: cardId
 
-description: <TODO>
+description: 英雄皮肤原皮
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 86601

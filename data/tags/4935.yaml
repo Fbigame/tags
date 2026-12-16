@@ -5,6 +5,6 @@ enumName: BACON_MYSTERY_TIER_IN_CARD_EXPORT
 value:
   type: unknown
 
-description: <TODO>
+description: 输出问号酒馆等级
 
 appearInStaticData: true

@@ -4,7 +4,8 @@ slug: tag-4714
 value:
   type: boolean
 
-description: <TODO>
+description: 启用第二英雄技能
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 243002

@@ -5,7 +5,8 @@ enumName: BACON_SUBSET_UNDEAD
 value:
   type: boolean
 
-description: <TODO>
+description: 亡灵卡池
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 162867

@@ -3,9 +3,27 @@ slug: lettuce-faction
 enumName: LETTUCE_FACTION
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: NONE
+    - value: 1
+      name: ALLIANCE
+    - value: 2
+      name: HORDE
+    - value: 3
+      name: EMPIRE
+    - value: 4
+      name: EXPLORER
+    - value: 5
+      name: LEGION
+    - value: 6
+      name: PIRATE
+    - value: 7
+      name: SCOURGE
 
-description: <TODO>
+description: 阵营
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 158725

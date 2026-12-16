@@ -5,7 +5,8 @@ enumName: VENOMOUS
 value:
   type: boolean
 
-description: <TODO>
+description: 烈毒
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 174258

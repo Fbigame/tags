@@ -3,7 +3,28 @@ slug: fake-zone
 enumName: FAKE_ZONE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+    - value: 1
+      name: PLAY
+    - value: 2
+      name: DECK
+    - value: 3
+      name: HAND
+    - value: 4
+      name: GRAVEYARD
+    - value: 5
+      name: REMOVEDFROMGAME
+    - value: 6
+      name: SETASIDE
+    - value: 7
+      name: SECRET
+    - value: 8
+      name: LETTUCE_ABILITY
+    - value: 9
+      name: COSMETIC
 
 description: <TODO>
 

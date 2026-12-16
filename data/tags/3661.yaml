@@ -5,7 +5,8 @@ enumName: BACON_DONT_SHOW_PAIR_TRIPLE_DISCOVER_VFX
 value:
   type: boolean
 
-description: <TODO>
+description: 发现时不显示成对三连视效
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 201108

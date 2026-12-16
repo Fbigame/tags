@@ -5,7 +5,7 @@ enumName: GAME_MODE_BUTTON_IS_EXHAUSTABLE
 value:
   type: unknown
 
-description: <TODO>
+description: 按钮有限使用
 
 appearInStaticData: true
 firstSeenBuild: 248348

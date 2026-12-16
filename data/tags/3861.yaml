@@ -4,7 +4,8 @@ slug: tag-3861
 value:
   type: subsetId
 
-description: <TODO>
+description: 饰品关联未知
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 208591

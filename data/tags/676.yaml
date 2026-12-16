@@ -5,7 +5,7 @@ enumName: DONT_PICK_FROM_SUBSETS
 value:
   type: boolean
 
-description: <TODO>
+description: 排除于随机池外
 
 appearInStaticData: true
 firstSeenBuild: 18336

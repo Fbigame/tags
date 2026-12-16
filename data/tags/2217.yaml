@@ -4,7 +4,7 @@ slug: tag-2217
 value:
   type: boolean
 
-description: <TODO>
+description: 不会留下尸体
 
 appearInStaticData: true
 firstSeenBuild: 158725

@@ -5,7 +5,8 @@ enumName: LETTUCE_BLEED
 value:
   type: unknown
 
-description: <TODO>
+description: 流血
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

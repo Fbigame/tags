@@ -5,7 +5,7 @@ enumName: DEATH_KNIGHT_TOURIST
 value:
   type: boolean
 
-description: <TODO>
+description: 死亡骑士游客
 
 appearInStaticData: true
 firstSeenBuild: 203120

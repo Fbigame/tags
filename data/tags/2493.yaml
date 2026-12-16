@@ -5,7 +5,8 @@ enumName: LETTUCE_ABILITY_TIER
 value:
   type: unknown
 
-description: <TODO>
+description: 技能等级
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 150659

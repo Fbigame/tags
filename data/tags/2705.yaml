@@ -5,7 +5,8 @@ enumName: BACON_QUEST_TOOLTIP
 value:
   type: unknown
 
-description: <TODO>
+description: 显示任务提示
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 148211

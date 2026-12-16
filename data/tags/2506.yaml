@@ -4,7 +4,8 @@ slug: tag-2506
 value:
   type: unknown
 
-description: <TODO>
+description: 高难度效果事件
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 165029

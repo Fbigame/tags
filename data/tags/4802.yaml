@@ -5,7 +5,7 @@ enumName: SIDEBOARD_CARDS_COUNT_AS_MAX
 value:
   type: unknown
 
-description: <TODO>
+description: 附加栏卡牌数量视为最大
 
 appearInStaticData: true
 firstSeenBuild: 245258

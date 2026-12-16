@@ -3,7 +3,22 @@ slug: mulligan-state
 enumName: MULLIGAN_STATE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+    - value: 1
+      name: INPUT
+    - value: 2
+      name: DEALING
+    - value: 3
+      name: WAITING
+    - value: 4
+      name: DONE
+    - value: 5
+      name: REFRESHING
+    - value: 6
+      name: PREREFRESHING
 
 description: <TODO>
 

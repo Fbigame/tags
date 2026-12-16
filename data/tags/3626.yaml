@@ -5,7 +5,7 @@ enumName: IMBUE
 value:
   type: boolean
 
-description: <TODO>
+description: 灌注
 
 appearInStaticData: true
 firstSeenBuild: 217964

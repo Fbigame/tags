@@ -6,6 +6,7 @@ value:
   type: cardId
 
 description: "默认的奖励牌card id"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 148211

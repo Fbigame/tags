@@ -5,7 +5,8 @@ enumName: BONUS_KEYWORDS
 value:
   type: boolean
 
-description: <TODO>
+description: 额外关键词
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 212197

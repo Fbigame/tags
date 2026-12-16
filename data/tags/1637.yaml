@@ -5,7 +5,7 @@ enumName: FRENZY
 value:
   type: boolean
 
-description: <TODO>
+description: 暴怒
 
 appearInStaticData: true
 firstSeenBuild: 77662

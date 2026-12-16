@@ -5,7 +5,8 @@ enumName: BACON_CONSUME_TOOLTIP
 value:
   type: boolean
 
-description: <TODO>
+description: 吞食
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 198037

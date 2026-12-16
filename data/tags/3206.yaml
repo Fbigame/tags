@@ -4,7 +4,8 @@ slug: tag-3206
 value:
   type: number
 
-description: <TODO>
+description: 双打模式护甲
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 198037

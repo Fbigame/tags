@@ -4,8 +4,51 @@ enumName: SPELL_SCHOOL
 
 value:
   type: enum
+  members:
+    - value: 0
+      name: NONE
+      description: 无
+    - value: 1
+      name: ARCANE
+      description: 奥术
+    - value: 2
+      name: FIRE
+      description: 火焰
+    - value: 3
+      name: FROST
+      description: 冰霜
+    - value: 4
+      name: NATURE
+      description: 自然
+    - value: 5
+      name: HOLY
+      description: 神圣
+    - value: 6
+      name: SHADOW
+      description: 暗影
+    - value: 7
+      name: FEL
+      description: 邪能
+    - value: 8
+      name: PHYSICAL_COMBAT
+      description: 攻击
+    - value: 9
+      name: TAVERN
+      description: 酒馆
+    - value: 10
+      name: SPELLCRAFT
+      description: 塑造法术
+    - value: 11
+      name: LESSER_TRINKET
+      description: 小型
+    - value: 12
+      name: GREATER_TRINKET
+      description: 大型
+    - value: 13
+      name: UPGRADE
+      description: 升级
 
-description: <TODO>
+description: 法术派系
 
 appearInStaticData: true
 firstSeenBuild: 77662

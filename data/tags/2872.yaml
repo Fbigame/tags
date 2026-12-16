@@ -4,6 +4,7 @@ slug: tag-2872
 value:
   type: unknown
 
-description: <TODO>
+description: 复生保留额外效果
+mode: bgs
 
 appearInStaticData: true

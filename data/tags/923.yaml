@@ -5,7 +5,7 @@ enumName: OVERKILL
 value:
   type: boolean
 
-description: <TODO>
+description: 超杀
 
 appearInStaticData: true
 firstSeenBuild: 27845

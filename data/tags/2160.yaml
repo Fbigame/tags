@@ -5,7 +5,8 @@ enumName: LETTUCE_KEYWORD_SPELL_COMBO
 value:
   type: unknown
 
-description: <TODO>
+description: 法术连击
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

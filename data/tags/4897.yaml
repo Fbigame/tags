@@ -5,7 +5,7 @@ enumName: ONLY_GOLD_IN_GUIDE
 value:
   type: unknown
 
-description: <TODO>
+description: 图鉴中仅金色
 
 appearInStaticData: true
 firstSeenBuild: 248348

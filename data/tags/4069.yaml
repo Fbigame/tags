@@ -5,7 +5,8 @@ enumName: BACON_TURNS_TILL_ACTIVE
 value:
   type: number
 
-description: <TODO>
+description: 生效回合数倒计时
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 216423

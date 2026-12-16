@@ -5,7 +5,7 @@ enumName: DEPRECATED_TWINSPELL_COPY
 value:
   type: unknown
 
-description: <TODO>
+description: (废弃的)使用后衍生
 
 appearInStaticData: false
 firstSeenBuild: 29933

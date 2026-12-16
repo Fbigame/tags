@@ -5,7 +5,7 @@ enumName: SPELL_WEAKNESS_NATURE
 value:
   type: boolean
 
-description: <TODO>
+description: 自然虚弱
 
 appearInStaticData: true
 firstSeenBuild: 93227

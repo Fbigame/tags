@@ -5,7 +5,7 @@ enumName: SIDEBOARD_IGNORES_CLASS_RULE
 value:
   type: boolean
 
-description: <TODO>
+description: 附加栏忽略职业规则
 
 appearInStaticData: true
 firstSeenBuild: 245258

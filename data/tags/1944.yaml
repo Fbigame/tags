@@ -5,7 +5,7 @@ enumName: NON_KEYWORD_POISONOUS
 value:
   type: boolean
 
-description: <TODO>
+description: 非关键词剧毒
 
 appearInStaticData: true
 firstSeenBuild: 77662

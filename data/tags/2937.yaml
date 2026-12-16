@@ -5,7 +5,7 @@ enumName: BACON_BUY_BUDDY
 value:
   type: unknown
 
-description: <TODO>
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 168788

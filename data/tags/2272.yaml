@@ -5,7 +5,8 @@ enumName: BACON_SUBSET_NAGA
 value:
   type: boolean
 
-description: <TODO>
+description: 纳迦卡池
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 137922

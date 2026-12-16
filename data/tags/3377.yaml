@@ -5,7 +5,7 @@ enumName: ZILLIAX_CUSTOMIZABLE_FUNCTIONALMODULE
 value:
   type: boolean
 
-description: <TODO>
+description: 模块
 
 appearInStaticData: true
 firstSeenBuild: 195635

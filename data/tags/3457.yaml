@@ -5,7 +5,7 @@ enumName: ZERG
 value:
   type: boolean
 
-description: <TODO>
+description: 异虫
 
 appearInStaticData: true
 firstSeenBuild: 214839

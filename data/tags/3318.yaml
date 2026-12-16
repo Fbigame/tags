@@ -5,7 +5,7 @@ enumName: MINIATURIZE
 value:
   type: boolean
 
-description: <TODO>
+description: 微缩
 
 appearInStaticData: true
 firstSeenBuild: 195635

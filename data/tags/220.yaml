@@ -5,7 +5,7 @@ enumName: COMBO
 value:
   type: boolean
 
-description: <TODO>
+description: 连击
 
 appearInStaticData: true
 firstSeenBuild: 3140

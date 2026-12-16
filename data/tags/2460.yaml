@@ -5,7 +5,7 @@ enumName: ENTITY_TAG_THRESHOLD_VALUE
 value:
   type: number
 
-description: <TODO>
+description: 触发门槛数值
 
 appearInStaticData: true
 firstSeenBuild: 137436

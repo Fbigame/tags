@@ -5,7 +5,7 @@ enumName: IMMUNE
 value:
   type: boolean
 
-description: <TODO>
+description: 免疫
 
 appearInStaticData: true
 firstSeenBuild: 13921

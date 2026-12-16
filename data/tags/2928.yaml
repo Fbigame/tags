@@ -5,6 +5,7 @@ value:
   type: subsetId
 
 description: "酒馆畸变相关"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 183876

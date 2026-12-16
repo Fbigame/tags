@@ -5,7 +5,7 @@ enumName: SPELLBURST
 value:
   type: boolean
 
-description: <TODO>
+description: 法术迸发
 
 appearInStaticData: true
 firstSeenBuild: 53261

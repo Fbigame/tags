@@ -5,7 +5,7 @@ enumName: GIGANTIFY
 value:
   type: boolean
 
-description: <TODO>
+description: 扩大
 
 appearInStaticData: true
 firstSeenBuild: 198933

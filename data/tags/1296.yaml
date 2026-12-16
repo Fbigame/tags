@@ -5,7 +5,7 @@ enumName: UI_BUFF_COST_DOWN
 value:
   type: unknown
 
-description: <TODO>
+description: 法力值消耗降低
 
 appearInStaticData: true
 firstSeenBuild: 30795

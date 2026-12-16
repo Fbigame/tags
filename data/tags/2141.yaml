@@ -5,7 +5,7 @@ enumName: SPELL_RESISTANCE_NATURE
 value:
   type: boolean
 
-description: <TODO>
+description: 自然抗性
 
 appearInStaticData: true
 firstSeenBuild: 93227

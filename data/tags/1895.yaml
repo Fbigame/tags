@@ -5,7 +5,8 @@ enumName: DARKMOON_FAIRE_PRIZES_ACTIVE
 value:
   type: unknown
 
-description: <TODO>
+description: 启用暗月奖品机制
+mode: bgs
 
 appearInStaticData: false
 firstSeenBuild: 74257

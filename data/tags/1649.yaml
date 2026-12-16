@@ -6,6 +6,7 @@ value:
   type: cardId
 
 description: "酒馆结算英雄牌"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 49534

@@ -5,6 +5,7 @@ value:
   type: number
 
 description: "目标值公式的钳制上限。完整公式见 tag 2642。"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 149417

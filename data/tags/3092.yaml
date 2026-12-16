@@ -4,7 +4,8 @@ slug: tag-3092
 value:
   type: unknown
 
-description: <TODO>
+description: 惊喜元素关联额外效果
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 175913

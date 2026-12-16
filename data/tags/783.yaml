@@ -5,7 +5,7 @@ enumName: DUNGEON_PASSIVE_BUFF
 value:
   type: boolean
 
-description: <TODO>
+description: 被动宝藏增益
 
 appearInStaticData: true
 firstSeenBuild: 22611

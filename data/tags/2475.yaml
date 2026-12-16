@@ -4,7 +4,8 @@ slug: tag-2475
 value:
   type: unknown
 
-description: <TODO>
+description: UNKNOWN2475
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 133923

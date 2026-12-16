@@ -3,7 +3,12 @@ slug: action-step-type
 enumName: ACTION_STEP_TYPE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: DEFAULT
+    - value: 1
+      name: LETTUCE_MERCENARY_SELECTION
 
 description: <TODO>
 

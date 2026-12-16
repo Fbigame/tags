@@ -5,7 +5,7 @@ enumName: SHATTER
 value:
   type: boolean
 
-description: <TODO>
+description: 裂变
 
 appearInStaticData: true
 firstSeenBuild: 229984

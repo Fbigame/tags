@@ -4,7 +4,8 @@ slug: tag-2954
 value:
   type: number
 
-description: <TODO>
+description: 低分段护甲值
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 168788

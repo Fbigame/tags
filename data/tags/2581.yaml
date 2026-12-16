@@ -4,7 +4,8 @@ slug: tag-2581
 value:
   type: unknown
 
-description: <TODO>
+description: 限制与高难度任务组合
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 148211

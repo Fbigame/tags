@@ -6,6 +6,7 @@ value:
   type: cardId
 
 description: "酒馆畸变·全员特定英雄牌"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 183876

@@ -5,7 +5,8 @@ enumName: LETTUCE_CURRENT_COOLDOWN
 value:
   type: unknown
 
-description: <TODO>
+description: 当前冷却
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

@@ -5,7 +5,7 @@ enumName: BACON_OMIT_WHEN_OUT_OF_ROTATION
 value:
   type: unknown
 
-description: <TODO>
+mode: bgs
 
 appearInStaticData: false
 firstSeenBuild: 130051

@@ -4,7 +4,8 @@ slug: tag-4254
 value:
   type: boolean
 
-description: <TODO>
+description: 能使法术
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 226642

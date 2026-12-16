@@ -5,7 +5,7 @@ enumName: TAUNT
 value:
   type: boolean
 
-description: <TODO>
+description: 嘲讽
 
 appearInStaticData: true
 firstSeenBuild: 3140

@@ -4,7 +4,8 @@ slug: tag-2125
 value:
   type: cardId
 
-description: <TODO>
+description: 皮肤专属随从
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 88998

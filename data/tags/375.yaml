@@ -5,7 +5,7 @@ enumName: MULTIPLY_BUFF_VALUE
 value:
   type: unknown
 
-description: <TODO>
+description: 多个增益数值
 
 appearInStaticData: true
 firstSeenBuild: 13921

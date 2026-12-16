@@ -5,7 +5,7 @@ enumName: ADAPT
 value:
   type: boolean
 
-description: <TODO>
+description: 进化
 
 appearInStaticData: true
 firstSeenBuild: 18336

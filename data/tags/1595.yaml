@@ -5,7 +5,8 @@ enumName: BACON_SUBSET_MECH
 value:
   type: boolean
 
-description: <TODO>
+description: 机械卡池
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 49534

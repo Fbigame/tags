@@ -4,7 +4,8 @@ slug: tag-4701
 value:
   type: boolean
 
-description: <TODO>
+description: 部分奖励畸变饰品
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 239550

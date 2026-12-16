@@ -6,6 +6,7 @@ value:
   type: cardId
 
 description: "附加效果的创建者"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 201108

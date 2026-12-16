@@ -5,7 +5,7 @@ enumName: MULTIPLE_CLASSES
 value:
   type: unknown
 
-description: <TODO>
+description: 多职业(dec2bin)
 
 appearInStaticData: true
 firstSeenBuild: 15590

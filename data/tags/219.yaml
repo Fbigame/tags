@@ -5,7 +5,7 @@ enumName: SECRET
 value:
   type: boolean
 
-description: <TODO>
+description: 奥秘
 
 appearInStaticData: true
 firstSeenBuild: 3140

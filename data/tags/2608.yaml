@@ -4,7 +4,8 @@ slug: tag-2608
 value:
   type: unknown
 
-description: <TODO>
+description: 破旧的鱼人技能
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 145077

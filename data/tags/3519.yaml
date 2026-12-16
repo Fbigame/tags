@@ -4,7 +4,8 @@ slug: tag-3519
 value:
   type: boolean
 
-description: <TODO>
+description: 无类型相关饰品
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 205267

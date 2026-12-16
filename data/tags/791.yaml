@@ -5,7 +5,7 @@ enumName: RUSH
 value:
   type: boolean
 
-description: <TODO>
+description: 突袭
 
 appearInStaticData: true
 firstSeenBuild: 23966

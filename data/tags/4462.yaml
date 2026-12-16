@@ -4,7 +4,8 @@ slug: tag-4462
 value:
   type: boolean
 
-description: <TODO>
+description: 时空扭曲非中立
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 231720

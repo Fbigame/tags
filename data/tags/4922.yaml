@@ -5,6 +5,7 @@ enumName: BACON_DEITY_SIGIL
 value:
   type: unknown
 
-description: <TODO>
+description: 神明咒符
+mode: bgs
 
 appearInStaticData: true

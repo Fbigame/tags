@@ -5,7 +5,7 @@ enumName: BACON_BLOOD_GEM_TOOLTIP
 value:
   type: boolean
 
-description: <TODO>
+description: 鲜血宝石
 
 appearInStaticData: true
 firstSeenBuild: 81706

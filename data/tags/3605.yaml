@@ -5,7 +5,7 @@ enumName: DRUID_TOURIST
 value:
   type: boolean
 
-description: <TODO>
+description: 德鲁伊游客
 
 appearInStaticData: true
 firstSeenBuild: 203120

@@ -5,7 +5,7 @@ enumName: NON_KEYWORD_ECHO
 value:
   type: boolean
 
-description: <TODO>
+description: 非关键词回响
 
 appearInStaticData: true
 firstSeenBuild: 27845

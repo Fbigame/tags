@@ -4,7 +4,8 @@ slug: tag-1076
 value:
   type: unknown
 
-description: <TODO>
+description: 随机套牌
+mode: pve
 
 appearInStaticData: true
 firstSeenBuild: 30795

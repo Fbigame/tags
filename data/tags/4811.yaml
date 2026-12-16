@@ -4,7 +4,8 @@ slug: tag-4811
 value:
   type: unknown
 
-description: <TODO>
+description: 指向性酒馆法术
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 248348

@@ -5,7 +5,7 @@ enumName: SIGIL
 value:
   type: boolean
 
-description: <TODO>
+description: 咒符
 
 appearInStaticData: true
 firstSeenBuild: 77662

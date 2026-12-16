@@ -6,6 +6,7 @@ value:
   type: unknown
 
 description: "佣兵·击杀"
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

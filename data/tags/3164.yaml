@@ -4,7 +4,8 @@ slug: tag-3164
 value:
   type: number
 
-description: <TODO>
+description: 调整份数
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 198037

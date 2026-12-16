@@ -4,7 +4,8 @@ slug: tag-4853
 value:
   type: number
 
-description: <TODO>
+description: 黑暗之赐可用起始回合
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 248348

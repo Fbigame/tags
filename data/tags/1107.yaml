@@ -5,7 +5,7 @@ enumName: HIDE_WATERMARK
 value:
   type: boolean
 
-description: <TODO>
+description: 隐藏水印
 
 appearInStaticData: true
 firstSeenBuild: 27845

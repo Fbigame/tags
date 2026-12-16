@@ -5,7 +5,7 @@ enumName: GALAKROND_HERO_CARD
 value:
   type: boolean
 
-description: <TODO>
+description: 英雄牌
 
 appearInStaticData: true
 firstSeenBuild: 37060

@@ -3,7 +3,69 @@ slug: cutscene-card-type
 enumName: CUTSCENE_CARD_TYPE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+      description: 无
+    - value: 1
+      name: GAME
+    - value: 2
+      name: PLAYER
+    - value: 3
+      name: HERO
+      description: 英雄
+    - value: 4
+      name: MINION
+      description: 随从
+    - value: 5
+      name: SPELL
+      description: 法术
+    - value: 6
+      name: ENCHANTMENT
+      description: 附加效果
+    - value: 7
+      name: WEAPON
+      description: 武器
+    - value: 8
+      name: ITEM
+    - value: 9
+      name: TOKEN
+    - value: 10
+      name: HERO_POWER
+      description: 英雄技能
+    - value: 11
+      name: BLANK
+    - value: 12
+      name: GAME_MODE_BUTTON
+      description: 按钮
+    - value: 22
+      name: MOVE_MINION_HOVER_TARGET
+      description: 拖动
+    - value: 23
+      name: LETTUCE_ABILITY
+      description: 佣兵技能和装备
+    - value: 24
+      name: BATTLEGROUND_HERO_BUDDY
+      description: 战棋伙伴（计量槽）
+    - value: 39
+      name: LOCATION
+      description: 地标
+    - value: 40
+      name: BATTLEGROUND_QUEST_REWARD
+      description: 战棋任务奖励
+    - value: 42
+      name: BATTLEGROUND_SPELL
+      description: 战棋法术
+    - value: 43
+      name: BATTLEGROUND_ANOMALY
+      description: 战棋畸变
+    - value: 44
+      name: BATTLEGROUND_TRINKET
+      description: 战棋饰品
+    - value: 45
+      name: PET
+      description: 宠物
 
 description: <TODO>
 

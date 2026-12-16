@@ -4,7 +4,8 @@ slug: tag-3324
 value:
   type: subsetId
 
-description: <TODO>
+description: 疑似 UNKNOWN3324
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 198037

@@ -5,7 +5,7 @@ enumName: COLOSSAL
 value:
   type: boolean
 
-description: <TODO>
+description: +X巨型+X
 
 appearInStaticData: true
 firstSeenBuild: 137436

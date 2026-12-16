@@ -5,7 +5,7 @@ enumName: QUICKDRAW
 value:
   type: boolean
 
-description: <TODO>
+description: 快枪
 
 appearInStaticData: true
 firstSeenBuild: 189017

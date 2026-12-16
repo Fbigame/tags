@@ -4,7 +4,8 @@ slug: tag-3443
 value:
   type: boolean
 
-description: <TODO>
+description: 转型折扣饰品
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 205267

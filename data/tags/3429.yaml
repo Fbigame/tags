@@ -5,7 +5,7 @@ enumName: PALADIN_AURA
 value:
   type: boolean
 
-description: <TODO>
+description: 圣骑士光环
 
 appearInStaticData: true
 firstSeenBuild: 203120

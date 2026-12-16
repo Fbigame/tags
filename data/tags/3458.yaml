@@ -5,7 +5,7 @@ enumName: TERRAN
 value:
   type: boolean
 
-description: <TODO>
+description: 人族
 
 appearInStaticData: true
 firstSeenBuild: 214839

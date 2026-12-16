@@ -4,7 +4,8 @@ slug: tag-3735
 value:
   type: unknown
 
-description: <TODO>
+description: 临时复生附加效果
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 233025

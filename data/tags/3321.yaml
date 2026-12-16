@@ -5,7 +5,8 @@ enumName: BACON_PASS_TOOLTIP
 value:
   type: unknown
 
-description: <TODO>
+description: 传递
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 198037

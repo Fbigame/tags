@@ -5,7 +5,7 @@ enumName: SPELL_WEAKNESS_ARCANE
 value:
   type: boolean
 
-description: <TODO>
+description: 奥术虚弱
 
 appearInStaticData: true
 firstSeenBuild: 93227

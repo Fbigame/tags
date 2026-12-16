@@ -5,7 +5,7 @@ enumName: SPELL_RESISTANCE_FIRE
 value:
   type: boolean
 
-description: <TODO>
+description: 火焰抗性
 
 appearInStaticData: true
 firstSeenBuild: 93227

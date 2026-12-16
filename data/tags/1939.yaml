@@ -5,7 +5,7 @@ enumName: CURRENT_SPELLPOWER_NATURE
 value:
   type: unknown
 
-description: <TODO>
+description: 当前自然法术伤害
 
 appearInStaticData: true
 firstSeenBuild: 77662

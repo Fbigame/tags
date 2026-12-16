@@ -6,6 +6,7 @@ value:
   type: cardId
 
 description: "绑定对应被动"
+mode: twist
 
 appearInStaticData: true
 firstSeenBuild: 198933

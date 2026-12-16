@@ -5,7 +5,8 @@ enumName: BACON_TRIPLED_BASE_MINION_ID
 value:
   type: cardId
 
-description: <TODO>
+description: 随从普通版
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 38203

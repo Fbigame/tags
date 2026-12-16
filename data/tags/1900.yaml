@@ -5,6 +5,7 @@ value:
   type: deckId
 
 description: "冒险·玩家套牌"
+mode: pve
 
 appearInStaticData: true
 firstSeenBuild: 74257

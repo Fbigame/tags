@@ -3,9 +3,21 @@ slug: lettuce-role
 enumName: LETTUCE_ROLE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+    - value: 1
+      name: CASTER
+    - value: 2
+      name: FIGHTER
+    - value: 3
+      name: TANK
+    - value: 4
+      name: NEUTRAL
 
-description: <TODO>
+description: 角色
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

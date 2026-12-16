@@ -4,7 +4,8 @@ slug: tag-2221
 value:
   type: unknown
 
-description: <TODO>
+description: 技能变形
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

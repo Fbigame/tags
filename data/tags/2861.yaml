@@ -4,7 +4,8 @@ slug: tag-2861
 value:
   type: unknown
 
-description: <TODO>
+description: 计数器
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 162867

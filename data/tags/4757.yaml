@@ -5,6 +5,7 @@ enumName: BACON_SUBSET_ABERRATION
 value:
   type: unknown
 
-description: <TODO>
+description: 畸变怪卡池
+mode: bgs
 
 appearInStaticData: true

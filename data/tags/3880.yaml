@@ -5,7 +5,7 @@ enumName: HAS_DARK_GIFT
 value:
   type: unknown
 
-description: <TODO>
+description: 具有黑暗之赐
 
 appearInStaticData: true
 firstSeenBuild: 216423

@@ -5,7 +5,7 @@ enumName: CARES_ABOUT_IMBUE_CARDS
 value:
   type: unknown
 
-description: <TODO>
+description: 灌注相关
 
 appearInStaticData: true
 firstSeenBuild: 217964

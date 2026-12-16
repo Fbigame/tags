@@ -4,7 +4,8 @@ slug: tag-2860
 value:
   type: boolean
 
-description: <TODO>
+description: 全局额外效果
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 162867

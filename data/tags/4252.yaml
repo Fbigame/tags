@@ -4,7 +4,8 @@ slug: tag-4252
 value:
   type: number
 
-description: <TODO>
+description: 伙伴按钮倍率
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 228587

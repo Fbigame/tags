@@ -5,7 +5,8 @@ enumName: BACON_REBORN_TOOLTIP
 value:
   type: boolean
 
-description: <TODO>
+description: 复生
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 165029

@@ -4,7 +4,8 @@ slug: tag-4479
 value:
   type: number
 
-description: <TODO>
+description: 时空扭曲概率调整
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 231720

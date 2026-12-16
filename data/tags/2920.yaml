@@ -5,7 +5,7 @@ enumName: TAG_SCRIPT_DATA_NUM_5
 value:
   type: number
 
-description: <TODO>
+description: "{4}"
 
 appearInStaticData: true
 firstSeenBuild: 165029

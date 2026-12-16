@@ -4,7 +4,8 @@ slug: tag-4237
 value:
   type: boolean
 
-description: <TODO>
+description: 部分临时附加效果
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 226642

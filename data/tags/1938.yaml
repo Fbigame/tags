@@ -5,7 +5,7 @@ enumName: CURRENT_SPELLPOWER_FROST
 value:
   type: unknown
 
-description: <TODO>
+description: 当前冰霜法术伤害
 
 appearInStaticData: true
 firstSeenBuild: 77662

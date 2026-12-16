@@ -3,7 +3,106 @@ slug: overridecardtextbuilder
 enumName: OVERRIDECARDTEXTBUILDER
 
 value:
-  type: number
+  type: enum
+  members:
+    - value: 0
+      name: DEFAULT
+    - value: 1
+      name: JADE_GOLEM
+    - value: 2
+      name: JADE_GOLEM_TRIGGER
+    - value: 3
+      name: MODULAR_ENTITY
+    - value: 4
+      name: KAZAKUS_POTION_EFFECT
+    - value: 5
+      name: PRIMORDIAL_WAND
+    - value: 6
+      name: ALTERNATE_CARD_TEXT
+    - value: 7
+      name: SCRIPT_DATA_NUM_1
+    - value: 8
+      name: GALAKROND_COUNTER
+    - value: 9
+      name: DECORATE
+    - value: 10
+      name: PLAYER_TAG_THRESHOLD
+    - value: 11
+      name: ENTITY_TAG_THRESHOLD
+    - value: 12
+      name: MULTIPLE_ENTITY_NAMES
+    - value: 13
+      name: GAMEPLAY_STRING
+    - value: 14
+      name: ZOMBEAST
+    - value: 15
+      name: ZOMBEAST_ENCHANTMENT
+    - value: 16
+      name: HIDDEN_CHOICE
+    - value: 17
+      name: INVESTIGATE
+    - value: 18
+      name: REFERENCE_CREATOR_ENTITY
+    - value: 19
+      name: REFERENCE_SCRIPT_DATA_NUM_1_ENTITY
+    - value: 20
+      name: REFERENCE_SCRIPT_DATA_NUM_1_NUM_2_ENTITY
+    - value: 21
+      name: UNDATAKAH_ENCHANT
+    - value: 22
+      name: SPELL_DAMAGE_ONLY
+    - value: 23
+      name: DRUSTVAR_HORROR
+    - value: 24
+      name: HIDDEN_ENTITY
+    - value: 25
+      name: SCORE_VALUE_COUNT_DOWN
+    - value: 26
+      name: SCRIPT_DATA_NUM_1_NUM_2
+    - value: 27
+      name: POWERED_UP
+    - value: 28
+      name: MULTIPLE_ALT_TEXT_SCRIPT_DATA_NUMS
+    - value: 29
+      name: REFERENCE_SCRIPT_DATA_NUM_1_ENTITY_POWER
+    - value: 30
+      name: REFERENCE_SCRIPT_DATA_NUM_1_CARD_DBID
+    - value: 31
+      name: REFERENCE_SCRIPT_DATA_NUM_CARD_RACE
+    - value: 32
+      name: BG_QUEST
+    - value: 33
+      name: MULTIPLE_ALT_TEXT_SCRIPT_DATA_NUMS_REF_SDN6_CARD_DBID
+    - value: 34
+      name: ZILLIAX_DELUXE_3000
+    - value: 35
+      name: REFERENCE_SCRIPT_DATA_NUM_1_NUM_2_ENTITY_POWER
+    - value: 36
+      name: BATTLEGROUNDS_ZILLIAX
+    - value: 37
+      name: SPELL_ABSORB
+    - value: 38
+      name: ALT_TEXT_REFERENCE_SCRIPT_DATA_NUM_1_NUM_2_ENTITY_POWER
+    - value: 39
+      name: REWIND_MECHANIC_CARD_TEXT_BUILDER
+    - value: 40
+      name: BATTLEGROUNDS_TAVERN_SPELL
+    - value: 41
+      name: DYNAMIC_KEYWORD
+    - value: 42
+      name: REFERENCE_SCRIPT_DATA_NUM_1_CLASS
+    - value: 43
+      name: HERALD
+    - value: 44
+      name: ALTERNATE_CARD_TEXT_WITH_SCRIPT_DATA
+    - value: 45
+      name: BATTLEGROUNDS_DEEP_BLUES_SPELL
+    - value: 46
+      name: SILVER_HAND_RECRUIT
+    - value: 47
+      name: UNIVERSAL
+    - value: 48
+      name: SUBSTITUTE_ENTITY_CARD_TEXT
 
 description: "用于覆盖text builder type"
 

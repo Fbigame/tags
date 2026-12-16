@@ -5,6 +5,7 @@ value:
   type: subsetId
 
 description: "对决模式绑定规则，已废弃"
+mode: pvpdr
 
 appearInStaticData: true
 firstSeenBuild: 81706

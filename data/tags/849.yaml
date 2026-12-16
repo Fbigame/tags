@@ -6,7 +6,7 @@ enumName: MAGNETIC
 value:
   type: boolean
 
-description: <TODO>
+description: 磁力
 
 appearInStaticData: true
 firstSeenBuild: 25770

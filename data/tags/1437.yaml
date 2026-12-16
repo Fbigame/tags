@@ -5,7 +5,8 @@ enumName: BACON_ACTION_CARD
 value:
   type: boolean
 
-description: <TODO>
+description: 操作
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 35747

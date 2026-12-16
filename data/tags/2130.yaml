@@ -5,7 +5,8 @@ enumName: BACON_COMPANION_ID
 value:
   type: cardId
 
-description: <TODO>
+description: 伙伴
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 130051

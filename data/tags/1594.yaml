@@ -5,7 +5,8 @@ enumName: BACON_SUBSET_BEAST
 value:
   type: boolean
 
-description: <TODO>
+description: 野兽卡池
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 49534

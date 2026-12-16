@@ -5,7 +5,8 @@ enumName: BACON_BUDDY_ENABLED
 value:
   type: unknown
 
-description: <TODO>
+description: 启用伙伴机制
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 137922

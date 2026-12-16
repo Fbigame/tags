@@ -4,7 +4,8 @@ slug: tag-3117
 value:
   type: subsetId
 
-description: <TODO>
+description: 额外加入随从
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 183876

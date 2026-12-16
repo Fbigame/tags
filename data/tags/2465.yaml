@@ -5,7 +5,8 @@ enumName: MERCENARIES_SPELL_RESISTANCE
 value:
   type: boolean
 
-description: <TODO>
+description: 法术抗性
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 137436

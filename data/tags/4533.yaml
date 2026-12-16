@@ -5,6 +5,6 @@ enumName: CRAFTABLE_OUTPUT_POWER
 value:
   type: unknown
 
-description: <TODO>
+description: 拼装组件
 
 appearInStaticData: true

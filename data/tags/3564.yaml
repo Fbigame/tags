@@ -3,9 +3,58 @@ slug: corner-replacement-type
 enumName: CORNER_REPLACEMENT_TYPE
 
 value:
-  type: number
+  type: enum
+  members:
+    - value: 0
+      name: NONE
+    - value: 1
+      name: RAGNAROS
+    - value: 2
+      name: RAGNAROS_FELFIRE
+    - value: 3
+      name: KERRIGAN
+    - value: 4
+      name: KERRIGAN_SPIDER
+    - value: 5
+      name: YOGG_SARON
+    - value: 6
+      name: ALEXSTRAZA
+    - value: 7
+      name: TURALYON
+    - value: 8
+      name: VARIAN
+    - value: 9
+      name: DEATHWING
+    - value: 10
+      name: DEATHWING_DETROYED_CORNERS
+    - value: 11
+      name: VARIAN_RED
+    - value: 12
+      name: RAGNAROS_LIGHTLORD
+    - value: 13
+      name: ALEXSTRAZA_DRAGONQUEEN
+    - value: 14
+      name: MAIEV
+    - value: 15
+      name: TURALYON_QIXI
+    - value: 16
+      name: KELTHUZAD_LICH
+    - value: 17
+      name: MAIEV_PRIEST
+    - value: 18
+      name: KELTHUZAD_NECRO
+    - value: 19
+      name: YSHAARJ
+    - value: 20
+      name: YSHAARJ_SHA
+    - value: 21
+      name: YOGG_SARON_CELESTIAL
+    - value: 22
+      name: YSHAARJ_DETROYED_CORNERS
+    - value: 25
+      name: DISABLED
 
-description: <TODO>
+description: 皮肤替换棋盘
 
 appearInStaticData: true
 firstSeenBuild: 205267

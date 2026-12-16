@@ -5,7 +5,7 @@ enumName: TOOL
 value:
   type: unknown
 
-description: <TODO>
+description: 工具
 
 appearInStaticData: true
 firstSeenBuild: 88998

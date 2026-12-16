@@ -5,7 +5,7 @@ enumName: UI_BUFF_DURABILITY_UP
 value:
   type: unknown
 
-description: <TODO>
+description: 耐久值增加
 
 appearInStaticData: true
 firstSeenBuild: 33717

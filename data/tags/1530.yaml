@@ -5,6 +5,7 @@ value:
   type: boolean
 
 description: "总会攻击攻击力最低的敌方随从"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 39954

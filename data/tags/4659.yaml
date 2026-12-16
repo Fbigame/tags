@@ -5,7 +5,7 @@ enumName: SIDEBOARD_IGNORES_COLLECTIBLE_RULE
 value:
   type: boolean
 
-description: <TODO>
+description: 附加栏忽略可收藏规则
 
 appearInStaticData: true
 firstSeenBuild: 245258

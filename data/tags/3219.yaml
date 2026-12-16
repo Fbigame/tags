@@ -4,7 +4,8 @@ slug: tag-3219
 value:
   type: unknown
 
-description: <TODO>
+description: 购买后自动刷新
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 185749

@@ -4,7 +4,8 @@ slug: tag-4207
 value:
   type: boolean
 
-description: <TODO>
+description: 可用生命值购买法术
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 219846

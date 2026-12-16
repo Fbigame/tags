@@ -6,6 +6,7 @@ value:
   type: boolean
 
 description: "进击不能被人为触发"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 248348

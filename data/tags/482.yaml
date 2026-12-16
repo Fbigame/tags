@@ -5,7 +5,7 @@ enumName: GRIMY_GOONS
 value:
   type: boolean
 
-description: <TODO>
+description: 污手党
 
 appearInStaticData: true
 firstSeenBuild: 15590

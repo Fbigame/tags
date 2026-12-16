@@ -3,7 +3,14 @@ slug: choice-name-display-type
 enumName: CHOICE_NAME_DISPLAY_TYPE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+    - value: 1
+      name: PLAYER
+    - value: 2
+      name: HERO
 
 description: <TODO>
 

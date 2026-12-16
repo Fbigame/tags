@@ -4,7 +4,8 @@ slug: tag-3566
 value:
   type: unknown
 
-description: <TODO>
+description: 潜在获得属性值
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 248348

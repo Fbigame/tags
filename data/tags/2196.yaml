@@ -5,7 +5,7 @@ enumName: COST_BLOOD
 value:
   type: number
 
-description: <TODO>
+description: 鲜血符文
 
 appearInStaticData: true
 firstSeenBuild: 158725

@@ -5,7 +5,8 @@ enumName: LETTUCE_REFRESH
 value:
   type: unknown
 
-description: <TODO>
+description: 刷新
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 126299

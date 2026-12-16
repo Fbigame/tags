@@ -5,7 +5,7 @@ enumName: MINI_SET
 value:
   type: boolean
 
-description: <TODO>
+description: 迷你扩展
 
 appearInStaticData: true
 firstSeenBuild: 71003

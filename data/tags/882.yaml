@@ -5,7 +5,7 @@ enumName: EXTRA_DEATHRATTLES_BASE
 value:
   type: unknown
 
-description: <TODO>
+description: 额外亡语
 
 appearInStaticData: true
 firstSeenBuild: 27845

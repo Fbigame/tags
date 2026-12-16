@@ -5,7 +5,7 @@ enumName: HAS_DIAMOND_QUALITY
 value:
   type: boolean
 
-description: <TODO>
+description: 拥有钻石外观
 
 appearInStaticData: true
 firstSeenBuild: 77662

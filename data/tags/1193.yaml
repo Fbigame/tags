@@ -5,7 +5,7 @@ enumName: TWINSPELL
 value:
   type: boolean
 
-description: <TODO>
+description: 双生法术
 
 appearInStaticData: true
 firstSeenBuild: 29933

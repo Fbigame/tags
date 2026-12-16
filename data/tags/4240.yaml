@@ -5,7 +5,7 @@ enumName: SHATTERED
 value:
   type: boolean
 
-description: <TODO>
+description: 已裂变
 
 appearInStaticData: true
 firstSeenBuild: 237510

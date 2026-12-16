@@ -5,6 +5,7 @@ value:
   type: unknown
 
 description: "幻变·被动"
+mode: twist
 
 appearInStaticData: true
 firstSeenBuild: 198933

@@ -5,7 +5,8 @@ enumName: BACON_TRINKET
 value:
   type: unknown
 
-description: <TODO>
+description: 饰品
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 205267

@@ -5,7 +5,7 @@ enumName: LIFESTEAL
 value:
   type: boolean
 
-description: <TODO>
+description: 吸血
 
 appearInStaticData: true
 firstSeenBuild: 20457

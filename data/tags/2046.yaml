@@ -4,7 +4,8 @@ slug: tag-2046
 value:
   type: cardId
 
-description: <TODO>
+description: 专属随从皮肤原皮
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 88998

@@ -5,7 +5,8 @@ enumName: BACON_IS_KEL_THUZAD
 value:
   type: boolean
 
-description: <TODO>
+description: 克尔苏加德
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 35747

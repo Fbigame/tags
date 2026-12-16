@@ -3,7 +3,16 @@ slug: enchantment-idle-visual
 enumName: ENCHANTMENT_IDLE_VISUAL
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+    - value: 1
+      name: POSITIVE
+    - value: 2
+      name: NEGATIVE
+    - value: 3
+      name: NEUTRAL
 
 description: "闲置可见附加效果"
 

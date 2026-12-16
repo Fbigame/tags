@@ -5,7 +5,7 @@ enumName: REVIVE
 value:
   type: boolean
 
-description: <TODO>
+description: 复活
 
 appearInStaticData: true
 firstSeenBuild: 131337

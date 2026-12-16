@@ -5,7 +5,7 @@ enumName: DYNAMIC_KEYWORD1
 value:
   type: tagId
 
-description: <TODO>
+description: 动态关键词1
 
 appearInStaticData: true
 firstSeenBuild: 219846

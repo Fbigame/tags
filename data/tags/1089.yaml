@@ -5,7 +5,7 @@ enumName: QUEST_REWARD_DATABASE_ID
 value:
   type: cardId
 
-description: <TODO>
+description: 任务奖励
 
 appearInStaticData: true
 firstSeenBuild: 29933

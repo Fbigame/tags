@@ -5,7 +5,8 @@ enumName: BACON_SELL_VALUE
 value:
   type: number
 
-description: <TODO>
+description: 出售获得铸币
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 49534

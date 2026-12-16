@@ -5,6 +5,7 @@ value:
   type: boolean
 
 description: "酒馆·回合结束时"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 162867

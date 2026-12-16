@@ -5,7 +5,8 @@ enumName: MERCENARIES_SPELL_WEAKNESS
 value:
   type: boolean
 
-description: <TODO>
+description: 法术虚弱
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 137436

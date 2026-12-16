@@ -5,7 +5,7 @@ enumName: UI_BUFF_HEALTH_UP
 value:
   type: unknown
 
-description: <TODO>
+description: 生命值增加
 
 appearInStaticData: true
 firstSeenBuild: 30795

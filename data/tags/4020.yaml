@@ -4,7 +4,8 @@ slug: tag-4020
 value:
   type: boolean
 
-description: <TODO>
+description: 无法成为第二技能
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 216423

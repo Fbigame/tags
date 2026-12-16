@@ -5,7 +5,7 @@ enumName: DEATH_KNIGHT
 value:
   type: unknown
 
-description: <TODO>
+description: 死亡骑士
 
 appearInStaticData: true
 firstSeenBuild: 20457

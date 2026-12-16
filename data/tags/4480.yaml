@@ -6,6 +6,7 @@ value:
   type: boolean
 
 description: "时光扭曲商店"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 231720

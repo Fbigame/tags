@@ -4,7 +4,8 @@ slug: tag-4060
 value:
   type: unknown
 
-description: <TODO>
+description: 引入特殊规则的畸变
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 216423

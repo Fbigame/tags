@@ -4,7 +4,7 @@ slug: tag-4185
 value:
   type: number
 
-description: <TODO>
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 219846

@@ -5,7 +5,7 @@ enumName: FORGETFUL
 value:
   type: boolean
 
-description: <TODO>
+description: 食人魔健忘
 
 appearInStaticData: true
 firstSeenBuild: 7234

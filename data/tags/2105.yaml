@@ -5,7 +5,8 @@ enumName: BANNED_IN_WILD
 value:
   type: boolean
 
-description: <TODO>
+description: 禁用
+mode: wild
 
 appearInStaticData: true
 firstSeenBuild: 91456

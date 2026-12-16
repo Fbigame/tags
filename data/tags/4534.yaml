@@ -3,7 +3,53 @@ slug: herald-colossal-class
 enumName: HERALD_COLOSSAL_CLASS
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+      description: 无
+    - value: 1
+      name: DEATHKNIGHT
+      description: 死亡骑士
+    - value: 2
+      name: DRUID
+      description: 德鲁伊
+    - value: 3
+      name: HUNTER
+      description: 猎人
+    - value: 4
+      name: MAGE
+      description: 法师
+    - value: 5
+      name: PALADIN
+      description: 圣骑士
+    - value: 6
+      name: PRIEST
+      description: 牧师
+    - value: 7
+      name: ROGUE
+      description: 潜行者
+    - value: 8
+      name: SHAMAN
+      description: 萨满祭司
+    - value: 9
+      name: WARLOCK
+      description: 术士
+    - value: 10
+      name: WARRIOR
+      description: 战士
+    - value: 11
+      name: DREAM
+      description: 梦境
+    - value: 12
+      name: NEUTRAL
+      description: 中立
+    - value: 13
+      name: WHIZBANG
+      description: 威兹班
+    - value: 14
+      name: DEMONHUNTER
+      description: 恶魔猎手
 
 description: <TODO>
 

@@ -5,7 +5,7 @@ enumName: UI_BUFF_SET_COST_ZERO
 value:
   type: unknown
 
-description: <TODO>
+description: 法力值消耗置0
 
 appearInStaticData: true
 firstSeenBuild: 30795

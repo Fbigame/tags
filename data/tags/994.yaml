@@ -6,7 +6,7 @@ enumName: MARK_OF_EVIL
 value:
   type: boolean
 
-description: <TODO>
+description: 跟班
 
 appearInStaticData: true
 firstSeenBuild: 29933

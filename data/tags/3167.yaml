@@ -4,7 +4,8 @@ slug: tag-3167
 value:
   type: boolean
 
-description: <TODO>
+description: 双打禁用
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 198037

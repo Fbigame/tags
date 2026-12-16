@@ -5,7 +5,8 @@ enumName: BACON_NO_TIER_UP_BUTTON
 value:
   type: unknown
 
-description: <TODO>
+description: 禁用升级按钮
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 185749

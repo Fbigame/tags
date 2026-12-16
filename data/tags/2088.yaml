@@ -5,7 +5,7 @@ enumName: COIN_CARD
 value:
   type: boolean
 
-description: <TODO>
+description: 幸运币皮肤
 
 appearInStaticData: true
 firstSeenBuild: 88998

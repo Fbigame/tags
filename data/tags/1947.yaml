@@ -5,7 +5,7 @@ enumName: SPELLPOWER_FROST
 value:
   type: boolean
 
-description: <TODO>
+description: 冰霜法术伤害
 
 appearInStaticData: true
 firstSeenBuild: 77662

@@ -4,7 +4,8 @@ slug: tag-4688
 value:
   type: subsetId
 
-description: <TODO>
+description: 附加牌
+mode: arena
 
 appearInStaticData: true
 firstSeenBuild: 245258

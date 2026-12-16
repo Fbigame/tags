@@ -5,6 +5,6 @@ enumName: COSMETIC_ACTION
 value:
   type: unknown
 
-description: <TODO>
+description: 装饰品动作
 
 appearInStaticData: true

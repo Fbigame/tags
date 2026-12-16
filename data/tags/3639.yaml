@@ -5,6 +5,7 @@ value:
   type: unknown
 
 description: "饰品相关bool型tag"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 205267

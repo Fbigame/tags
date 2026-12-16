@@ -5,6 +5,7 @@ value:
   type: scenarioId
 
 description: "冒险场景"
+mode: pve
 
 appearInStaticData: true
 firstSeenBuild: 77662

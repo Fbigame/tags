@@ -5,7 +5,8 @@ enumName: LETTUCE_KEYWORD_ATTACK
 value:
   type: unknown
 
-description: <TODO>
+description: 攻击
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

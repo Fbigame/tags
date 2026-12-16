@@ -5,7 +5,7 @@ enumName: ELUSIVE
 value:
   type: boolean
 
-description: <TODO>
+description: 扰魔
 
 appearInStaticData: true
 firstSeenBuild: 37060

@@ -5,7 +5,8 @@ enumName: BACON_SKIN
 value:
   type: boolean
 
-description: <TODO>
+description: 英雄皮肤
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 88998

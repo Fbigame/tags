@@ -5,7 +5,7 @@ enumName: EXCAVATE
 value:
   type: boolean
 
-description: <TODO>
+description: 发掘
 
 appearInStaticData: true
 firstSeenBuild: 189017

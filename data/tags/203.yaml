@@ -4,8 +4,27 @@ enumName: RARITY
 
 value:
   type: enum
+  members:
+    - value: 0
+      name: INVALID
+      description: 无
+    - value: 1
+      name: COMMON
+      description: 普通
+    - value: 2
+      name: FREE
+      description: 免费
+    - value: 3
+      name: RARE
+      description: 稀有
+    - value: 4
+      name: EPIC
+      description: 史诗
+    - value: 5
+      name: LEGENDARY
+      description: 传说
 
-description: <TODO>
+description: 稀有度
 
 appearInStaticData: true
 firstSeenBuild: 3140

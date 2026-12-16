@@ -5,7 +5,7 @@ enumName: TRANSFORMED_FROM_CARD
 value:
   type: cardId
 
-description: <TODO>
+description: 变形自
 
 appearInStaticData: true
 firstSeenBuild: 13921

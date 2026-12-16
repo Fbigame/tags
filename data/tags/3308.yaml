@@ -4,7 +4,8 @@ slug: tag-3308
 value:
   type: unknown
 
-description: <TODO>
+description: 疑似概率
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 185749

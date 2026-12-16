@@ -5,7 +5,8 @@ enumName: BACON_IS_MAGIC_ITEM_DISCOVER
 value:
   type: boolean
 
-description: <TODO>
+description: 发现饰品
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 205267

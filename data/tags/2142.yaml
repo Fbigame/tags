@@ -5,7 +5,7 @@ enumName: SPELL_RESISTANCE_HOLY
 value:
   type: boolean
 
-description: <TODO>
+description: 神圣抗性
 
 appearInStaticData: true
 firstSeenBuild: 93227

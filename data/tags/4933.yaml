@@ -5,6 +5,6 @@ enumName: BACON_MYSTERY_ATTACK_IN_CARD_EXPORT
 value:
   type: unknown
 
-description: <TODO>
+description: 输出问号攻击力
 
 appearInStaticData: true

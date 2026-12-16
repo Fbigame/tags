@@ -5,7 +5,8 @@ enumName: BACON_SHOW_REFRESH_LEFT_BANNER
 value:
   type: unknown
 
-description: <TODO>
+description: 显示刷新横幅
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 212197

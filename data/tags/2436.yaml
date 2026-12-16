@@ -4,7 +4,8 @@ slug: tag-2436
 value:
   type: unknown
 
-description: <TODO>
+description: 多次战吼单次动画
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 131660

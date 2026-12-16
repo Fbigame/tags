@@ -5,7 +5,7 @@ enumName: BONUS_EFFECTS
 value:
   type: boolean
 
-description: <TODO>
+description: 额外效果
 
 appearInStaticData: true
 firstSeenBuild: 170824

@@ -5,7 +5,7 @@ enumName: QUESTLINE_FINAL_REWARD_DATABASE_ID
 value:
   type: cardId
 
-description: <TODO>
+description: 任务线最终奖励
 
 appearInStaticData: true
 firstSeenBuild: 88998

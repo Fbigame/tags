@@ -6,6 +6,7 @@ value:
   type: cardId
 
 description: "英雄技能->英雄"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 130051

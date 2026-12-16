@@ -5,7 +5,7 @@ enumName: DISCOVER
 value:
   type: boolean
 
-description: <TODO>
+description: 发现
 
 appearInStaticData: true
 firstSeenBuild: 13921

@@ -5,7 +5,7 @@ enumName: SPELLPOWER_FEL
 value:
   type: boolean
 
-description: <TODO>
+description: 邪能法术伤害
 
 appearInStaticData: true
 firstSeenBuild: 77662

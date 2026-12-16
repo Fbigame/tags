@@ -5,7 +5,7 @@ enumName: DISPLAY_CARD_ON_MOUSEOVER
 value:
   type: cardId
 
-description: <TODO>
+description: 悬停显示衍生物
 
 appearInStaticData: true
 firstSeenBuild: 32708

@@ -5,7 +5,7 @@ enumName: OBJECTIVE
 value:
   type: boolean
 
-description: <TODO>
+description: 目标地点
 
 appearInStaticData: true
 firstSeenBuild: 126807

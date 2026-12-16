@@ -4,7 +4,8 @@ slug: tag-4128
 value:
   type: boolean
 
-description: <TODO>
+description: 禁止衍生
+mode: arena
 
 appearInStaticData: true
 firstSeenBuild: 219846

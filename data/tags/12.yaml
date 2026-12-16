@@ -4,8 +4,24 @@ enumName: PREMIUM
 
 value:
   type: enum
+  members:
+    - value: 0
+      name: NORMAL
+      description: 普通
+    - value: 1
+      name: GOLDEN
+      description: 金色
+    - value: 2
+      name: DIAMOND
+      description: 钻石
+    - value: 3
+      name: SIGNATURE
+      description: 异画
+    - value: 4
+      name: MAX
+      description: 上限
 
-description: <TODO>
+description: 高级外观
 
 appearInStaticData: true
 firstSeenBuild: 13921

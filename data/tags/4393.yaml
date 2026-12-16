@@ -5,6 +5,7 @@ value:
   type: number
 
 description: "共犯"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 228587

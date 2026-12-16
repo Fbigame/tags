@@ -5,6 +5,7 @@ value:
   type: unknown
 
 description: "酒馆法术的引用"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 205267

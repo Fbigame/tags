@@ -3,7 +3,50 @@ slug: next-step
 enumName: NEXT_STEP
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+    - value: 1
+      name: BEGIN_FIRST
+    - value: 2
+      name: BEGIN_SHUFFLE
+    - value: 3
+      name: BEGIN_DRAW
+    - value: 4
+      name: BEGIN_MULLIGAN
+    - value: 5
+      name: MAIN_BEGIN
+    - value: 6
+      name: MAIN_READY
+    - value: 7
+      name: MAIN_RESOURCE
+    - value: 8
+      name: MAIN_DRAW
+    - value: 9
+      name: MAIN_START
+    - value: 10
+      name: MAIN_ACTION
+    - value: 11
+      name: MAIN_COMBAT
+    - value: 12
+      name: MAIN_END
+    - value: 13
+      name: MAIN_NEXT
+    - value: 14
+      name: FINAL_WRAPUP
+    - value: 15
+      name: FINAL_GAMEOVER
+    - value: 16
+      name: MAIN_CLEANUP
+    - value: 17
+      name: MAIN_START_TRIGGERS
+    - value: 18
+      name: MAIN_SET_ACTION_STEP_TYPE
+    - value: 19
+      name: MAIN_PRE_ACTION
+    - value: 20
+      name: MAIN_POST_ACTION
 
 description: <TODO>
 

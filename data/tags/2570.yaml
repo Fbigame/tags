@@ -5,7 +5,8 @@ enumName: MERCS_BENCH
 value:
   type: unknown
 
-description: <TODO>
+description: 后备
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 139963

@@ -4,7 +4,8 @@ slug: tag-3262
 value:
   type: subsetId
 
-description: <TODO>
+description: 的规则
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 187190

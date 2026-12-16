@@ -4,7 +4,8 @@ slug: tag-3080
 value:
   type: unknown
 
-description: <TODO>
+description: 惊喜元素额外效果关联卡牌
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 174258

@@ -5,7 +5,7 @@ enumName: SPELLPOWER_ARCANE
 value:
   type: boolean
 
-description: <TODO>
+description: 奥术法术伤害
 
 appearInStaticData: true
 firstSeenBuild: 77662

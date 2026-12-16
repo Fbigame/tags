@@ -5,7 +5,7 @@ enumName: SUMMONED_WHEN_DRAWN
 value:
   type: boolean
 
-description: <TODO>
+description: 抽到时召唤
 
 appearInStaticData: true
 firstSeenBuild: 181554

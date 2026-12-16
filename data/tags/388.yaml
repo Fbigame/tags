@@ -5,7 +5,7 @@ enumName: SPARE_PART
 value:
   type: boolean
 
-description: <TODO>
+description: 备用零件
 
 appearInStaticData: true
 firstSeenBuild: 7234

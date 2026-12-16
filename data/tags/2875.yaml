@@ -6,6 +6,7 @@ value:
   type: unknown
 
 description: "普崔塞德的作品"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 162867

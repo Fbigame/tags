@@ -5,7 +5,7 @@ enumName: AUTO_ATTACK
 value:
   type: boolean
 
-description: <TODO>
+description: 自动攻击
 
 appearInStaticData: true
 firstSeenBuild: 13921

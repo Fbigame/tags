@@ -3,7 +3,18 @@ slug: puzzle-type
 enumName: PUZZLE_TYPE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+    - value: 1
+      name: MIRROR
+    - value: 2
+      name: LETHAL
+    - value: 3
+      name: SURVIVAL
+    - value: 4
+      name: CLEAR
 
 description: "谜题类型"
 

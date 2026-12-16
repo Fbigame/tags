@@ -5,7 +5,8 @@ enumName: BACON_GUIDE_RELATED_CARD
 value:
   type: cardId
 
-description: <TODO>
+description: 关联衍生物
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 221175

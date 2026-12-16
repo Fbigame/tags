@@ -5,7 +5,7 @@ enumName: SILENCE
 value:
   type: boolean
 
-description: <TODO>
+description: 沉默
 
 appearInStaticData: true
 firstSeenBuild: 3140

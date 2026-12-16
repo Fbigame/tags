@@ -5,7 +5,7 @@ enumName: QUESTLINE
 value:
   type: boolean
 
-description: <TODO>
+description: 任务线
 
 appearInStaticData: true
 firstSeenBuild: 88998

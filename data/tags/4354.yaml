@@ -5,7 +5,7 @@ enumName: PREPARE
 value:
   type: unknown
 
-description: <TODO>
+description: 预备
 
 appearInStaticData: true
 firstSeenBuild: 243002

@@ -4,7 +4,8 @@ slug: tag-3017
 value:
   type: number
 
-description: <TODO>
+description: 畸变概率调整
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 183876

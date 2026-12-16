@@ -4,7 +4,8 @@ slug: tag-3194
 value:
   type: unknown
 
-description: <TODO>
+description: 启用伙伴机制
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 183876

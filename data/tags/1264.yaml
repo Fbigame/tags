@@ -5,7 +5,7 @@ enumName: EMPOWER_PRIEST
 value:
   type: unknown
 
-description: <TODO>
+description: 祈求：牧师
 
 appearInStaticData: true
 firstSeenBuild: 37060

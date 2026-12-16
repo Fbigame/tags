@@ -4,7 +4,8 @@ slug: tag-3166
 value:
   type: unknown
 
-description: <TODO>
+description: 双打可用
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 198037

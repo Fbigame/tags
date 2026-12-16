@@ -4,7 +4,8 @@ slug: tag-3218
 value:
   type: unknown
 
-description: <TODO>
+description: 禁用刷新
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 185749

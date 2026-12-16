@@ -5,7 +5,7 @@ enumName: DIVINE_SHIELD
 value:
   type: boolean
 
-description: <TODO>
+description: 圣盾
 
 appearInStaticData: true
 firstSeenBuild: 3140

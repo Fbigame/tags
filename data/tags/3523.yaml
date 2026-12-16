@@ -5,7 +5,7 @@ enumName: QUEST_HIDE_PROGRESS
 value:
   type: unknown
 
-description: <TODO>
+description: 隐藏任务进度
 
 appearInStaticData: true
 firstSeenBuild: 198933

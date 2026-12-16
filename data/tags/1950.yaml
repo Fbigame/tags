@@ -5,7 +5,7 @@ enumName: SPELLPOWER_SHADOW
 value:
   type: boolean
 
-description: <TODO>
+description: 暗影法术伤害
 
 appearInStaticData: true
 firstSeenBuild: 77662

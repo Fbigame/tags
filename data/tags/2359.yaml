@@ -5,7 +5,8 @@ enumName: BACON_SPELLCRAFT_ID
 value:
   type: cardId
 
-description: <TODO>
+description: 塑造法术
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 137922

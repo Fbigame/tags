@@ -5,7 +5,8 @@ enumName: BACON_SUBSET_DEMON
 value:
   type: boolean
 
-description: <TODO>
+description: 恶魔卡池
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 49534

@@ -4,7 +4,8 @@ slug: tag-2653
 value:
   type: number
 
-description: <TODO>
+description: 任务奖励概率调整
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 148211

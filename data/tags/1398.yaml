@@ -5,7 +5,8 @@ enumName: BACON_HERO_POWER_ACTIVATED
 value:
   type: unknown
 
-description: <TODO>
+description: 英雄技能选项
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 44222

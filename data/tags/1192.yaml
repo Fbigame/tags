@@ -5,7 +5,7 @@ enumName: SIDE_QUEST
 value:
   type: boolean
 
-description: <TODO>
+description: 支线任务
 
 appearInStaticData: true
 firstSeenBuild: 37060

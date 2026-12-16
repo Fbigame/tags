@@ -5,7 +5,8 @@ enumName: ENRAGE_TOOLTIP
 value:
   type: boolean
 
-description: <TODO>
+description: 激怒
+mode: classic
 
 appearInStaticData: true
 firstSeenBuild: 77662

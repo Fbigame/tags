@@ -5,7 +5,7 @@ enumName: SKIP_ARMOR_ANIMATION
 value:
   type: unknown
 
-description: <TODO>
+description: 跳过护甲动画
 
 appearInStaticData: true
 firstSeenBuild: 206605

@@ -5,7 +5,7 @@ enumName: FORGED
 value:
   type: boolean
 
-description: <TODO>
+description: 已锻造
 
 appearInStaticData: true
 firstSeenBuild: 181554

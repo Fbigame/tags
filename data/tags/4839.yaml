@@ -3,9 +3,16 @@ slug: interactable-object-passive-animation-type
 enumName: INTERACTABLE_OBJECT_PASSIVE_ANIMATION_TYPE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: NONE
+    - value: 1
+      name: UNDERFEL_PORTAL
+    - value: 2
+      name: BACON
 
-description: <TODO>
+description: 非交互状态动画类型
 
 appearInStaticData: true
 firstSeenBuild: 248348

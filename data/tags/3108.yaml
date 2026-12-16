@@ -4,6 +4,7 @@ slug: tag-3108
 value:
   type: unknown
 
-description: <TODO>
+description: 禁用
+mode: twist
 
 appearInStaticData: true

@@ -5,7 +5,7 @@ enumName: STARSHIP_PIECE
 value:
   type: boolean
 
-description: <TODO>
+description: 星舰组件
 
 appearInStaticData: true
 firstSeenBuild: 208591

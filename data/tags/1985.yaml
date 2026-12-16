@@ -4,7 +4,8 @@ slug: tag-1985
 value:
   type: unknown
 
-description: <TODO>
+description: 地图事件
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

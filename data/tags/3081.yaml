@@ -4,7 +4,8 @@ slug: tag-3081
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆法术
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 190416

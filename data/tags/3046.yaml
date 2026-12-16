@@ -5,7 +5,8 @@ enumName: BACON_TRIGGER_UPBEAT
 value:
   type: boolean
 
-description: <TODO>
+description: 回合数倒数
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 174258

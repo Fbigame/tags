@@ -3,7 +3,14 @@ slug: choice-actor-type
 enumName: CHOICE_ACTOR_TYPE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+    - value: 1
+      name: CARD
+    - value: 2
+      name: HERO
 
 description: <TODO>
 

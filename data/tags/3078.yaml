@@ -5,7 +5,7 @@ enumName: RITUALIST_MINION
 value:
   type: boolean
 
-description: <TODO>
+description: 克苏恩仪式
 
 appearInStaticData: true
 firstSeenBuild: 183876

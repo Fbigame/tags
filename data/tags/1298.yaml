@@ -5,7 +5,7 @@ enumName: UI_BUFF_COST_UP
 value:
   type: unknown
 
-description: <TODO>
+description: 法力值消耗增加
 
 appearInStaticData: true
 firstSeenBuild: 30795

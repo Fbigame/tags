@@ -4,7 +4,8 @@ slug: tag-2044
 value:
   type: number
 
-description: <TODO>
+description: 暗月奖品数量
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 86601

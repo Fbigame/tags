@@ -5,7 +5,7 @@ enumName: FINALE
 value:
   type: boolean
 
-description: <TODO>
+description: 压轴
 
 appearInStaticData: true
 firstSeenBuild: 170824

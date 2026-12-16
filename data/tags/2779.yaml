@@ -5,7 +5,8 @@ enumName: LETTUCE_CHARGE
 value:
   type: unknown
 
-description: <TODO>
+description: 冲锋
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 150659

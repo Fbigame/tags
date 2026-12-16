@@ -16,6 +16,10 @@
       "$ref": "#/$defs/nonEmptyString"
     },
     "description": {"$ref": "#/$defs/nonEmptyString"},
+    "mode": {
+      "description": "标签适用的游戏模式；通用标签省略。",
+      "$ref": "#/$defs/mode"
+    },
     "appearInStaticData": {
       "description": "是否在所覆盖的游戏静态数据中出现。字段缺省表示未知。",
       "type": "boolean"
@@ -56,13 +60,55 @@
         "encoding": {"$ref": "#/$defs/valueEncoding"},
         "type": {"$ref": "#/$defs/valueType"},
         "min": {"type": "number", "description": "已知最小值，含边界。"},
-        "max": {"type": "number", "description": "已知最大值，含边界。"}
-      }
+        "max": {"type": "number", "description": "已知最大值，含边界。"},
+        "members": {
+          "description": "已知的枚举成员，按 value 升序排列。",
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/valueMember"}
+        }
+      },
+      "allOf": [
+        {
+          "if": {"required": ["members"]},
+          "then": {
+            "required": ["type"],
+            "properties": {"type": {"const": "enum"}}
+          }
+        }
+      ]
     }
   },
   "$defs": {
     "nonEmptyString": {"type": "string", "minLength": 1, "pattern": "\\S"},
     "build": {"type": "integer", "minimum": 1},
+    "valueMember": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "name"],
+      "properties": {
+        "value": {"type": "integer"},
+        "name": {"$ref": "#/$defs/nonEmptyString"},
+        "description": {"$ref": "#/$defs/nonEmptyString"}
+      }
+    },
+    "mode": {
+      "description": "标签适用的游戏模式。一个条目只填写一个模式；通用标签省略。",
+      "type": "string",
+      "enum": [
+        "bgs",
+        "merc",
+        "pve",
+        "wild",
+        "pvpdr",
+        "tb",
+        "twist",
+        "arena",
+        "classic",
+        "standard",
+        "constructed"
+      ]
+    },
     "valueEncoding": {
       "description": "值在数据中的表示形式。",
       "enum": ["integer", "boolean", "string", "localizedString", "cardReference", "json"]

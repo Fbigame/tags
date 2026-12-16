@@ -5,7 +5,8 @@ enumName: BACON_EVOLUTION_CARD_ID
 value:
   type: cardId
 
-description: <TODO>
+description: 技能升级
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 137922

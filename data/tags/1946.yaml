@@ -5,7 +5,7 @@ enumName: SPELLPOWER_FIRE
 value:
   type: unknown
 
-description: <TODO>
+description: 火焰法术伤害
 
 appearInStaticData: true
 firstSeenBuild: 77662

@@ -5,7 +5,8 @@ enumName: BACON_EVOLUTION_CARD_ID_2
 value:
   type: cardId
 
-description: <TODO>
+description: 肖像饰品额外影响
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 205267

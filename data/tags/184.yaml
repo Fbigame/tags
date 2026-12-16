@@ -5,7 +5,7 @@ enumName: CARDTEXT
 value:
   type: unknown
 
-description: <TODO>
+description: 卡牌描述
 
 appearInStaticData: true
 firstSeenBuild: 13921

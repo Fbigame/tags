@@ -3,7 +3,20 @@ slug: mouse-over-card-appearance
 enumName: MOUSE_OVER_CARD_APPEARANCE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: NONE
+    - value: 1
+      name: MISSING_UNCRAFTABLE
+    - value: 2
+      name: MISSING
+    - value: 3
+      name: NOT_VALID
+    - value: 4
+      name: DORMANT
+    - value: 5
+      name: PURCHASABLE_HERO_SKIN
 
 description: "MOUSE_OVER_CARD_APPEARANCE 控制鼠标悬停在卡牌上时显示的\"幻影卡牌\"（GhostCard）视觉效果类型。"
 

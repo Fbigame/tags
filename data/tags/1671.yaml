@@ -5,7 +5,8 @@ enumName: LETTUCE_PASSIVE_ABILITY
 value:
   type: unknown
 
-description: <TODO>
+description: 被动技能
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

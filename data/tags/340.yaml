@@ -5,7 +5,7 @@ enumName: COUNTER
 value:
   type: boolean
 
-description: <TODO>
+description: 反制
 
 appearInStaticData: true
 firstSeenBuild: 13921

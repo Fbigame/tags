@@ -3,7 +3,16 @@ slug: death-spell-override
 enumName: DEATH_SPELL_OVERRIDE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: NONE
+    - value: 1
+      name: BONELORD_FROSTWHISPER
+    - value: 2
+      name: RIVENDARE_WARRIDER
+    - value: 3
+      name: TIMETHEIF_RAFAAM
 
 description: <TODO>
 

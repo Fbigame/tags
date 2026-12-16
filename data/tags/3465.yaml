@@ -3,9 +3,14 @@ slug: extra-turns-spell-override
 enumName: EXTRA_TURNS_SPELL_OVERRIDE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: DEFAULT
+    - value: 1
+      name: TIMEWINDER_ZARIMI
 
-description: <TODO>
+description: 额外回合法术覆盖
 
 appearInStaticData: true
 firstSeenBuild: 195635

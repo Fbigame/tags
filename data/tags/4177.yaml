@@ -4,7 +4,8 @@ slug: tag-4177
 value:
   type: boolean
 
-description: <TODO>
+description: 关联大型饰品的小型饰品
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 219846

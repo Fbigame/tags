@@ -5,7 +5,7 @@ enumName: ENRAGED
 value:
   type: boolean
 
-description: <TODO>
+description: 激怒
 
 appearInStaticData: true
 firstSeenBuild: 3140

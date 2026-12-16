@@ -5,7 +5,7 @@ enumName: USES_CHARGES
 value:
   type: unknown
 
-description: <TODO>
+description: 使用冲锋
 
 appearInStaticData: true
 firstSeenBuild: 221175

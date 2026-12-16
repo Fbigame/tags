@@ -5,7 +5,7 @@ enumName: MIN_SIDEBOARD_CARDS
 value:
   type: number
 
-description: <TODO>
+description: 附加牌数量下限
 
 appearInStaticData: true
 firstSeenBuild: 195635

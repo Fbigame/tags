@@ -5,7 +5,8 @@ enumName: BACON_FREEZE_TOOLTIP
 value:
   type: boolean
 
-description: <TODO>
+description: 冻结说明
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 137436

@@ -6,6 +6,7 @@ value:
   type: unknown
 
 description: "酒馆·时空扭曲·视效"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 231720

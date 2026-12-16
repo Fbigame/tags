@@ -5,7 +5,7 @@ enumName: MANATHIRST
 value:
   type: number
 
-description: <TODO>
+description: 法力渴求
 
 appearInStaticData: true
 firstSeenBuild: 158725

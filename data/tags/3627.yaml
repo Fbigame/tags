@@ -5,7 +5,7 @@ enumName: DARK_GIFT
 value:
   type: boolean
 
-description: <TODO>
+description: 黑暗之赐
 
 appearInStaticData: true
 firstSeenBuild: 216423

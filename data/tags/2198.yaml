@@ -5,7 +5,7 @@ enumName: COST_UNHOLY
 value:
   type: number
 
-description: <TODO>
+description: 邪恶符文
 
 appearInStaticData: true
 firstSeenBuild: 158725

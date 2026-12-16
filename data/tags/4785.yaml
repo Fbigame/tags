@@ -5,7 +5,8 @@ enumName: WAR_MODE_ACTIVE
 value:
   type: unknown
 
-description: <TODO>
+description: 黑暗之赐禁用随从
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 248348

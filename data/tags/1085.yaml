@@ -5,7 +5,7 @@ enumName: REBORN
 value:
   type: boolean
 
-description: <TODO>
+description: 复生
 
 appearInStaticData: true
 firstSeenBuild: 32708

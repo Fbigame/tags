@@ -5,7 +5,7 @@ enumName: OVERHEAL
 value:
   type: boolean
 
-description: <TODO>
+description: 过量治疗
 
 appearInStaticData: true
 firstSeenBuild: 170824

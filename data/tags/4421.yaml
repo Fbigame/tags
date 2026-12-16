@@ -4,7 +4,8 @@ slug: tag-4421
 value:
   type: unknown
 
-description: <TODO>
+description: 不会获得三连奖励
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 248348

@@ -4,7 +4,8 @@ slug: tag-4243
 value:
   type: boolean
 
-description: <TODO>
+description: 扩音机
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 231720

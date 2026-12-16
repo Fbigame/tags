@@ -5,7 +5,7 @@ enumName: KINDRED
 value:
   type: boolean
 
-description: <TODO>
+description: 延系
 
 appearInStaticData: true
 firstSeenBuild: 221175

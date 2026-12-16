@@ -5,7 +5,7 @@ enumName: FABLED_PLUS
 value:
   type: boolean
 
-description: <TODO>
+description: 奇闻+
 
 appearInStaticData: true
 firstSeenBuild: 229984

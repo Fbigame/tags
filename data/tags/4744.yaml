@@ -5,6 +5,7 @@ enumName: BACON_OLD_GOD
 value:
   type: unknown
 
-description: <TODO>
+description: 神明
+mode: bgs
 
 appearInStaticData: true

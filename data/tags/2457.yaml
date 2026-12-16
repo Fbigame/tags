@@ -5,7 +5,7 @@ enumName: INFUSED
 value:
   type: boolean
 
-description: <TODO>
+description: 已注能
 
 appearInStaticData: true
 firstSeenBuild: 145077

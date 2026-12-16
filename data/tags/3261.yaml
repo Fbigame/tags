@@ -4,7 +4,8 @@ slug: tag-3261
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆内增益
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 184727

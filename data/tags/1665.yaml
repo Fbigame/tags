@@ -5,7 +5,8 @@ enumName: LETTUCE_MERCENARY
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

@@ -5,6 +5,7 @@ value:
   type: unknown
 
 description: "出售一个随从"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 226642

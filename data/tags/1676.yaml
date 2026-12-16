@@ -5,7 +5,8 @@ enumName: LETTUCE_ABILITY_SUMMONED_MINION
 value:
   type: cardId
 
-description: <TODO>
+description: 召唤物
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

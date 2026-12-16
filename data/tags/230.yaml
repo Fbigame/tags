@@ -5,7 +5,7 @@ enumName: CANT_DISCARD
 value:
   type: unknown
 
-description: <TODO>
+description: 无法被弃牌
 
 appearInStaticData: true
 firstSeenBuild: 13921

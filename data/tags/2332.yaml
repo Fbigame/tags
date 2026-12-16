@@ -5,7 +5,7 @@ enumName: DREDGE
 value:
   type: boolean
 
-description: <TODO>
+description: 探底
 
 appearInStaticData: true
 firstSeenBuild: 137436

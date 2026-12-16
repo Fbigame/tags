@@ -5,7 +5,7 @@ enumName: ECHO
 value:
   type: unknown
 
-description: <TODO>
+description: 回响
 
 appearInStaticData: true
 firstSeenBuild: 23966

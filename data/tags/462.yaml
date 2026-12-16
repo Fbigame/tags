@@ -5,7 +5,7 @@ enumName: QUEST
 value:
   type: boolean
 
-description: <TODO>
+description: 任务
 
 appearInStaticData: true
 firstSeenBuild: 18336

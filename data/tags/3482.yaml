@@ -5,7 +5,7 @@ enumName: IGNORE_SUPPRESS_MILL_ANIMATION
 value:
   type: unknown
 
-description: <TODO>
+description: 无视爆牌动画
 
 appearInStaticData: true
 firstSeenBuild: 195635

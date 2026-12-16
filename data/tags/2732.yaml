@@ -5,7 +5,8 @@ enumName: BACON_IS_BOB_QUEST
 value:
   type: unknown
 
-description: <TODO>
+description: 任务版本初始任务
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 148211

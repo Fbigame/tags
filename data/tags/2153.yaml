@@ -4,7 +4,8 @@ slug: tag-2153
 value:
   type: cardId
 
-description: <TODO>
+description: 英雄变身后
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 91456

@@ -5,7 +5,7 @@ enumName: SHAMAN_TOURIST
 value:
   type: boolean
 
-description: <TODO>
+description: 萨满祭司游客
 
 appearInStaticData: true
 firstSeenBuild: 203120

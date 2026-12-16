@@ -5,7 +5,7 @@ enumName: WILD
 value:
   type: unknown
 
-description: <TODO>
+mode: wild
 
 appearInStaticData: true
 firstSeenBuild: 24769

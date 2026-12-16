@@ -5,7 +5,7 @@ enumName: SECRET_DEATHRATTLE
 value:
   type: unknown
 
-description: <TODO>
+description: 秘密亡语
 
 appearInStaticData: true
 firstSeenBuild: 23966

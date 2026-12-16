@@ -5,7 +5,7 @@ enumName: COLLECTIBLE
 value:
   type: unknown
 
-description: <TODO>
+description: 可收集
 
 appearInStaticData: true
 firstSeenBuild: 3140

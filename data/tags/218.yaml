@@ -5,7 +5,7 @@ enumName: BATTLECRY
 value:
   type: boolean
 
-description: <TODO>
+description: 战吼
 
 appearInStaticData: true
 firstSeenBuild: 3140

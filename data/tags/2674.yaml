@@ -5,6 +5,7 @@ value:
   type: number
 
 description: "目标值公式的钳制下限（默认值: 2）。公式结果经钳制后取整，从离散取值序列中选择: 2~10 连续整数，12,14,16,18,20，之后每步+5（25,30,35,…）。完整公式见 tag 2642。"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 148211

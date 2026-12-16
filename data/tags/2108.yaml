@@ -3,7 +3,16 @@ slug: targeting-arrow-type
 enumName: TARGETING_ARROW_TYPE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: DefaultArrow
+    - value: 1
+      name: HunterReticle
+    - value: 2
+      name: QuestionMark
+    - value: 3
+      name: GruntyReticle
 
 description: "选择目标箭头类型"
 

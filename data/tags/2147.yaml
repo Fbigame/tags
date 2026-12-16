@@ -5,7 +5,7 @@ enumName: SPELL_WEAKNESS_FROST
 value:
   type: boolean
 
-description: <TODO>
+description: 冰霜虚弱
 
 appearInStaticData: true
 firstSeenBuild: 93227

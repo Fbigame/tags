@@ -5,6 +5,7 @@ value:
   type: boolean
 
 description: "酒馆·奖励饰品的战斗开始时"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 148211

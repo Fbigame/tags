@@ -4,7 +4,8 @@ slug: tag-2910
 value:
   type: unknown
 
-description: <TODO>
+description: 铠甲效果
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 185749

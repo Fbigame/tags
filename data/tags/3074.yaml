@@ -5,7 +5,7 @@ enumName: FORGES_INTO
 value:
   type: cardId
 
-description: <TODO>
+description: 锻造为
 
 appearInStaticData: true
 firstSeenBuild: 181554

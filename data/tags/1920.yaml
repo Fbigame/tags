@@ -5,7 +5,7 @@ enumName: HONORABLE_KILL
 value:
   type: boolean
 
-description: <TODO>
+description: 荣誉消灭
 
 appearInStaticData: true
 firstSeenBuild: 126807

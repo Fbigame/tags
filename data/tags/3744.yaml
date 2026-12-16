@@ -5,7 +5,8 @@ enumName: END_OF_TURN_TRIGGER
 value:
   type: unknown
 
-description: <TODO>
+description: 回合结束效果
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 212197

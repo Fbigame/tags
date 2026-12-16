@@ -5,7 +5,7 @@ enumName: HERALD
 value:
   type: boolean
 
-description: <TODO>
+description: 兆示
 
 appearInStaticData: true
 firstSeenBuild: 237510

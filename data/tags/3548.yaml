@@ -4,7 +4,8 @@ slug: tag-3548
 value:
   type: unknown
 
-description: <TODO>
+description: 限制与高难度奖励组合
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 197064

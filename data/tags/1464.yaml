@@ -6,6 +6,7 @@ value:
   type: unknown
 
 description: "酒馆·拖动"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 35747

@@ -5,7 +5,7 @@ enumName: SCORE_VALUE_2
 value:
   type: unknown
 
-description: <TODO>
+description: 计数2
 
 appearInStaticData: true
 firstSeenBuild: 13921

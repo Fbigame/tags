@@ -5,7 +5,7 @@ enumName: DEMON_HUNTER_TOURIST
 value:
   type: boolean
 
-description: <TODO>
+description: 恶魔猎手游客
 
 appearInStaticData: true
 firstSeenBuild: 203120

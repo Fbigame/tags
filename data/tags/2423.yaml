@@ -4,7 +4,8 @@ slug: tag-2423
 value:
   type: boolean
 
-description: <TODO>
+description: 塑造的法术
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 137922

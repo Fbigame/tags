@@ -4,7 +4,8 @@ slug: tag-1500
 value:
   type: boolean
 
-description: <TODO>
+description: 战斗开始时
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 42174

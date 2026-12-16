@@ -5,6 +5,7 @@ value:
   type: subsetId
 
 description: "对决可选宝藏"
+mode: pvpdr
 
 appearInStaticData: true
 firstSeenBuild: 124497

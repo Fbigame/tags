@@ -4,7 +4,8 @@ slug: tag-1679
 value:
   type: unknown
 
-description: <TODO>
+description: 冷却
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

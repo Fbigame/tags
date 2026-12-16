@@ -4,7 +4,8 @@ slug: tag-4855
 value:
   type: boolean
 
-description: <TODO>
+description: 黑暗之赐
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 248348

@@ -5,7 +5,8 @@ enumName: BACON_STEALTH_TOOLTIP
 value:
   type: boolean
 
-description: <TODO>
+description: 潜行
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 148211

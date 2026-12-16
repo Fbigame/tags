@@ -5,7 +5,7 @@ enumName: MAGE_TOURIST
 value:
   type: boolean
 
-description: <TODO>
+description: 法师游客
 
 appearInStaticData: true
 firstSeenBuild: 203120

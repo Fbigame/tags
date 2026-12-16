@@ -5,7 +5,7 @@ enumName: STEALTH
 value:
   type: boolean
 
-description: <TODO>
+description: 潜行
 
 appearInStaticData: true
 firstSeenBuild: 3140

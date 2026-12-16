@@ -5,7 +5,7 @@ enumName: CORRUPT
 value:
   type: boolean
 
-description: <TODO>
+description: 腐蚀
 
 appearInStaticData: true
 firstSeenBuild: 65614

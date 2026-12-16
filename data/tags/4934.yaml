@@ -5,6 +5,6 @@ enumName: BACON_MYSTERY_HEALTH_IN_CARD_EXPORT
 value:
   type: unknown
 
-description: <TODO>
+description: 输出问号生命值
 
 appearInStaticData: true

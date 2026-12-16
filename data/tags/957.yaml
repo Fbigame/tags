@@ -5,7 +5,7 @@ enumName: COLLECTIONMANAGER_FILTER_MANA_ODD
 value:
   type: unknown
 
-description: <TODO>
+description: 收藏 筛选奇数
 
 appearInStaticData: true
 firstSeenBuild: 23966

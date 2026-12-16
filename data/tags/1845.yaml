@@ -5,7 +5,8 @@ enumName: BACON_SUBSET_QUILLBOAR
 value:
   type: unknown
 
-description: <TODO>
+description: 野猪人卡池
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 81706

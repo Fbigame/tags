@@ -4,7 +4,8 @@ slug: tag-2769
 value:
   type: boolean
 
-description: <TODO>
+description: 异虫
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 228587

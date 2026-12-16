@@ -5,7 +5,7 @@ enumName: CANT_BE_FROZEN
 value:
   type: boolean
 
-description: <TODO>
+description: 无法被冻结
 
 appearInStaticData: true
 firstSeenBuild: 13921

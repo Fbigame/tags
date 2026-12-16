@@ -5,7 +5,8 @@ enumName: BACON_TURNS_LEFT_TO_DISCOVER_TRINKET
 value:
   type: unknown
 
-description: <TODO>
+description: 发现饰品剩余回合
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 205267

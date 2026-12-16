@@ -4,7 +4,8 @@ slug: tag-3771
 value:
   type: boolean
 
-description: <TODO>
+description: 未知（动态数值？）
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 226642

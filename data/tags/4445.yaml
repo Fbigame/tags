@@ -5,7 +5,7 @@ enumName: IS_FABLED_BUNDLE_CARD
 value:
   type: boolean
 
-description: <TODO>
+description: 奇闻组件
 
 appearInStaticData: true
 firstSeenBuild: 229984

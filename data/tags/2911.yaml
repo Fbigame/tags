@@ -5,7 +5,8 @@ enumName: BACON_COSTS_HEALTH_TO_BUY
 value:
   type: boolean
 
-description: <TODO>
+description: 消耗生命值购买
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 168788

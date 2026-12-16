@@ -3,7 +3,18 @@ slug: sideboard-type
 enumName: SIDEBOARD_TYPE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: NONE
+    - value: 1
+      name: ETC
+    - value: 2
+      name: ZILLIAX
+    - value: 3
+      name: BEATRIX
+    - value: 4
+      name: KING_OF_THE_UNDERBELLY
 
 description: "备选栏类型"
 

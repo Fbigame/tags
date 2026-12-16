@@ -5,7 +5,8 @@ enumName: BACON_BOB_SKIN
 value:
   type: boolean
 
-description: <TODO>
+description: 调酒师皮肤
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 86601

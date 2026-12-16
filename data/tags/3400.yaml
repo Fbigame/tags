@@ -5,7 +5,7 @@ enumName: GIGANTIC
 value:
   type: boolean
 
-description: <TODO>
+description: 大型
 
 appearInStaticData: true
 firstSeenBuild: 198933

@@ -5,7 +5,8 @@ enumName: BACON_SUBSET_ELEMENTALS
 value:
   type: boolean
 
-description: <TODO>
+description: 元素卡池
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 60352

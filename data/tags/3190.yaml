@@ -5,6 +5,7 @@ value:
   type: number
 
 description: "英雄在选人阶段的刷出权重，值越大出现概率越高。常见值: 100(默认), 50(低), 25(最低)"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 187190

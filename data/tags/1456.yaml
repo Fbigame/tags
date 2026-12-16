@@ -5,7 +5,8 @@ enumName: IS_BACON_POOL_MINION
 value:
   type: boolean
 
-description: <TODO>
+description: 随从池
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 35747

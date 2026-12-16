@@ -5,7 +5,7 @@ enumName: DECK_ACTION_COST
 value:
   type: number
 
-description: <TODO>
+description: 与牌库互动消耗
 
 appearInStaticData: true
 firstSeenBuild: 88998

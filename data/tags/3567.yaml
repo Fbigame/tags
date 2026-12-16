@@ -5,7 +5,7 @@ enumName: IS_NIGHTMARE_BONUS
 value:
   type: boolean
 
-description: <TODO>
+description: 黑暗之赐效果
 
 appearInStaticData: true
 firstSeenBuild: 216423

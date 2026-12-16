@@ -3,7 +3,26 @@ slug: playstate
 enumName: PLAYSTATE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+    - value: 1
+      name: PLAYING
+    - value: 2
+      name: WINNING
+    - value: 3
+      name: LOSING
+    - value: 4
+      name: WON
+    - value: 5
+      name: LOST
+    - value: 6
+      name: TIED
+    - value: 7
+      name: DISCONNECTED
+    - value: 8
+      name: CONCEDED
 
 description: <TODO>
 

@@ -5,7 +5,7 @@ enumName: HAS_SIGNATURE_QUALITY
 value:
   type: boolean
 
-description: <TODO>
+description: 拥有异画外观
 
 appearInStaticData: true
 firstSeenBuild: 154203

@@ -5,7 +5,8 @@ enumName: BACON_SHOW_COST_ON_DISCOVER
 value:
   type: unknown
 
-description: <TODO>
+description: 发现时显示消耗
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 205267

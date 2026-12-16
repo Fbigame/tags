@@ -5,7 +5,7 @@ enumName: COLOSSAL_LIMB
 value:
   type: boolean
 
-description: <TODO>
+description: 巨型衍生物
 
 appearInStaticData: true
 firstSeenBuild: 137436

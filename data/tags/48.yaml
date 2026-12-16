@@ -5,7 +5,7 @@ enumName: COST
 value:
   type: number
 
-description: <TODO>
+description: 法力值消耗
 
 appearInStaticData: true
 firstSeenBuild: 3140

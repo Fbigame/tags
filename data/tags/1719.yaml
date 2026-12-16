@@ -5,7 +5,7 @@ enumName: TRANSFORMED_FROM_CARD_VISUAL_TYPE
 value:
   type: unknown
 
-description: <TODO>
+description: 变形卡牌特效
 
 appearInStaticData: true
 firstSeenBuild: 65614

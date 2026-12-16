@@ -4,7 +4,8 @@ slug: tag-1735
 value:
   type: number
 
-description: <TODO>
+description: 暗月奖品轮次
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 68600

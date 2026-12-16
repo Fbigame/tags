@@ -5,7 +5,8 @@ enumName: BACON_ACTIVATE_TOOLTIP
 value:
   type: boolean
 
-description: <TODO>
+description: 发动
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 248348

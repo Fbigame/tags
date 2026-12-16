@@ -5,7 +5,7 @@ enumName: HEALING_DOES_DAMAGE
 value:
   type: unknown
 
-description: <TODO>
+description: 毒奶
 
 appearInStaticData: true
 firstSeenBuild: 27845

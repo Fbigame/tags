@@ -3,9 +3,23 @@ slug: game-mode-button-slot
 enumName: GAME_MODE_BUTTON_SLOT
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 1
+      name: FREEZE_BUTTON_SLOT
+      description: 冻结
+    - value: 2
+      name: REFRESH_BUTTON_SLOT
+      description: 刷新
+    - value: 3
+      name: TAVERN_TIER_BUTTON_SLOT
+      description: 酒馆等级
+    - value: 5
+      name: DARK_DISCOVERY_BUTTON_SLOT
+      description: 黑暗发现
 
 description: "GAME_MODE_BUTTON_SLOT 是一个枚举型 tag，指定一张 GAME_MODE_BUTTON 类型的卡牌应该放置在哪个 UI 槽位。"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 35747

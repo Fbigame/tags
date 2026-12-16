@@ -5,7 +5,8 @@ enumName: BACON_DOUBLE_QUEST_HERO_POWER
 value:
   type: unknown
 
-description: <TODO>
+description: 双任务英雄技能
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 150659

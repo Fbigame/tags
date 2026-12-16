@@ -2,7 +2,144 @@ id: 3822
 slug: tag-3822
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+      description: 无效
+    - value: 1
+      name: BLOODELF
+      description: 血精灵
+    - value: 2
+      name: DRAENEI
+      description: 德莱尼
+    - value: 3
+      name: DWARF
+      description: 矮人
+    - value: 4
+      name: GNOME
+      description: 侏儒
+    - value: 5
+      name: GOBLIN
+      description: 地精
+    - value: 6
+      name: HUMAN
+      description: 人类
+    - value: 7
+      name: NIGHTELF
+      description: 暗夜精灵
+    - value: 8
+      name: ORC
+      description: 兽人
+    - value: 9
+      name: TAUREN
+      description: 牛头人
+    - value: 10
+      name: TROLL
+      description: 巨魔
+    - value: 11
+      name: UNDEAD
+      description: 亡灵
+    - value: 12
+      name: WORGEN
+      description: 狼人
+    - value: 13
+      name: GOBLIN2
+    - value: 14
+      name: MURLOC
+      description: 鱼人
+    - value: 15
+      name: DEMON
+      description: 恶魔
+    - value: 16
+      name: SCOURGE
+      description: 天灾军团
+    - value: 17
+      name: MECHANICAL
+      description: 机械
+    - value: 18
+      name: ELEMENTAL
+      description: 元素
+    - value: 19
+      name: OGRE
+      description: 食人魔
+    - value: 20
+      name: BEAST
+      description: 野兽
+    - value: 21
+      name: TOTEM
+      description: 图腾
+    - value: 22
+      name: NERUBIAN
+      description: 蛛魔
+    - value: 23
+      name: PIRATE
+      description: 海盗
+    - value: 24
+      name: DRAGON
+      description: 龙
+    - value: 25
+      name: BLANK
+    - value: 26
+      name: ALL
+      description: 全部
+    - value: 38
+      name: EGG
+      description: 卵
+    - value: 43
+      name: QUILBOAR
+      description: 野猪人
+    - value: 80
+      name: CENTAUR
+      description: 半人马
+    - value: 81
+      name: FURBOLG
+      description: 熊怪
+    - value: 83
+      name: HIGHELF
+      description: 高等精灵
+    - value: 84
+      name: TREANT
+      description: 树人
+    - value: 85
+      name: OWLKIN
+      description: 枭兽
+    - value: 88
+      name: HALFORC
+      description: 半兽人
+    - value: 89
+      name: LOCK
+      description: 锁头
+    - value: 92
+      name: NAGA
+      description: 纳迦
+    - value: 93
+      name: OLDGOD
+      description: 上古之神
+    - value: 94
+      name: PANDAREN
+      description: 熊猫人
+    - value: 95
+      name: GRONN
+      description: 戈隆
+    - value: 96
+      name: CELESTIAL
+      description: 至尊天神
+    - value: 97
+      name: GNOLL
+      description: 豺狼人
+    - value: 98
+      name: GOLEM
+      description: 魔像
+    - value: 99
+      name: HARPY
+      description: 鹰身人
+    - value: 100
+      name: VULPERA
+      description: 狐人
+    - value: 126
+      name: ABERRATION
+      description: 畸变怪
 
 description: <TODO>
 

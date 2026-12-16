@@ -5,7 +5,7 @@ enumName: ZILLIAX_CUSTOMIZABLE_COSMETICMODULE
 value:
   type: boolean
 
-description: <TODO>
+description: 外观
 
 appearInStaticData: true
 firstSeenBuild: 195635

@@ -6,6 +6,7 @@ value:
   type: boolean
 
 description: "对决关键字"
+mode: pvpdr
 
 appearInStaticData: true
 firstSeenBuild: 131337

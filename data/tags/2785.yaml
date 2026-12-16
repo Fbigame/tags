@@ -5,7 +5,7 @@ enumName: FORGE
 value:
   type: boolean
 
-description: <TODO>
+description: 锻造
 
 appearInStaticData: true
 firstSeenBuild: 181554

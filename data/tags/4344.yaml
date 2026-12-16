@@ -5,6 +5,7 @@ value:
   type: unknown
 
 description: "多次释放只能生效一次"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 226642

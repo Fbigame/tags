@@ -5,7 +5,8 @@ enumName: BACON_TRIGGER_XY
 value:
   type: boolean
 
-description: <TODO>
+description: 计数器倒数
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 174258

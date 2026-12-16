@@ -5,7 +5,8 @@ enumName: BACON_SUBSET_TOTEM
 value:
   type: boolean
 
-description: <TODO>
+description: 图腾卡池
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 239550

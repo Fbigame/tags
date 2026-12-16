@@ -5,7 +5,7 @@ enumName: DONT_PLAY_VFX_FROM_EXTRA_TRIGGERED_POWER
 value:
   type: boolean
 
-description: <TODO>
+description: 额外触发禁用视效
 
 appearInStaticData: true
 firstSeenBuild: 219846

@@ -4,7 +4,8 @@ slug: tag-2598
 value:
   type: unknown
 
-description: <TODO>
+description: 技能
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 165029

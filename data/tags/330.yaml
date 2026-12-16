@@ -3,7 +3,16 @@ slug: enchantment-birth-visual
 enumName: ENCHANTMENT_BIRTH_VISUAL
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: INVALID
+    - value: 1
+      name: POSITIVE
+    - value: 2
+      name: NEGATIVE
+    - value: 3
+      name: NEUTRAL
 
 description: "入场可见附加效果"
 

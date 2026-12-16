@@ -5,7 +5,7 @@ enumName: CANT_ATTACK
 value:
   type: boolean
 
-description: <TODO>
+description: 无法攻击
 
 appearInStaticData: true
 firstSeenBuild: 3140

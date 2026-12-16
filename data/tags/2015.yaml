@@ -5,7 +5,7 @@ enumName: DONT_SHOW_IN_HISTORY
 value:
   type: unknown
 
-description: <TODO>
+description: 不显示在历史记录
 
 appearInStaticData: true
 firstSeenBuild: 93227

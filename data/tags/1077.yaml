@@ -5,7 +5,7 @@ enumName: CASTS_WHEN_DRAWN
 value:
   type: boolean
 
-description: <TODO>
+description: 抽到时释放
 
 appearInStaticData: true
 firstSeenBuild: 26757

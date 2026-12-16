@@ -5,7 +5,7 @@ enumName: START_OF_GAME_KEYWORD
 value:
   type: boolean
 
-description: <TODO>
+description: 对战开始时关键词
 
 appearInStaticData: true
 firstSeenBuild: 23966

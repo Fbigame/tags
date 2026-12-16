@@ -4,7 +4,8 @@ slug: tag-2383
 value:
   type: scenarioId
 
-description: <TODO>
+description: 场景
+mode: pve
 
 appearInStaticData: true
 firstSeenBuild: 130051

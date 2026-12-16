@@ -4,7 +4,8 @@ slug: tag-2909
 value:
   type: number
 
-description: <TODO>
+description: 畸变
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 183876

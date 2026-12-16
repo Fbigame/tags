@@ -5,7 +5,7 @@ enumName: SHOULD_TRACK_DECK_COST_COUNT
 value:
   type: boolean
 
-description: <TODO>
+description: 跟踪套牌法力值数量
 
 appearInStaticData: true
 firstSeenBuild: 239550

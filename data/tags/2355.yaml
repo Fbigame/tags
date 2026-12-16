@@ -5,7 +5,7 @@ enumName: WHELP
 value:
   type: boolean
 
-description: <TODO>
+description: 雏龙
 
 appearInStaticData: true
 firstSeenBuild: 131660

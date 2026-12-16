@@ -5,7 +5,8 @@ enumName: BACON_TRIPLE_UPGRADE_MINION_ID
 value:
   type: cardId
 
-description: <TODO>
+description: 随从金色版
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 35747

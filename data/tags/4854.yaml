@@ -4,7 +4,8 @@ slug: tag-4854
 value:
   type: number
 
-description: <TODO>
+description: 黑暗之赐可用终末回合
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 248348

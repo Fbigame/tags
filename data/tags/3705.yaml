@@ -6,6 +6,7 @@ value:
   type: unknown
 
 description: "标记一个实体为\"潜在饰品\""
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 205267

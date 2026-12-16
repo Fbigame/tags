@@ -4,7 +4,8 @@ slug: tag-2594
 value:
   type: boolean
 
-description: <TODO>
+description: 一回合增益
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 139522

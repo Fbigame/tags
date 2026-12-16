@@ -5,7 +5,7 @@ enumName: DORMANT
 value:
   type: boolean
 
-description: <TODO>
+description: 休眠
 
 appearInStaticData: true
 firstSeenBuild: 44222

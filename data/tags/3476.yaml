@@ -5,7 +5,7 @@ enumName: ALLOWED_SIDEBOARD_SUBSET
 value:
   type: subsetId
 
-description: <TODO>
+description: 附加栏卡牌规则
 
 appearInStaticData: true
 firstSeenBuild: 195635

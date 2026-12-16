@@ -5,7 +5,8 @@ enumName: LETTUCE_BOUNTY_BOSS
 value:
   type: unknown
 
-description: <TODO>
+description: 悬赏首领
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

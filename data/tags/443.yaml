@@ -5,7 +5,7 @@ enumName: CHOOSE_ONE
 value:
   type: boolean
 
-description: <TODO>
+description: 抉择
 
 appearInStaticData: true
 firstSeenBuild: 12574

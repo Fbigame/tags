@@ -5,7 +5,7 @@ enumName: PLAYER_TAG_THRESHOLD_TAG_ID
 value:
   type: tagId
 
-description: <TODO>
+description: 触发门槛
 
 appearInStaticData: true
 firstSeenBuild: 27845

@@ -5,7 +5,8 @@ enumName: BIG_CARD_AS_TOOLTIP_USE_TOOKTIP_SYSTEM
 value:
   type: unknown
 
-description: <TODO>
+description: 换将按钮
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 231720

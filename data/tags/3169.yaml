@@ -4,7 +4,8 @@ slug: tag-3169
 value:
   type: boolean
 
-description: <TODO>
+description: (不可见的)启用特殊规则
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 181554

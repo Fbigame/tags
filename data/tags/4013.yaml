@@ -5,7 +5,7 @@ enumName: STARSHIP_LAUNCH_TRIGGER
 value:
   type: boolean
 
-description: <TODO>
+description: 星舰发射触发
 
 appearInStaticData: true
 firstSeenBuild: 214839

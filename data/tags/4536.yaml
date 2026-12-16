@@ -6,6 +6,7 @@ value:
   type: unknown
 
 description: "免费刷新次数"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 231720

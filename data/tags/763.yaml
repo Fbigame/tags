@@ -5,7 +5,7 @@ enumName: RECRUIT
 value:
   type: boolean
 
-description: <TODO>
+description: 招募
 
 appearInStaticData: true
 firstSeenBuild: 22611

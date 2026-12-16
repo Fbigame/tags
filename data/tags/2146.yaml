@@ -5,7 +5,7 @@ enumName: SPELL_WEAKNESS_FIRE
 value:
   type: boolean
 
-description: <TODO>
+description: 火焰虚弱
 
 appearInStaticData: true
 firstSeenBuild: 93227

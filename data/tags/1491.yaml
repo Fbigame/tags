@@ -5,7 +5,8 @@ enumName: BACON_HERO_CAN_BE_DRAFTED
 value:
   type: boolean
 
-description: <TODO>
+description: 英雄池
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 35747

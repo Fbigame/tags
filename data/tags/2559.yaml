@@ -5,7 +5,7 @@ enumName: CORPSE
 value:
   type: boolean
 
-description: <TODO>
+description: 残骸
 
 appearInStaticData: true
 firstSeenBuild: 158725

@@ -5,6 +5,7 @@ value:
   type: unknown
 
 description: "酒馆复生保留最大攻击力"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 205267

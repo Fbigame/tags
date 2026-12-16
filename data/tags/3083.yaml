@@ -4,7 +4,8 @@ slug: tag-3083
 value:
   type: boolean
 
-description: <TODO>
+description: 单回合可触发多次效果
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 174258

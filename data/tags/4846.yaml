@@ -3,9 +3,16 @@ slug: game-mode-button-type
 enumName: GAME_MODE_BUTTON_TYPE
 
 value:
-  type: unknown
+  type: enum
+  members:
+    - value: 0
+      name: NONE
+      description: 无
+    - value: 2
+      name: DARK_GIFT
+      description: 黑暗赠礼
 
-description: <TODO>
+description: 按钮类型
 
 appearInStaticData: true
 firstSeenBuild: 248348

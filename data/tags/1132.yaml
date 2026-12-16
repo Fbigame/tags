@@ -5,7 +5,7 @@ enumName: ALTERNATE_MOUSE_OVER_CARD
 value:
   type: cardId
 
-description: <TODO>
+description: 鼠标查看时替换为卡牌
 
 appearInStaticData: true
 firstSeenBuild: 27845

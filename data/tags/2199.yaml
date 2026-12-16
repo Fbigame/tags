@@ -5,7 +5,7 @@ enumName: COST_DEATH
 value:
   type: unknown
 
-description: <TODO>
+description: 死亡符文
 
 appearInStaticData: false
 firstSeenBuild: 158725

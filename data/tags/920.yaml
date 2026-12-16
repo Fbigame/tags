@@ -5,7 +5,7 @@ enumName: ENABLE_HEALTH_DISPLAY
 value:
   type: unknown
 
-description: <TODO>
+description: 启用显示生命值
 
 appearInStaticData: true
 firstSeenBuild: 23180

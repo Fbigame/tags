@@ -5,7 +5,7 @@ enumName: POISONOUS
 value:
   type: boolean
 
-description: <TODO>
+description: 剧毒
 
 appearInStaticData: true
 firstSeenBuild: 3890

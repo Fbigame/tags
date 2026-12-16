@@ -5,6 +5,7 @@ value:
   type: unknown
 
 description: "酒馆塑造法术相关booltag"
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 183876

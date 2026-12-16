@@ -5,7 +5,7 @@ enumName: INSPIRE
 value:
   type: boolean
 
-description: <TODO>
+description: 激励
 
 appearInStaticData: true
 firstSeenBuild: 9786

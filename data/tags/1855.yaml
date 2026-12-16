@@ -5,7 +5,8 @@ enumName: LETTUCE_IS_EQUPIMENT
 value:
   type: unknown
 
-description: <TODO>
+description: 装备
+mode: merc
 
 appearInStaticData: true
 firstSeenBuild: 93227

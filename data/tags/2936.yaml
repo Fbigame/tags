@@ -4,7 +4,7 @@ slug: tag-2936
 value:
   type: boolean
 
-description: <TODO>
+description: 附加栏禁用
 
 appearInStaticData: true
 firstSeenBuild: 168788

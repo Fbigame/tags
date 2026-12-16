@@ -5,7 +5,7 @@ enumName: OUTCAST
 value:
   type: boolean
 
-description: <TODO>
+description: 流放
 
 appearInStaticData: true
 firstSeenBuild: 44222

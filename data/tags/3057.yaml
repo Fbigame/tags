@@ -4,7 +4,8 @@ slug: tag-3057
 value:
   type: subsetId
 
-description: <TODO>
+description: 畸变禁用随从
+mode: bgs
 
 appearInStaticData: true
 firstSeenBuild: 183876

@@ -5,7 +5,7 @@ enumName: SPELLPOWER_HOLY
 value:
   type: boolean
 
-description: <TODO>
+description: 神圣法术伤害
 
 appearInStaticData: true
 firstSeenBuild: 77662

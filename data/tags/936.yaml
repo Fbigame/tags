@@ -5,7 +5,7 @@ enumName: SHIFTING_SPELL
 value:
   type: unknown
 
-description: <TODO>
+description: 变形法术
 
 appearInStaticData: true
 firstSeenBuild: 23180

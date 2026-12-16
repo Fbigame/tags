@@ -5,7 +5,7 @@ enumName: HIDE_COST
 value:
   type: unknown
 
-description: <TODO>
+description: 隐藏法力值
 
 appearInStaticData: true
 firstSeenBuild: 22611
