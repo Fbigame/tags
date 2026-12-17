@@ -5,7 +5,7 @@ enumName: IS_USING_TRADE_OPTION
 value:
   type: unknown
 
-description: <TODO>
+description: 正在交易选项中。
 
 appearInStaticData: false
 firstSeenBuild: 88998

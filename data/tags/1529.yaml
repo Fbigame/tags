@@ -5,7 +5,7 @@ enumName: FORCE_NO_CUSTOM_SPELLS
 value:
   type: unknown
 
-description: <TODO>
+description: 强制不使用自定义法术视觉。
 
 appearInStaticData: false
 firstSeenBuild: 39954

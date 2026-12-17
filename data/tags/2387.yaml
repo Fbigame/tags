@@ -5,6 +5,8 @@ enumName: BACON_OMIT_WHEN_OUT_OF_ROTATION
 value:
   type: unknown
 
+description: 轮换外时省略。
+
 mode: bgs
 
 appearInStaticData: false

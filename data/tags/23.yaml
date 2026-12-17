@@ -5,7 +5,7 @@ enumName: CURRENT_PLAYER
 value:
   type: unknown
 
-description: <TODO>
+description: 表示该玩家正处于回合中。
 
 appearInStaticData: false
 firstSeenBuild: 13921

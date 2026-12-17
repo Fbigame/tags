@@ -5,7 +5,7 @@ enumName: BACON_BUY_BUDDY_2
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋第二次购买伙伴标记。
 
 appearInStaticData: true
 firstSeenBuild: 170126

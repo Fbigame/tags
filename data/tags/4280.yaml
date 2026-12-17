@@ -5,7 +5,7 @@ enumName: PET_TREATS_FED
 value:
   type: unknown
 
-description: <TODO>
+description: 已喂食的宠物零食数。
 
 appearInStaticData: false
 firstSeenBuild: 221175

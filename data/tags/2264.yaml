@@ -5,7 +5,7 @@ enumName: BACON_CHOSEN_BOARD_SKIN_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋棋盘皮肤 id。
 
 appearInStaticData: false
 firstSeenBuild: 126807

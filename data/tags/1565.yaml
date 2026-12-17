@@ -5,7 +5,7 @@ enumName: COPIED_FROM_ENTITY_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 复制来源实体 id。
 
 appearInStaticData: false
 firstSeenBuild: 44222

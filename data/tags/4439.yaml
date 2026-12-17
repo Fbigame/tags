@@ -5,7 +5,7 @@ enumName: HERO_CANT_BE_DESTROYED
 value:
   type: unknown
 
-description: <TODO>
+description: 英雄不可被消灭。
 
 appearInStaticData: false
 firstSeenBuild: 229984

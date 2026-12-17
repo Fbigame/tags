@@ -5,7 +5,7 @@ enumName: CANT_READY
 value:
   type: unknown
 
-description: <TODO>
+description: 不能被解除横置。
 
 appearInStaticData: false
 firstSeenBuild: 13921

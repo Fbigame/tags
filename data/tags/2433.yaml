@@ -4,7 +4,7 @@ slug: tag-2433
 value:
   type: unknown
 
-description: <TODO>
+description: 条件性伤害全部敌人。
 
 appearInStaticData: true
 firstSeenBuild: 170824

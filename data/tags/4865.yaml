@@ -5,7 +5,7 @@ enumName: DARK_GIFT_ENTITY
 value:
   type: unknown
 
-description: <TODO>
+description: 黑暗赠礼实体。
 
 appearInStaticData: false
 firstSeenBuild: 248348

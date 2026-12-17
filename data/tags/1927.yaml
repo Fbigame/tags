@@ -4,6 +4,8 @@ slug: tag-1927
 value:
   type: unknown
 
+description: 永久效果标记。
+
 mode: bgs
 
 appearInStaticData: true

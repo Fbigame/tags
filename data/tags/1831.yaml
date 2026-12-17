@@ -5,7 +5,7 @@ enumName: CANT_TRIGGER_DEATHRATTLE
 value:
   type: unknown
 
-description: <TODO>
+description: 禁止触发亡语。
 
 appearInStaticData: false
 firstSeenBuild: 71003

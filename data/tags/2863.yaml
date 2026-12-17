@@ -4,6 +4,8 @@ slug: tag-2863
 value:
   type: unknown
 
+description: 魔鳍学徒内部标记。
+
 mode: bgs
 
 appearInStaticData: true

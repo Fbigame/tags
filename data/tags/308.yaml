@@ -5,7 +5,7 @@ enumName: CHARGE_READY
 value:
   type: unknown
 
-description: <TODO>
+description: 冲锋可视缓存。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -5,7 +5,7 @@ enumName: BACON_EVOLUTION_CARD_TEXT_ADDITIONAL_ATK
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋进化卡牌文本附加攻击力。
 
 appearInStaticData: false
 firstSeenBuild: 239550

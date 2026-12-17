@@ -5,7 +5,7 @@ enumName: TARGETING_ARROW_TEXT
 value:
   type: unknown
 
-description: <TODO>
+description: 指定目标时的箭头提示文本。
 
 appearInStaticData: false
 firstSeenBuild: 13921

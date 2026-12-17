@@ -5,7 +5,7 @@ enumName: CANT_REMOVE_FROM_GAME
 value:
   type: unknown
 
-description: <TODO>
+description: 禁止从游戏中移除。
 
 appearInStaticData: false
 firstSeenBuild: 13921

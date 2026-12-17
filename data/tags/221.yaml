@@ -5,7 +5,7 @@ enumName: CANT_HEAL
 value:
   type: unknown
 
-description: <TODO>
+description: 此实体无法造成治疗。
 
 appearInStaticData: false
 firstSeenBuild: 13921

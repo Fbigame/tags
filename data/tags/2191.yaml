@@ -5,7 +5,7 @@ enumName: MAXRESOURCES_DEATH
 value:
   type: unknown
 
-description: <TODO>
+description: 死亡骑士通用符文资源的上限。
 
 appearInStaticData: false
 firstSeenBuild: 158725

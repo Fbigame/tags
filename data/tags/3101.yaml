@@ -4,6 +4,8 @@ slug: tag-3101
 value:
   type: unknown
 
+description: 吉尔尼斯战争号角内部标记。
+
 mode: bgs
 
 appearInStaticData: true

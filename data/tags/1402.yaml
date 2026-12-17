@@ -5,7 +5,7 @@ enumName: USE_FAST_ACTOR_TRANSITION_ANIMATIONS
 value:
   type: unknown
 
-description: <TODO>
+description: 使用快速过场动画。
 
 appearInStaticData: false
 firstSeenBuild: 35747

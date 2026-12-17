@@ -5,7 +5,7 @@ enumName: STARSHIP_LAUNCH_COST_DISCOUNT
 value:
   type: unknown
 
-description: <TODO>
+description: 星舰发射费用减免。
 
 appearInStaticData: false
 firstSeenBuild: 208591

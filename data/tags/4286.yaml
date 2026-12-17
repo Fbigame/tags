@@ -5,7 +5,7 @@ enumName: BACON_PLAYER_EXTRA_GOLD_NEXT_TURN
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋玩家下回合额外金币。
 
 appearInStaticData: false
 firstSeenBuild: 221175

@@ -4,6 +4,8 @@ slug: tag-2514
 value:
   type: unknown
 
+description: 一回合嘲讽标记（当前观测值为 190，具体含义存疑）。
+
 mode: bgs
 
 appearInStaticData: true

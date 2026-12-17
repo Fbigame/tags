@@ -5,6 +5,6 @@ enumName: ACTIVATABLE_MINION
 value:
   type: unknown
 
-description: <TODO>
+description: 可激活的随从。
 
 appearInStaticData: true

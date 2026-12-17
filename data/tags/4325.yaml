@@ -4,6 +4,8 @@ slug: tag-4325
 value:
   type: unknown
 
+description: 仅出现于{黑暗之赐！、鹰身人之爪}相关实体的标记。
+
 mode: bgs
 
 appearInStaticData: true

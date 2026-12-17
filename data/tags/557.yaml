@@ -5,7 +5,7 @@ enumName: TREASURE
 value:
   type: unknown
 
-description: <TODO>
+description: 冒险模式宝藏牌标记。
 
 appearInStaticData: false
 firstSeenBuild: 22611

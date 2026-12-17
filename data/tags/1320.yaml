@@ -5,7 +5,7 @@ enumName: SMART_DISCOVER_DEBUG_ENTITY_3
 value:
   type: unknown
 
-description: <TODO>
+description: “智能发现”调试字段：候选实体 3。
 
 appearInStaticData: false
 firstSeenBuild: 32708

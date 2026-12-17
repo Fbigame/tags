@@ -10,7 +10,7 @@ value:
     - value: 1
       name: LETTUCE_MERCENARY_SELECTION
 
-description: <TODO>
+description: 行动步骤类型枚举。
 
 appearInStaticData: false
 firstSeenBuild: 93227

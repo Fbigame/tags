@@ -4,6 +4,8 @@ slug: tag-3516
 value:
   type: unknown
 
+description: 古加尔内部标记。
+
 mode: bgs
 
 appearInStaticData: true

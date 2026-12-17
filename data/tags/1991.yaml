@@ -5,7 +5,7 @@ enumName: LETTUCE_SELECTED_ABILITY_QUEUE_ORDER
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵已选技能的队列顺序。
 
 appearInStaticData: false
 firstSeenBuild: 139963

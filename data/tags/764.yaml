@@ -5,7 +5,7 @@ enumName: LOOT_CARD_1
 value:
   type: unknown
 
-description: <TODO>
+description: 掉落奖励卡引用（地下城冒险用）。
 
 appearInStaticData: false
 firstSeenBuild: 22611

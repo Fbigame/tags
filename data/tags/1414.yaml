@@ -5,7 +5,7 @@ enumName: STUDY
 value:
   type: unknown
 
-description: <TODO>
+description: "研习（\"研习\"关键字相关标记）。"
 
 appearInStaticData: true
 firstSeenBuild: 53261

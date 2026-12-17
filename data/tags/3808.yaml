@@ -5,7 +5,7 @@ enumName: DEMON_PORTAL_DECK
 value:
   type: unknown
 
-description: <TODO>
+description: 恶魔传送门卡组。
 
 appearInStaticData: false
 firstSeenBuild: 208591

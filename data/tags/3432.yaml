@@ -5,7 +5,7 @@ enumName: CREATED_BY_TWINSPELL
 value:
   type: unknown
 
-description: <TODO>
+description: 双生法术。
 
 appearInStaticData: false
 firstSeenBuild: 195635

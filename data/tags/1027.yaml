@@ -5,7 +5,7 @@ enumName: TURN_INDICATOR_ALTERNATIVE_APPEARANCE
 value:
   type: unknown
 
-description: <TODO>
+description: 回合指示器替代外观。
 
 appearInStaticData: false
 firstSeenBuild: 25770

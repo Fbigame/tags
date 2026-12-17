@@ -12,7 +12,7 @@ value:
     - value: 2
       name: HERO
 
-description: <TODO>
+description: 选项角色类型枚举。
 
 appearInStaticData: true
 firstSeenBuild: 58213

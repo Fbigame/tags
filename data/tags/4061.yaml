@@ -5,7 +5,7 @@ enumName: BACON_YAMATO_CANNON_TOOLTIP
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋大和炮提示文本。
 
 appearInStaticData: true
 firstSeenBuild: 216423

@@ -5,7 +5,7 @@ enumName: BACON_TOTAL_TIMEWARPS_FOR_GAME
 value:
   type: unknown
 
-description: <TODO>
+description: 本局时光扭曲总次数。
 
 appearInStaticData: false
 firstSeenBuild: 235290

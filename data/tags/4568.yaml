@@ -5,7 +5,7 @@ enumName: BACON_PIRATE_BUFFHEALTHVALUE
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋海盗生命值加成值。
 
 appearInStaticData: false
 firstSeenBuild: 235290

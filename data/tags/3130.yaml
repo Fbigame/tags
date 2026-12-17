@@ -5,7 +5,7 @@ enumName: IS_ALTERNATE_HEROPOWER
 value:
   type: unknown
 
-description: <TODO>
+description: 替代英雄技能（心灵尖刺等替换技能）。
 
 appearInStaticData: true
 firstSeenBuild: 181554

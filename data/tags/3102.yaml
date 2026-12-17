@@ -4,6 +4,8 @@ slug: tag-3102
 value:
   type: unknown
 
+description: 动荡墓穴内部标记。
+
 mode: bgs
 
 appearInStaticData: true

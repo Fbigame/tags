@@ -4,7 +4,7 @@ slug: tag-4412
 value:
   type: unknown
 
-description: <TODO>
+description: 保持当前时间线的标记。
 
 appearInStaticData: true
 firstSeenBuild: 228587

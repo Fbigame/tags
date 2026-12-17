@@ -5,7 +5,7 @@ enumName: SILVER_HAND_RECRUIT_ATK_BUFF
 value:
   type: unknown
 
-description: <TODO>
+description: 白银之手新兵攻击力增益。
 
 appearInStaticData: false
 firstSeenBuild: 245258

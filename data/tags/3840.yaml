@@ -4,6 +4,8 @@ slug: tag-3840
 value:
   type: unknown
 
+description: 磁力变量。
+
 mode: bgs
 
 appearInStaticData: true

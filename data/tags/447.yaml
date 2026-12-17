@@ -5,7 +5,7 @@ enumName: MINION_TYPE_REFERENCE
 value:
   type: unknown
 
-description: <TODO>
+description: 该卡效果引用的种族枚举。
 
 appearInStaticData: true
 firstSeenBuild: 13921

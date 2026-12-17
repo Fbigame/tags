@@ -5,6 +5,6 @@ enumName: DISPLAY_CUSTOM_UI_TYPE_ON_MOUSEOVER
 value:
   type: unknown
 
-description: <TODO>
+description: 悬停显示自定义 UI 类型。
 
 appearInStaticData: false

@@ -5,7 +5,7 @@ enumName: MODULAR_ENTITY_PART_1
 value:
   type: unknown
 
-description: <TODO>
+description: 模块化实体组件 1（战棋合成相关内部字段）。
 
 appearInStaticData: false
 firstSeenBuild: 15590

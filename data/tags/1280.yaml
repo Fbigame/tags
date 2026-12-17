@@ -5,7 +5,7 @@ enumName: DRUSTVAR_HORROR_DEBUG_CURRENT_SPELL_DATABASE_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 当前法术 dbf id/迭代/最大迭代。
 
 appearInStaticData: false
 firstSeenBuild: 29933

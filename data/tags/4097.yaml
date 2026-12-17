@@ -5,7 +5,7 @@ enumName: BACON_MAGICSHOP
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋魔法商店。
 
 appearInStaticData: false
 firstSeenBuild: 216423

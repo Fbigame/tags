@@ -5,7 +5,7 @@ enumName: LAUNCHPAD
 value:
   type: unknown
 
-description: <TODO>
+description: 发射台（星舰发射相关）。
 
 appearInStaticData: false
 firstSeenBuild: 208591

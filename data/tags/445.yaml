@@ -5,7 +5,7 @@ enumName: SEEN_CTHUN
 value:
   type: unknown
 
-description: <TODO>
+description: 已见到克苏恩强化完成（客户端展示标记）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

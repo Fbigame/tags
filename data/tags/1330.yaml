@@ -5,7 +5,7 @@ enumName: SMART_DISCOVER_DEBUG_PASSIVE_EVAL_RESULT_3
 value:
   type: unknown
 
-description: <TODO>
+description: “智能发现”调试字段：被动评估结果 3。
 
 appearInStaticData: false
 firstSeenBuild: 32708

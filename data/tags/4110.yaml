@@ -4,7 +4,7 @@ slug: tag-4110
 value:
   type: boolean
 
-description: <TODO>
+description: 乌索尔内部标记。
 
 appearInStaticData: true
 firstSeenBuild: 217964

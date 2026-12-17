@@ -5,7 +5,7 @@ enumName: LETTUCE_USE_DETERMINISTIC_TEAM_ABILITY_QUEUING
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵使用确定性的队伍技能排队。
 
 appearInStaticData: false
 firstSeenBuild: 93227

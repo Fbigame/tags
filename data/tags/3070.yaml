@@ -5,7 +5,7 @@ enumName: FORGE_REVEALED
 value:
   type: unknown
 
-description: <TODO>
+description: 锻造已揭示。
 
 appearInStaticData: false
 firstSeenBuild: 181554

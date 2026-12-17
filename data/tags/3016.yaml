@@ -5,7 +5,7 @@ enumName: BUILDING_UP
 value:
   type: unknown
 
-description: <TODO>
+description: 蓄力中（多回合蓄力类效果状态）。
 
 appearInStaticData: false
 firstSeenBuild: 170824

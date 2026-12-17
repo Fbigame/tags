@@ -5,7 +5,7 @@ enumName: PROGRESSBAR_TEXT
 value:
   type: unknown
 
-description: <TODO>
+description: 文本。
 
 appearInStaticData: false
 firstSeenBuild: 65614

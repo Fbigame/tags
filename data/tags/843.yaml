@@ -4,7 +4,7 @@ slug: tag-843
 value:
   type: unknown
 
-description: <TODO>
+description: 值存储关联卡的 dbf 引用。
 
 appearInStaticData: true
 firstSeenBuild: 23966

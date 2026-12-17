@@ -4,6 +4,8 @@ slug: tag-2711
 value:
   type: unknown
 
+description: 大副标记。
+
 mode: bgs
 
 appearInStaticData: true

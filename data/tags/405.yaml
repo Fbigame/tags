@@ -5,7 +5,7 @@ enumName: HEROPOWER_ADDITIONAL_ACTIVATIONS
 value:
   type: unknown
 
-description: <TODO>
+description: 英雄技能额外可使用次数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

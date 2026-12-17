@@ -5,7 +5,7 @@ enumName: HAS_BLOOD_PLAGUE
 value:
   type: unknown
 
-description: <TODO>
+description: 实体身上带有血瘟疫。
 
 appearInStaticData: false
 firstSeenBuild: 158725

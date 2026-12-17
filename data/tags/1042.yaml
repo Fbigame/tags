@@ -5,7 +5,7 @@ enumName: PREVIOUS_PUZZLE_COMPLETED
 value:
   type: unknown
 
-description: <TODO>
+description: 上一谜题已完成。
 
 appearInStaticData: false
 firstSeenBuild: 25770

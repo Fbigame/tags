@@ -5,7 +5,7 @@ enumName: PUZZLE_NAME
 value:
   type: unknown
 
-description: <TODO>
+description: 谜题名称。
 
 appearInStaticData: false
 firstSeenBuild: 25770

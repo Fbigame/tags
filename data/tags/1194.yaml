@@ -5,7 +5,7 @@ enumName: GALAKROND_IN_PLAY
 value:
   type: unknown
 
-description: <TODO>
+description: 迦拉克隆已登场。
 
 appearInStaticData: false
 firstSeenBuild: 37060

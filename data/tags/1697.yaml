@@ -5,7 +5,7 @@ enumName: LETTUCE_ABILITY_TILE_VISUAL_SELF_ONLY
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵技能格视觉仅自己可见。
 
 appearInStaticData: false
 firstSeenBuild: 93227

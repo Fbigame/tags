@@ -5,7 +5,7 @@ enumName: EXTRA_ATTACKS_THIS_TURN
 value:
   type: unknown
 
-description: <TODO>
+description: 额外攻击次数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

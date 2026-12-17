@@ -5,7 +5,7 @@ enumName: NUM_ATTACKS_THIS_TURN
 value:
   type: unknown
 
-description: <TODO>
+description: 本回合已攻击次数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

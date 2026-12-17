@@ -5,7 +5,7 @@ enumName: ALL_HEALING_DOUBLE
 value:
   type: unknown
 
-description: <TODO>
+description: 所有治疗效果翻倍。
 
 appearInStaticData: false
 firstSeenBuild: 25770

@@ -5,7 +5,7 @@ enumName: ATTACKING
 value:
   type: unknown
 
-description: <TODO>
+description: 正在攻击。
 
 appearInStaticData: false
 firstSeenBuild: 13921

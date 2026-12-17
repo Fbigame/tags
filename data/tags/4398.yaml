@@ -5,7 +5,7 @@ enumName: PLAYER_DEATHRATTLE
 value:
   type: unknown
 
-description: <TODO>
+description: 玩家亡语（挂在玩家实体上的亡语效果）。
 
 appearInStaticData: false
 firstSeenBuild: 229984

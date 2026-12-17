@@ -5,7 +5,7 @@ enumName: BACON_UNLOCK_MULLIGAN_HERO_ENABLED
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋解锁换英雄已启用。
 
 appearInStaticData: false
 firstSeenBuild: 212197

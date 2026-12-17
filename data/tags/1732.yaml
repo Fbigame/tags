@@ -5,7 +5,7 @@ enumName: LETTUCE_SKIP_MERCENARY_RESERVE
 value:
   type: unknown
 
-description: <TODO>
+description: 跳过佣兵预备队。
 
 appearInStaticData: false
 firstSeenBuild: 93227

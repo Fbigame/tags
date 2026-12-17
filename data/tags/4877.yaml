@@ -5,7 +5,7 @@ enumName: WAS_EVER_AN_INTERACTABLE_OBJECT
 value:
   type: unknown
 
-description: <TODO>
+description: 曾是可交互对象。
 
 appearInStaticData: false
 firstSeenBuild: 248348

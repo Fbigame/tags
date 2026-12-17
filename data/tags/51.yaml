@@ -5,7 +5,7 @@ enumName: OWNER
 value:
   type: unknown
 
-description: <TODO>
+description: 创建此实体的实体（如衍生物的生成者）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

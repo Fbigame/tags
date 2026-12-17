@@ -5,7 +5,7 @@ enumName: SHUDDERWOCKHIGHLIGHTHINT
 value:
   type: unknown
 
-description: <TODO>
+description: 震撼赞格高亮提示。
 
 appearInStaticData: false
 firstSeenBuild: 195635

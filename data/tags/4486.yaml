@@ -5,7 +5,7 @@ enumName: IS_A_SHOP_CHOICE_CARD
 value:
   type: unknown
 
-description: <TODO>
+description: 是否为商店选项卡牌。
 
 appearInStaticData: false
 firstSeenBuild: 231720

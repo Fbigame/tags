@@ -5,7 +5,7 @@ enumName: CURRENT_TEMP_SPELLPOWER_NATURE
 value:
   type: unknown
 
-description: <TODO>
+description: 本回合临时的自然派系法术伤害加成。
 
 appearInStaticData: false
 firstSeenBuild: 124497

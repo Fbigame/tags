@@ -5,7 +5,7 @@ enumName: ZOMBEAST
 value:
   type: unknown
 
-description: <TODO>
+description: "猎人\"合体兽\"衍生物标记。"
 
 appearInStaticData: false
 firstSeenBuild: 20457

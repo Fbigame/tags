@@ -5,7 +5,7 @@ enumName: ANOMALY2
 value:
   type: unknown
 
-description: <TODO>
+description: 异变 2。
 
 appearInStaticData: false
 firstSeenBuild: 185749

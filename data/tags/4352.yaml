@@ -5,7 +5,7 @@ enumName: LOCKED
 value:
   type: unknown
 
-description: <TODO>
+description: 已锁定。
 
 appearInStaticData: true
 firstSeenBuild: 245258

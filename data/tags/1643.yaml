@@ -5,7 +5,7 @@ enumName: COIN_MANA_GEM_FOR_CHOICE_CARDS
 value:
   type: unknown
 
-description: <TODO>
+description: 抉择卡的临时法力标记。
 
 appearInStaticData: false
 firstSeenBuild: 49534

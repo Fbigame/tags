@@ -5,7 +5,7 @@ enumName: QUESTLINE_REQUIREMENT_MET_3
 value:
   type: unknown
 
-description: <TODO>
+description: 任务线第 1–3 步条件已达成。
 
 appearInStaticData: false
 firstSeenBuild: 88998

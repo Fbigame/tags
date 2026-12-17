@@ -4,6 +4,8 @@ slug: tag-3860
 value:
   type: unknown
 
+description: 最佳伙伴内部标记。
+
 mode: bgs
 
 appearInStaticData: true

@@ -5,7 +5,7 @@ enumName: LETTUCE_ABILITY_OWNER
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵技能所属者。
 
 appearInStaticData: false
 firstSeenBuild: 93227

@@ -4,7 +4,7 @@ slug: tag-4696
 value:
   type: boolean
 
-description: <TODO>
+description: 仅出现于大教堂模型等实体的标记。
 
 appearInStaticData: true
 firstSeenBuild: 239550

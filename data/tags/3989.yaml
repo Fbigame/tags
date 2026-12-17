@@ -5,7 +5,7 @@ enumName: TAVERN_SPELL_ATTACK_INCREASE
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆法术攻击力提升。
 
 appearInStaticData: false
 firstSeenBuild: 219846

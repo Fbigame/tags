@@ -5,7 +5,7 @@ enumName: PET_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 宠物 ID。
 
 appearInStaticData: false
 firstSeenBuild: 221175

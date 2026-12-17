@@ -5,7 +5,7 @@ enumName: TURN_TIMER_SLUSH
 value:
   type: unknown
 
-description: <TODO>
+description: 计时器允许的额外缓冲时间（秒）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

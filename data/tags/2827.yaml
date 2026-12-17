@@ -5,7 +5,7 @@ enumName: BACON_BLOODGEMBUFFHEALTHVALUE
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋血宝石生命加成值。
 
 appearInStaticData: false
 firstSeenBuild: 176014

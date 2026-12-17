@@ -5,7 +5,7 @@ enumName: MODULAR_ENTITY_PART_2
 value:
   type: unknown
 
-description: <TODO>
+description: 模块化实体组件 2。
 
 appearInStaticData: false
 firstSeenBuild: 15590

@@ -5,7 +5,7 @@ enumName: CTHUN_HEALTH_BUFF
 value:
   type: unknown
 
-description: <TODO>
+description: 克苏恩生命值增益。
 
 appearInStaticData: false
 firstSeenBuild: 183876

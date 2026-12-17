@@ -5,7 +5,7 @@ enumName: CAN_NOT_BE_REDRAFTED
 value:
   type: unknown
 
-description: <TODO>
+description: 不可被重掷。
 
 appearInStaticData: false
 firstSeenBuild: 241170

@@ -5,6 +5,6 @@ enumName: BMEC_EARLY_CONCEDE_WARNING_AVAILABLE
 value:
   type: unknown
 
-description: <TODO>
+description: 提前认输警告可用。
 
 appearInStaticData: false

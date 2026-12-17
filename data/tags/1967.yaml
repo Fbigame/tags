@@ -5,7 +5,7 @@ enumName: LETTUCE_HAS_MANUALLY_SELECTED_ABILITY
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵已手动选择技能。
 
 appearInStaticData: false
 firstSeenBuild: 93227

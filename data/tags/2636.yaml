@@ -5,7 +5,7 @@ enumName: DONT_SUPPRESS_KEYWORD_VO
 value:
   type: unknown
 
-description: <TODO>
+description: 不静音关键字语音。
 
 appearInStaticData: false
 firstSeenBuild: 142295

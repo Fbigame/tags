@@ -5,7 +5,7 @@ enumName: BATTLEGROUNDS_HERO_OVERRIDE_4
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋英雄覆盖字段 1–4（皮肤/技能替换引用）。
 
 appearInStaticData: false
 firstSeenBuild: 248348

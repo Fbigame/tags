@@ -4,6 +4,8 @@ slug: tag-4129
 value:
   type: boolean
 
+description: 酒馆战棋内部标签，具体含义未确认。
+
 mode: bgs
 
 appearInStaticData: true

@@ -5,7 +5,7 @@ enumName: MAIN_GALAKROND
 value:
   type: unknown
 
-description: <TODO>
+description: 玩家真正的迦拉克隆实体（区别于代理）。
 
 appearInStaticData: false
 firstSeenBuild: 37060

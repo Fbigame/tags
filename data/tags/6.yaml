@@ -5,7 +5,7 @@ enumName: MISSION_EVENT
 value:
   type: unknown
 
-description: <TODO>
+description: 冒险模式中触发剧情事件的编号。
 
 appearInStaticData: false
 firstSeenBuild: 13921

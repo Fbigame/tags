@@ -5,7 +5,7 @@ enumName: MILL_SPELL_OVERRIDE
 value:
   type: unknown
 
-description: <TODO>
+description: 爆牌法术覆盖。
 
 appearInStaticData: false
 firstSeenBuild: 208591

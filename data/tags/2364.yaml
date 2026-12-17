@@ -5,7 +5,7 @@ enumName: BACON_HERO_BUDDY_PROGRESS
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋伙伴进度。
 
 appearInStaticData: false
 firstSeenBuild: 131337

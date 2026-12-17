@@ -5,7 +5,7 @@ enumName: FAN_LINK
 value:
   type: unknown
 
-description: <TODO>
+description: 粉丝链接（音乐节联动卡关联）。
 
 appearInStaticData: false
 firstSeenBuild: 176014

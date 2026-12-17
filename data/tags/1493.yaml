@@ -5,7 +5,7 @@ enumName: TRANSIENT_ENTITY
 value:
   type: unknown
 
-description: <TODO>
+description: 不持久存在的临时实体。
 
 appearInStaticData: false
 firstSeenBuild: 158725

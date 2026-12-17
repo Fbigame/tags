@@ -5,7 +5,7 @@ enumName: HAMUUL_ACTIVE
 value:
   type: unknown
 
-description: <TODO>
+description: 哈缪尔激活。
 
 appearInStaticData: false
 firstSeenBuild: 217964

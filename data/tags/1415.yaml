@@ -5,7 +5,7 @@ enumName: BACON_ODD_PLAYER_OUT
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋奇数名玩家（淘汰赛轮空/单数玩家处理）。
 
 appearInStaticData: false
 firstSeenBuild: 35747

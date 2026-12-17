@@ -5,7 +5,7 @@ enumName: ATTACKABLE_BY_RUSH
 value:
   type: unknown
 
-description: <TODO>
+description: 突袭随从攻击此实体的标记（战棋嘲讽类扩展）。
 
 appearInStaticData: false
 firstSeenBuild: 23966

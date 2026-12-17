@@ -5,7 +5,7 @@ enumName: TAUNT_READY
 value:
   type: unknown
 
-description: <TODO>
+description: 嘲讽可用（横置状态下的嘲讽可视缓存）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

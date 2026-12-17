@@ -142,7 +142,7 @@ value:
       name: ABERRATION
       description: 畸变怪
 
-description: <TODO>
+description: 英雄技能奖励随从类型。
 
 appearInStaticData: false
 firstSeenBuild: 148211

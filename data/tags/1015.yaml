@@ -5,7 +5,7 @@ enumName: WAND
 value:
   type: unknown
 
-description: <TODO>
+description: 魔杖（暗月竞速赛法杖相关内部标记）。
 
 appearInStaticData: true
 firstSeenBuild: 29933

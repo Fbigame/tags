@@ -5,7 +5,7 @@ enumName: AI_ONE_SHOT_KILL
 value:
   type: unknown
 
-description: <TODO>
+description: 冒险模式 AI 优先用此牌斩杀的指令。
 
 appearInStaticData: false
 firstSeenBuild: 13921

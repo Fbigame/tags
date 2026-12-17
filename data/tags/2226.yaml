@@ -5,7 +5,7 @@ enumName: BACON_DIABLO_FIGHT_DIABLO_PLAYER_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋迪亚波罗对战中的迪亚波罗玩家 id。
 
 appearInStaticData: false
 firstSeenBuild: 124497

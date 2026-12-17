@@ -5,6 +5,6 @@ enumName: BACON_LINKED_CARD_IN_HAND_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋手牌关联卡 id。
 
 appearInStaticData: false

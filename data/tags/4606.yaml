@@ -5,7 +5,7 @@ enumName: DORMANT_AWAKENED_THIS_TURN
 value:
   type: unknown
 
-description: <TODO>
+description: 本回合已苏醒。
 
 appearInStaticData: false
 firstSeenBuild: 233275

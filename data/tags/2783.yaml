@@ -5,7 +5,7 @@ enumName: SHIFTING_LOCATION
 value:
   type: unknown
 
-description: <TODO>
+description: 变幻地标。
 
 appearInStaticData: false
 firstSeenBuild: 176014

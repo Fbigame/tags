@@ -5,7 +5,7 @@ enumName: VULNERABLE
 value:
   type: unknown
 
-description: <TODO>
+description: 被易伤状态。
 
 appearInStaticData: false
 firstSeenBuild: 93227

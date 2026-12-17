@@ -5,7 +5,7 @@ enumName: SUPPRESS_EVIL_TWIN_MUSTACHE_SOUND
 value:
   type: unknown
 
-description: <TODO>
+description: 静音邪恶双胞胎音效。
 
 appearInStaticData: false
 firstSeenBuild: 183876

@@ -5,6 +5,8 @@ enumName: WILD
 value:
   type: unknown
 
+description: 狂野模式卡牌标记。
+
 mode: wild
 
 appearInStaticData: true

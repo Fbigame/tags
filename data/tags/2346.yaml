@@ -5,7 +5,7 @@ enumName: BACON_PLAYER_NUM_HERO_BUDDIES_GAINED
 value:
   type: unknown
 
-description: <TODO>
+description: 玩家已获得英雄伙伴数。
 
 appearInStaticData: false
 firstSeenBuild: 131337

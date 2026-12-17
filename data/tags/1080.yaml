@@ -5,7 +5,7 @@ enumName: DECK_POWER_UP
 value:
   type: unknown
 
-description: <TODO>
+description: 卡组强化（冒险模式卡组升级）。
 
 appearInStaticData: false
 firstSeenBuild: 32708

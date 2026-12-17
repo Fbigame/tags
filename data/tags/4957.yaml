@@ -5,6 +5,6 @@ enumName: ASSEMBLED_MINION
 value:
   type: unknown
 
-description: <TODO>
+description: 已组装随从。
 
 appearInStaticData: false

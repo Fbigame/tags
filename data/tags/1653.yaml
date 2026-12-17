@@ -5,7 +5,7 @@ enumName: LETTUCE_CONTROLLER
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵战纪控制器标记。
 
 appearInStaticData: false
 firstSeenBuild: 93227

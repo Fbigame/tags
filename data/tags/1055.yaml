@@ -5,7 +5,7 @@ enumName: SUPPRESS_JOBS_DONE_VO
 value:
   type: unknown
 
-description: <TODO>
+description: "静音\"活儿干完了\"语音。"
 
 appearInStaticData: false
 firstSeenBuild: 25770

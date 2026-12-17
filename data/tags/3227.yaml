@@ -4,6 +4,8 @@ slug: tag-3227
 value:
   type: unknown
 
+description: 驾驶旋翼机内部标记。
+
 mode: bgs
 
 appearInStaticData: true

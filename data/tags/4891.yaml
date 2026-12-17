@@ -5,7 +5,7 @@ enumName: BACON_DARK_GIFT_PRESSABLE_VFX
 value:
   type: unknown
 
-description: <TODO>
+description: 黑暗赠礼可点击特效。
 
 appearInStaticData: false
 firstSeenBuild: 248348

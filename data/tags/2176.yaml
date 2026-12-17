@@ -5,7 +5,7 @@ enumName: LETTUCE_SPELLDAMAGENATURE
 value:
   type: unknown
 
-description: <TODO>
+description: 提供自然派系的法术伤害加成（佣兵战纪中为技能法强）。
 
 appearInStaticData: false
 firstSeenBuild: 93227

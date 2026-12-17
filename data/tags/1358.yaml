@@ -5,7 +5,7 @@ enumName: TAG_TB_RANDOM_DECK_TIME_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋随机卡组时段 id（按赛季选择随机卡组）。
 
 appearInStaticData: false
 firstSeenBuild: 31761

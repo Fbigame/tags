@@ -67,7 +67,7 @@ value:
       name: PET
       description: 宠物
 
-description: <TODO>
+description: 过场动画卡牌类型枚举。
 
 appearInStaticData: false
 firstSeenBuild: 190416

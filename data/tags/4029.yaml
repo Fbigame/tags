@@ -5,7 +5,7 @@ enumName: ADDITIONAL_HERO_POWER_ENTITY_1
 value:
   type: unknown
 
-description: <TODO>
+description: 额外英雄技能实体 1。
 
 appearInStaticData: false
 firstSeenBuild: 216423

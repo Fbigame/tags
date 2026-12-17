@@ -5,7 +5,7 @@ enumName: OPPONENT_SIDE_GHOSTLY
 value:
   type: unknown
 
-description: <TODO>
+description: 仅对手侧半透明显示。
 
 appearInStaticData: false
 firstSeenBuild: 53261

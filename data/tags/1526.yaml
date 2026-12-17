@@ -5,7 +5,7 @@ enumName: ALLOW_GAME_SPEEDUP
 value:
   type: unknown
 
-description: <TODO>
+description: 允许加速游戏动画。
 
 appearInStaticData: false
 firstSeenBuild: 39954

@@ -5,7 +5,7 @@ enumName: FX_DATANUM_2
 value:
   type: unknown
 
-description: <TODO>
+description: 特效数据编号 2。
 
 appearInStaticData: false
 firstSeenBuild: 183876

@@ -5,7 +5,7 @@ enumName: BACON_WON_LAST_COMBAT
 value:
   type: unknown
 
-description: <TODO>
+description: 上一场战斗获胜（战棋）。
 
 appearInStaticData: false
 firstSeenBuild: 231720

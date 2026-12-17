@@ -5,7 +5,7 @@ enumName: BACON_IN_COMBAT_PHASE
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋处于战斗阶段。
 
 appearInStaticData: false
 firstSeenBuild: 248348

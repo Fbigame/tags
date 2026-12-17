@@ -5,7 +5,7 @@ enumName: LETTUCE_CURRENT_BOUNTY_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵当前赏金关卡 id。
 
 appearInStaticData: false
 firstSeenBuild: 93227

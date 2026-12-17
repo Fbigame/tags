@@ -4,6 +4,8 @@ slug: tag-4185
 value:
   type: number
 
+description: 获得卡牌数。
+
 mode: bgs
 
 appearInStaticData: true

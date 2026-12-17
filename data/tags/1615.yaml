@@ -5,7 +5,7 @@ enumName: FORCE_NO_CUSTOM_KEYWORD_SPELLS
 value:
   type: unknown
 
-description: <TODO>
+description: 强制不使用自定义的关键字法术视觉。
 
 appearInStaticData: false
 firstSeenBuild: 47374

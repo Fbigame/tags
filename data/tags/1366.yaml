@@ -5,7 +5,7 @@ enumName: INVOKE_COUNTER
 value:
   type: unknown
 
-description: <TODO>
+description: 祈求次数计数。
 
 appearInStaticData: false
 firstSeenBuild: 37060

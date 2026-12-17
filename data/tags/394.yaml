@@ -5,7 +5,7 @@ enumName: NUM_TIMES_HERO_POWER_USED_THIS_GAME
 value:
   type: unknown
 
-description: <TODO>
+description: 本局英雄技能使用次数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

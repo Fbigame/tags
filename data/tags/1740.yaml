@@ -5,7 +5,7 @@ enumName: PLAYER_ID_LOOKUP
 value:
   type: unknown
 
-description: <TODO>
+description: 玩家 id 查找引用。
 
 appearInStaticData: false
 firstSeenBuild: 58213

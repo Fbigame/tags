@@ -5,7 +5,7 @@ enumName: DECK_SWAP_ACTIVE
 value:
   type: unknown
 
-description: <TODO>
+description: 卡组交换已激活。
 
 appearInStaticData: false
 firstSeenBuild: 170824

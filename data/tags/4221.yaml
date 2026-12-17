@@ -4,6 +4,8 @@ slug: tag-4221
 value:
   type: subsetId
 
+description: 酒馆战棋异变内部标签，具体含义未确认。
+
 mode: bgs
 
 appearInStaticData: true

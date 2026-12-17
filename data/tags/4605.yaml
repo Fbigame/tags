@@ -5,7 +5,7 @@ enumName: BACON_MANEUVER
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋机动。
 
 appearInStaticData: true
 firstSeenBuild: 239550

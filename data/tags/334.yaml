@@ -5,7 +5,7 @@ enumName: MAIN_HAND_WEAPON_ENTITY
 value:
   type: unknown
 
-description: <TODO>
+description: 主手武器实体 id。
 
 appearInStaticData: false
 firstSeenBuild: 13921

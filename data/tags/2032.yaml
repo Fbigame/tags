@@ -5,7 +5,7 @@ enumName: FAKE_CONTROLLER
 value:
   type: unknown
 
-description: <TODO>
+description: 客户端展示用归属。
 
 appearInStaticData: false
 firstSeenBuild: 93227

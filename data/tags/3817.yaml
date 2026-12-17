@@ -5,7 +5,7 @@ enumName: BACON_HERO_HEROPOWER_TRINKET_LEADERBOARD_ALT_TEXT
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋英雄排行榜中英雄技能饰品的展示参数（替代文本）。
 
 appearInStaticData: false
 firstSeenBuild: 205267

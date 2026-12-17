@@ -5,7 +5,7 @@ enumName: NUM_TURNS_LEFT
 value:
   type: unknown
 
-description: <TODO>
+description: 剩余回合数（限时效果/抉择倒计时）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

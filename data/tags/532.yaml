@@ -5,7 +5,7 @@ enumName: ELEMENTAL_POWERED_UP
 value:
   type: unknown
 
-description: <TODO>
+description: "上场条件满足（\"上回合打过元素牌\"）。"
 
 appearInStaticData: false
 firstSeenBuild: 18336

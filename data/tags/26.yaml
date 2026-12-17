@@ -5,7 +5,7 @@ enumName: RESOURCES
 value:
   type: unknown
 
-description: <TODO>
+description: 法力水晶总量（本回合可用资源上限）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

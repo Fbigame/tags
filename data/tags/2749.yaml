@@ -5,7 +5,7 @@ enumName: BACON_HERO_HEROPOWER_REWARD_CARD_DBID
 value:
   type: unknown
 
-description: <TODO>
+description: 英雄技能奖励卡 id。
 
 appearInStaticData: false
 firstSeenBuild: 148211

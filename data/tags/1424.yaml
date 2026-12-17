@@ -5,7 +5,7 @@ enumName: HIGHLIGHT_ATTACKING_MINION_DURING_COMBAT
 value:
   type: unknown
 
-description: <TODO>
+description: 战斗阶段高亮攻击中的随从。
 
 appearInStaticData: false
 firstSeenBuild: 35747

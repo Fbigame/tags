@@ -5,7 +5,7 @@ enumName: FAKE_ZONE_POSITION
 value:
   type: unknown
 
-description: <TODO>
+description: 模拟区域中的位置。
 
 appearInStaticData: false
 firstSeenBuild: 93227

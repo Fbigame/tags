@@ -5,7 +5,7 @@ enumName: TREASURE_DEFINTIONAL_HEALTH
 value:
   type: unknown
 
-description: <TODO>
+description: 宝藏定义生命。
 
 appearInStaticData: false
 firstSeenBuild: 22611

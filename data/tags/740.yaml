@@ -5,7 +5,7 @@ enumName: OVERRIDE_EMOTE_0
 value:
   type: unknown
 
-description: <TODO>
+description: 皮肤/特殊英雄替换默认快捷表情的文本引用。
 
 appearInStaticData: false
 firstSeenBuild: 18792

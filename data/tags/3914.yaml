@@ -5,7 +5,7 @@ enumName: BACON_MULLIGAN_HERO_REROLL_ACTIVE
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋换英雄重掷激活。
 
 appearInStaticData: false
 firstSeenBuild: 212197

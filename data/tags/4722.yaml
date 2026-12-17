@@ -5,7 +5,7 @@ enumName: HANDFULL_SPELL_OVERRIDE
 value:
   type: unknown
 
-description: <TODO>
+description: 手牌满时法术覆盖。
 
 appearInStaticData: false
 firstSeenBuild: 245258

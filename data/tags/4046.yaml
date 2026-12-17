@@ -4,6 +4,8 @@ slug: tag-4046
 value:
   type: boolean
 
+description: 战巡升级（星际联动）。
+
 mode: bgs
 
 appearInStaticData: true

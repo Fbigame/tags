@@ -5,7 +5,7 @@ enumName: SHIFTING
 value:
   type: unknown
 
-description: <TODO>
+description: 值会周期性改变的卡（shift 系列卡牌标记）。
 
 appearInStaticData: true
 firstSeenBuild: 13921

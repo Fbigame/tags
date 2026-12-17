@@ -5,7 +5,7 @@ enumName: DISPLAY_ENTITY_ON_MOUSEOVER
 value:
   type: unknown
 
-description: <TODO>
+description: 悬停显示实体。
 
 appearInStaticData: false
 firstSeenBuild: 237510

@@ -4,7 +4,7 @@ slug: tag-2134
 value:
   type: unknown
 
-description: <TODO>
+description: 引擎内部标签，原始枚举名已丢失，用途未定。
 
 appearInStaticData: true
 firstSeenBuild: 124497

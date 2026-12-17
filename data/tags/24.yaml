@@ -5,7 +5,7 @@ enumName: FIRST_PLAYER
 value:
   type: unknown
 
-description: <TODO>
+description: 先手玩家标记。
 
 appearInStaticData: false
 firstSeenBuild: 13921

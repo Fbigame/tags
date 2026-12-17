@@ -5,7 +5,7 @@ enumName: CORPSES
 value:
   type: unknown
 
-description: <TODO>
+description: 尸体数（死骑资源）。
 
 appearInStaticData: false
 firstSeenBuild: 158725

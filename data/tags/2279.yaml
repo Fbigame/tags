@@ -5,7 +5,7 @@ enumName: LETTUCE_ALLIANCE
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵联盟阵营标记。
 
 appearInStaticData: true
 firstSeenBuild: 124497

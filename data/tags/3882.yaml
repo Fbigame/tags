@@ -5,7 +5,7 @@ enumName: CREATED_AS_ON_PLAY_REPLACEMENT
 value:
   type: unknown
 
-description: <TODO>
+description: 作为打出时替换实体创建。
 
 appearInStaticData: false
 firstSeenBuild: 208591

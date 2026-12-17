@@ -5,7 +5,7 @@ enumName: TAG_LAUNCHPAD_ABILITY
 value:
   type: unknown
 
-description: <TODO>
+description: 发射台技能。
 
 appearInStaticData: false
 firstSeenBuild: 208591

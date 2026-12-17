@@ -5,7 +5,7 @@ enumName: IMMUNE_TO_FIRE_SPELLS
 value:
   type: unknown
 
-description: <TODO>
+description: 免疫火焰法术。
 
 appearInStaticData: false
 firstSeenBuild: 219846

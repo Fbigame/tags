@@ -5,7 +5,7 @@ enumName: CURRENT_SPELLPOWER_BASE
 value:
   type: unknown
 
-description: <TODO>
+description: 玩家身上法伤加成的基准值。
 
 appearInStaticData: false
 firstSeenBuild: 13921

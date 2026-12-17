@@ -4,6 +4,8 @@ slug: tag-3370
 value:
   type: unknown
 
+description: 优先攻击可击杀目标。
+
 mode: bgs
 
 appearInStaticData: true

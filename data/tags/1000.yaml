@@ -5,7 +5,7 @@ enumName: END_TURN_BUTTON_ALTERNATIVE_APPEARANCE
 value:
   type: unknown
 
-description: <TODO>
+description: 结束回合按钮替代外观（谜题/特殊模式换文案）。
 
 appearInStaticData: false
 firstSeenBuild: 25770

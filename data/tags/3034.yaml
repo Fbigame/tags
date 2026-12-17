@@ -5,7 +5,7 @@ enumName: CTHUN_TAUNT_BUFF
 value:
   type: unknown
 
-description: <TODO>
+description: 克苏恩嘲讽增益。
 
 appearInStaticData: false
 firstSeenBuild: 183876

@@ -5,7 +5,7 @@ enumName: PLAYED_CTHUN_EYE
 value:
   type: unknown
 
-description: <TODO>
+description: 克苏恩的“眼”部件已打出。
 
 appearInStaticData: false
 firstSeenBuild: 65614

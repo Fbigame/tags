@@ -5,7 +5,7 @@ enumName: CARD_BACK_OVERRIDE
 value:
   type: unknown
 
-description: <TODO>
+description: 卡背覆盖。
 
 appearInStaticData: false
 firstSeenBuild: 145077

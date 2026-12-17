@@ -4,6 +4,8 @@ slug: tag-4946
 value:
   type: unknown
 
+description: 仅出现于{秘密神明}相关实体的标记。
+
 mode: bgs
 
 appearInStaticData: true

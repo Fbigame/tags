@@ -5,7 +5,7 @@ enumName: GODFREY_OVERDRAW_PROTECTION
 value:
   type: unknown
 
-description: <TODO>
+description: 戈弗雷爆牌保护。
 
 appearInStaticData: false
 firstSeenBuild: 245258

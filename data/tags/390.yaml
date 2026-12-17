@@ -5,7 +5,7 @@ enumName: CAN_SUMMON_MAXPLUSONE_MINION
 value:
   type: unknown
 
-description: <TODO>
+description: 场上随从上限+1。
 
 appearInStaticData: false
 firstSeenBuild: 13921

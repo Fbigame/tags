@@ -5,7 +5,7 @@ enumName: BATTLEGROUNDS_FAVORITE_FINISHER
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋最爱终结特效。
 
 appearInStaticData: false
 firstSeenBuild: 133122

@@ -5,7 +5,7 @@ enumName: BACON_COMBAT_DAMAGE_CAP
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋战斗伤害上限。
 
 appearInStaticData: false
 firstSeenBuild: 91456

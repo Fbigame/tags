@@ -5,6 +5,8 @@ enumName: BACON_BUY_BUDDY
 value:
   type: unknown
 
+description: 酒馆战棋购买伙伴标记。
+
 mode: bgs
 
 appearInStaticData: true

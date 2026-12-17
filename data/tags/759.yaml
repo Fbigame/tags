@@ -4,7 +4,7 @@ slug: tag-759
 value:
   type: unknown
 
-description: <TODO>
+description: 默认值 999，疑似测试占位。
 
 appearInStaticData: true
 firstSeenBuild: 30795

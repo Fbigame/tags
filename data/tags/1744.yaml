@@ -5,7 +5,7 @@ enumName: BACON_AVALANCHE
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋雪崩（英雄技能相关）。
 
 appearInStaticData: false
 firstSeenBuild: 60352

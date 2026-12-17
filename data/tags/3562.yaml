@@ -5,7 +5,7 @@ enumName: TRANSFORM
 value:
   type: unknown
 
-description: <TODO>
+description: 变形动作标记。
 
 appearInStaticData: false
 firstSeenBuild: 198933

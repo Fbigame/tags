@@ -5,7 +5,7 @@ enumName: SPELLPOWER_DOUBLE
 value:
   type: unknown
 
-description: <TODO>
+description: 法术伤害加成翻倍。
 
 appearInStaticData: false
 firstSeenBuild: 13921

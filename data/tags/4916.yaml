@@ -5,6 +5,6 @@ enumName: USE_EVOLUITON_BIG_CARD_AS_PRIMARY
 value:
   type: unknown
 
-description: <TODO>
+description: 以进化大卡作为主展示。原始名称拼写有误（EVOLUITON）。
 
 appearInStaticData: true

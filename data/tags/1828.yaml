@@ -5,7 +5,7 @@ enumName: ARMOR_GAINED_THIS_GAME
 value:
   type: unknown
 
-description: <TODO>
+description: 本局累计获得护甲。
 
 appearInStaticData: false
 firstSeenBuild: 126807

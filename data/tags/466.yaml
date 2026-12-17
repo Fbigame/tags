@@ -5,7 +5,7 @@ enumName: TAG_LAST_KNOWN_COST_IN_HAND
 value:
   type: unknown
 
-description: <TODO>
+description: 费用动态变化时缓存的显示费用。
 
 appearInStaticData: false
 firstSeenBuild: 13921

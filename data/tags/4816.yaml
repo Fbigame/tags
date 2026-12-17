@@ -5,7 +5,7 @@ enumName: RACE_ALSO_UPDATE_COUNT
 value:
   type: unknown
 
-description: <TODO>
+description: 种族同时更新计数。
 
 appearInStaticData: false
 firstSeenBuild: 243002

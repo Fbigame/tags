@@ -5,6 +5,8 @@ enumName: SPELLCRAFT_HINT
 value:
   type: unknown
 
+description: 法术锻造提示。
+
 mode: bgs
 
 appearInStaticData: true

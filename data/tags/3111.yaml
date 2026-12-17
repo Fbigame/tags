@@ -5,7 +5,7 @@ enumName: ALLOW_MOVE_BACON_SPELL
 value:
   type: unknown
 
-description: <TODO>
+description: 允许拖动战棋法术。
 
 appearInStaticData: false
 firstSeenBuild: 192412

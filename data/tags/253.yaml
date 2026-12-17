@@ -5,7 +5,7 @@ enumName: CANT_BE_SUMMONING_SICK
 value:
   type: unknown
 
-description: <TODO>
+description: "入场当回合即可攻击（等价\"冲锋\"的一种引擎表达）。"
 
 appearInStaticData: false
 firstSeenBuild: 13921

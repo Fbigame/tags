@@ -5,7 +5,7 @@ enumName: CANT_DRAW
 value:
   type: unknown
 
-description: <TODO>
+description: 禁止抽牌。
 
 appearInStaticData: false
 firstSeenBuild: 13921

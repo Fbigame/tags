@@ -5,7 +5,7 @@ enumName: BACON_DARK_GIFTS_ACTIVE
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋黑暗赠礼激活。
 
 appearInStaticData: false
 firstSeenBuild: 248348

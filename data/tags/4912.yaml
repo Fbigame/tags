@@ -4,6 +4,8 @@ slug: tag-4912
 value:
   type: unknown
 
+description: 仅出现于{（普通）夺金健将}相关实体的标记。
+
 mode: bgs
 
 appearInStaticData: true

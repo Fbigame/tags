@@ -5,7 +5,7 @@ enumName: BACON_NUM_MAX_REROLL_PER_HERO
 value:
   type: unknown
 
-description: <TODO>
+description: 每英雄换英雄重掷上限。
 
 appearInStaticData: false
 firstSeenBuild: 212197

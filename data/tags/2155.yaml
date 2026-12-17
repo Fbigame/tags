@@ -5,7 +5,7 @@ enumName: BACON_STARSTOBOUNCEOFF
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋弹跳星星（英雄机制缓存）。
 
 appearInStaticData: false
 firstSeenBuild: 91456

@@ -5,7 +5,7 @@ enumName: BACON_MAX_LEADERBOARD_ARMOR
 value:
   type: unknown
 
-description: <TODO>
+description: 排行榜护甲上限。
 
 appearInStaticData: false
 firstSeenBuild: 165029

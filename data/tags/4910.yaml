@@ -5,6 +5,6 @@ enumName: BLACK_EMPIRE_WEAPON_VFX_ACTIVE
 value:
   type: unknown
 
-description: <TODO>
+description: 黑帝国武器激活视觉特效。
 
 appearInStaticData: false

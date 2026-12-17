@@ -5,7 +5,7 @@ enumName: OVERRIDECARDNAME
 value:
   type: unknown
 
-description: <TODO>
+description: 运行时替换显示卡名。
 
 appearInStaticData: false
 firstSeenBuild: 20457

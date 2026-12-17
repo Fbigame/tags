@@ -5,7 +5,7 @@ enumName: MULTIPLY_HERO_DAMAGE
 value:
   type: unknown
 
-description: <TODO>
+description: 英雄伤害倍率。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -5,7 +5,7 @@ enumName: LOOT_CARD_2
 value:
   type: unknown
 
-description: <TODO>
+description: 战利品卡槽 2。
 
 appearInStaticData: false
 firstSeenBuild: 22611

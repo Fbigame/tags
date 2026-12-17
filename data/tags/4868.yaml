@@ -4,6 +4,8 @@ slug: tag-4868
 value:
   type: unknown
 
+description: 仅出现于{丧钟死灵}相关实体的标记。
+
 mode: bgs
 
 appearInStaticData: true

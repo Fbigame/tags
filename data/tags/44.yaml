@@ -5,7 +5,7 @@ enumName: DAMAGE
 value:
   type: unknown
 
-description: <TODO>
+description: 实体当前累积的伤害（满血 - 已扣血）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

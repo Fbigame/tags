@@ -4,6 +4,8 @@ slug: tag-3224
 value:
   type: unknown
 
+description: 战棋附魔。
+
 mode: bgs
 
 appearInStaticData: true

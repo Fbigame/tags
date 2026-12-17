@@ -5,7 +5,7 @@ enumName: CANT_MOVE_MINION
 value:
   type: unknown
 
-description: <TODO>
+description: 禁止拖动随从。
 
 appearInStaticData: false
 firstSeenBuild: 71003

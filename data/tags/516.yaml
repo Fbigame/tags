@@ -5,7 +5,7 @@ enumName: ADDITIONAL_PLAY_REQS_2
 value:
   type: unknown
 
-description: <TODO>
+description: 附加打出条件 2。
 
 appearInStaticData: false
 firstSeenBuild: 15590

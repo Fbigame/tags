@@ -5,7 +5,7 @@ enumName: LETTUCE_OVERTIME
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵加时。
 
 appearInStaticData: false
 firstSeenBuild: 137922

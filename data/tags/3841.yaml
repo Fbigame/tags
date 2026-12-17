@@ -5,7 +5,7 @@ enumName: DRAW_SPELL_OVERRIDE
 value:
   type: unknown
 
-description: <TODO>
+description: 抽牌法术覆盖。
 
 appearInStaticData: false
 firstSeenBuild: 208591

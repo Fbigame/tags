@@ -5,7 +5,7 @@ enumName: IS_RELAUNCHED_STARSHIP
 value:
   type: unknown
 
-description: <TODO>
+description: 是再次发射的星舰。
 
 appearInStaticData: false
 firstSeenBuild: 214839

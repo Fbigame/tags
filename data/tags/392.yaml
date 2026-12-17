@@ -5,7 +5,7 @@ enumName: BURNING
 value:
   type: unknown
 
-description: <TODO>
+description: 燃烧状态。
 
 appearInStaticData: false
 firstSeenBuild: 13921

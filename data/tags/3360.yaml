@@ -4,6 +4,8 @@ slug: tag-3360
 value:
   type: unknown
 
+description: 奥秘罪魁内部标记。
+
 mode: bgs
 
 appearInStaticData: true

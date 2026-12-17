@@ -5,7 +5,7 @@ enumName: BACON_PLAYER_MULLIGAN_HERO_BEEN_REROLLED
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋玩家换牌阶段的英雄已被重掷。
 
 appearInStaticData: false
 firstSeenBuild: 212197

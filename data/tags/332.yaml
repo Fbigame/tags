@@ -5,7 +5,7 @@ enumName: CANT_BE_TARGETED_BY_HERO_POWERS
 value:
   type: unknown
 
-description: <TODO>
+description: 不可被英雄技能指定为目标。
 
 appearInStaticData: false
 firstSeenBuild: 3140

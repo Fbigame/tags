@@ -5,7 +5,7 @@ enumName: LETTUCE_ABILITY_TILE_VISUAL_PUBLIC_SPEED
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵技能格公共速度视觉。
 
 appearInStaticData: false
 firstSeenBuild: 139963

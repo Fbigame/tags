@@ -5,7 +5,7 @@ enumName: SPELLS_CAST_TWICE
 value:
   type: unknown
 
-description: <TODO>
+description: "法术施放两次（\"你的法术施放两次\"状态）。"
 
 appearInStaticData: false
 firstSeenBuild: 65614

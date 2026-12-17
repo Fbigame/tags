@@ -5,7 +5,7 @@ enumName: WAS_DISCOVER_OPTION
 value:
   type: unknown
 
-description: <TODO>
+description: 曾是发现选项。
 
 appearInStaticData: false
 firstSeenBuild: 243002

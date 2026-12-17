@@ -5,7 +5,7 @@ enumName: CURRENT_TEMP_SPELLPOWER_BASE
 value:
   type: unknown
 
-description: <TODO>
+description: 本回合临时各派系法伤加成（+BASE 通用项）。
 
 appearInStaticData: false
 firstSeenBuild: 124497

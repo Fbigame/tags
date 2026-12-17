@@ -5,7 +5,7 @@ enumName: BACON_NUMBER_HERO_REFRESH_AVAILABLE
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋英雄可刷新次数。
 
 appearInStaticData: false
 firstSeenBuild: 137922

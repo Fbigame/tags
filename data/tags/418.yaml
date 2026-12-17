@@ -5,7 +5,7 @@ enumName: NUM_RESOURCES_SPENT_THIS_GAME
 value:
   type: unknown
 
-description: <TODO>
+description: 本局累计消耗法力值。
 
 appearInStaticData: false
 firstSeenBuild: 13921

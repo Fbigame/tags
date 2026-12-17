@@ -5,7 +5,7 @@ enumName: CREATED_BY_MINIATURIZE
 value:
   type: unknown
 
-description: <TODO>
+description: 微缩。
 
 appearInStaticData: false
 firstSeenBuild: 195635

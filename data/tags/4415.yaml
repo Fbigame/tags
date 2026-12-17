@@ -5,7 +5,7 @@ enumName: LOCK_VISUAL_STATE
 value:
   type: unknown
 
-description: <TODO>
+description: 锁定视觉状态。
 
 appearInStaticData: false
 firstSeenBuild: 228587

@@ -5,7 +5,7 @@ enumName: IS_VAMPIRE
 value:
   type: unknown
 
-description: <TODO>
+description: 吸血鬼标记（女巫森林怪物狩猎时期内部标记）。
 
 appearInStaticData: false
 firstSeenBuild: 20457

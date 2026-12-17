@@ -5,7 +5,7 @@ enumName: BACON_TRIPLE_CANDIDATE
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋三连候选（场上凑三连提示）。
 
 appearInStaticData: false
 firstSeenBuild: 35747

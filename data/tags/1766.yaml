@@ -5,7 +5,7 @@ enumName: PLAYED_CTHUN_MAW
 value:
   type: unknown
 
-description: <TODO>
+description: 克苏恩的“巨口”部件已打出。
 
 appearInStaticData: false
 firstSeenBuild: 65614

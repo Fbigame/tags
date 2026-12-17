@@ -5,7 +5,7 @@ enumName: LAST_AFFECTED_BY
 value:
   type: unknown
 
-description: <TODO>
+description: 最后一次改变此实体效果来源的实体 id。
 
 appearInStaticData: false
 firstSeenBuild: 13921

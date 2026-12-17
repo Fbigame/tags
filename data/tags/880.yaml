@@ -5,7 +5,7 @@ enumName: ETHEREAL
 value:
   type: unknown
 
-description: <TODO>
+description: 灵体状态。
 
 appearInStaticData: true
 firstSeenBuild: 27845

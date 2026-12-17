@@ -4,6 +4,8 @@ slug: tag-3970
 value:
   type: unknown
 
+description: 小莫克之眼内部标记。
+
 mode: bgs
 
 appearInStaticData: true

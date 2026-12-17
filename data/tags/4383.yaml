@@ -5,7 +5,7 @@ enumName: BACON_FACTION_BANNERS_ENABLED
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋派系横幅启用。
 
 appearInStaticData: false
 firstSeenBuild: 233275

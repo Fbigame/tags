@@ -5,7 +5,7 @@ enumName: CREATOR
 value:
   type: unknown
 
-description: <TODO>
+description: 创建者实体 id。
 
 appearInStaticData: false
 firstSeenBuild: 13921

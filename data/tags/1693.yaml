@@ -5,7 +5,7 @@ enumName: FORCE_GREEN_GLOW_ACTIVE
 value:
   type: unknown
 
-description: <TODO>
+description: 强制绿色辉光（可操作提示高亮）。
 
 appearInStaticData: false
 firstSeenBuild: 93227

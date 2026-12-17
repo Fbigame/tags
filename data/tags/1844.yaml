@@ -5,7 +5,7 @@ enumName: BACON_BLOODGEMBUFFATKVALUE
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋血宝石攻击加成值（野猪人体系缓存）。
 
 appearInStaticData: false
 firstSeenBuild: 176014

@@ -6,7 +6,7 @@ enumName: BACON_FODDER_TOOLTIP
 value:
   type: unknown
 
-description: <TODO>
+description: 刷新中的炮灰数量。
 
 appearInStaticData: true
 firstSeenBuild: 239550

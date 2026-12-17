@@ -5,7 +5,7 @@ enumName: BATTLEGROUNDS_PREMIUM_EMOTES
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋高级表情。
 
 appearInStaticData: false
 firstSeenBuild: 35747

@@ -4,7 +4,7 @@ slug: tag-1270
 value:
   type: unknown
 
-description: <TODO>
+description: 冻结第二实现标记。
 
 appearInStaticData: true
 firstSeenBuild: 35747

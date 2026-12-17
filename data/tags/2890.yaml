@@ -5,7 +5,7 @@ enumName: CARD_NAME_DATA_1
 value:
   type: unknown
 
-description: <TODO>
+description: 卡名数据槽 1（动态卡名参数）。
 
 appearInStaticData: false
 firstSeenBuild: 165029

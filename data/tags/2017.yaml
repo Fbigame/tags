@@ -5,7 +5,7 @@ enumName: MAX_SLOTS_PER_PLAYER_OVERRIDE
 value:
   type: unknown
 
-description: <TODO>
+description: 每玩家槽位上限覆盖。
 
 appearInStaticData: false
 firstSeenBuild: 150659

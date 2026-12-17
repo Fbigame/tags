@@ -5,7 +5,7 @@ enumName: LETTUCE_SHOW_OPPOSING_FAKE_HAND
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵显示对手假手牌。
 
 appearInStaticData: false
 firstSeenBuild: 93227

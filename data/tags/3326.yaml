@@ -5,7 +5,7 @@ enumName: MAX_EXCAVATE_TIER
 value:
   type: unknown
 
-description: <TODO>
+description: 挖掘层数上限。
 
 appearInStaticData: false
 firstSeenBuild: 189017

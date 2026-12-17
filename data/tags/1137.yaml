@@ -4,7 +4,7 @@ slug: tag-1137
 value:
   type: unknown
 
-description: <TODO>
+description: 函数观察（调试用）。
 
 appearInStaticData: true
 firstSeenBuild: 30795

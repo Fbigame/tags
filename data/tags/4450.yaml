@@ -5,7 +5,7 @@ enumName: IS_USING_PREPARE_OPTION
 value:
   type: unknown
 
-description: <TODO>
+description: 正在使用准备选项。
 
 appearInStaticData: false
 firstSeenBuild: 243002

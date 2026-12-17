@@ -5,7 +5,7 @@ enumName: LETTUCE_COMBAT_FROM_HIGH_TO_LOW
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵战斗速度从高到低排序。
 
 appearInStaticData: false
 firstSeenBuild: 158725

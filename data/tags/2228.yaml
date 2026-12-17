@@ -5,7 +5,7 @@ enumName: LETTUCE_VERSUS_SPELL_STATE
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵对战法术状态。
 
 appearInStaticData: false
 firstSeenBuild: 93227

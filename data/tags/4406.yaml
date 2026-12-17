@@ -5,7 +5,7 @@ enumName: NOZDORMU_HINT
 value:
   type: unknown
 
-description: <TODO>
+description: 诺兹多姆（时光回溯）相关提示标记。
 
 appearInStaticData: false
 firstSeenBuild: 228587

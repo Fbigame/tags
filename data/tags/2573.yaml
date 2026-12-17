@@ -4,6 +4,8 @@ slug: tag-2573
 value:
   type: unknown
 
+description: 深渊守卫内部标记。
+
 mode: merc
 
 appearInStaticData: true

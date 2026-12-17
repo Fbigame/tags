@@ -5,7 +5,7 @@ enumName: CHOOSE_BOTH
 value:
   type: unknown
 
-description: <TODO>
+description: "抉择卡强化为\"两个选项都执行\"。"
 
 appearInStaticData: false
 firstSeenBuild: 13921

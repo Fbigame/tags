@@ -5,7 +5,7 @@ enumName: OVERLOAD_THIS_GAME
 value:
   type: unknown
 
-description: <TODO>
+description: 本局累计过载量。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -141,7 +141,7 @@ value:
       name: ABERRATION
       description: 畸变怪
 
-description: <TODO>
+description: 七彩罗盘内部标记。
 
 appearInStaticData: true
 firstSeenBuild: 205267

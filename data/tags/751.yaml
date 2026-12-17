@@ -5,7 +5,7 @@ enumName: SCORE_FOOTERID
 value:
   type: unknown
 
-description: <TODO>
+description: 计分界面脚注文本引用。
 
 appearInStaticData: false
 firstSeenBuild: 18792

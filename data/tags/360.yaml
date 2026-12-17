@@ -5,7 +5,7 @@ enumName: TO_BE_DESTROYED
 value:
   type: unknown
 
-description: <TODO>
+description: 本回合结束将被消灭（斩杀标记）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

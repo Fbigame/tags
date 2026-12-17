@@ -5,7 +5,7 @@ enumName: BOARD_VISUAL_STATE
 value:
   type: unknown
 
-description: <TODO>
+description: 棋盘视觉状态。
 
 appearInStaticData: false
 firstSeenBuild: 35747

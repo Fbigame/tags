@@ -5,7 +5,7 @@ enumName: REVEALED
 value:
   type: unknown
 
-description: <TODO>
+description: 已揭示。
 
 appearInStaticData: false
 firstSeenBuild: 13921

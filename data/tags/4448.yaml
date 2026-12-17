@@ -5,7 +5,7 @@ enumName: AZURE_ARCANE_SPELL_BUFF
 value:
   type: unknown
 
-description: <TODO>
+description: 蔚蓝奥术法术增益。
 
 appearInStaticData: false
 firstSeenBuild: 229984

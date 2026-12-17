@@ -5,7 +5,7 @@ enumName: MODIFY_DEFINITION_HEALTH
 value:
   type: unknown
 
-description: <TODO>
+description: 修改定义生命值。
 
 appearInStaticData: false
 firstSeenBuild: 15590

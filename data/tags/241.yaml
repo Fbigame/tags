@@ -5,7 +5,7 @@ enumName: CANT_BE_SET_ASIDE
 value:
   type: unknown
 
-description: <TODO>
+description: 不可被移出游戏（受动）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

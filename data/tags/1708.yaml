@@ -5,7 +5,7 @@ enumName: LETTUCE_COOLDOWN_WHILE_BENCHED
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵替补席冷却。
 
 appearInStaticData: false
 firstSeenBuild: 93227

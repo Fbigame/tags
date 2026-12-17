@@ -5,7 +5,7 @@ enumName: SHOW_SLEEP_ZZZ_OVERRIDE
 value:
   type: unknown
 
-description: <TODO>
+description: "显示\"沉睡\"ZZZ 覆盖。"
 
 appearInStaticData: false
 firstSeenBuild: 203120

@@ -5,7 +5,7 @@ enumName: LETTUCE_MERCENARIES_TO_NOMINATE
 value:
   type: unknown
 
-description: <TODO>
+description: 待提名的佣兵。
 
 appearInStaticData: false
 firstSeenBuild: 93227

@@ -5,7 +5,7 @@ enumName: BACON_COIN_ON_ENEMY_MINIONS
 value:
   type: unknown
 
-description: <TODO>
+description: 敌方随从上的铸币（战棋特定英雄机制）。
 
 appearInStaticData: false
 firstSeenBuild: 35747

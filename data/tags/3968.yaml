@@ -5,7 +5,7 @@ enumName: NON_KEYWORD_CHARGE
 value:
   type: unknown
 
-description: <TODO>
+description: 非关键字冲锋。
 
 appearInStaticData: false
 firstSeenBuild: 212197

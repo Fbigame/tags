@@ -4,6 +4,8 @@ slug: tag-1620
 value:
   type: boolean
 
+description: 鼠王技能内部标记。
+
 mode: bgs
 
 appearInStaticData: true

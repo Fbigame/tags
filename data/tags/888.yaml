@@ -5,7 +5,7 @@ enumName: PHASED_RESTART
 value:
   type: unknown
 
-description: <TODO>
+description: 分阶段重开（冒险/战棋重开流程标记）。
 
 appearInStaticData: false
 firstSeenBuild: 23180

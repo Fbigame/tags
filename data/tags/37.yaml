@@ -5,7 +5,7 @@ enumName: PROPOSED_DEFENDER
 value:
   type: unknown
 
-description: <TODO>
+description: 攻击结算流程中被提议的防御方实体。
 
 appearInStaticData: false
 firstSeenBuild: 13921

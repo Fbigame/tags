@@ -14,7 +14,7 @@ value:
     - value: 3
       name: TIMETHEIF_RAFAAM
 
-description: <TODO>
+description: 死亡触发法术覆盖（实体死亡时改为施放指定法术）。
 
 appearInStaticData: false
 firstSeenBuild: 158725

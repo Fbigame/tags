@@ -5,7 +5,7 @@ enumName: BACON_DUO_TEAM_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋双打队伍 id。
 
 appearInStaticData: false
 firstSeenBuild: 198037

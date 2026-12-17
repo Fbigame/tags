@@ -5,7 +5,7 @@ enumName: DARKMOON_TICKET
 value:
   type: unknown
 
-description: <TODO>
+description: 暗月奖券（竞速赛资源计数）。
 
 appearInStaticData: false
 firstSeenBuild: 65614

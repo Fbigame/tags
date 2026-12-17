@@ -5,7 +5,7 @@ enumName: AI_MAKES_DECISIONS_FOR_PLAYER
 value:
   type: unknown
 
-description: <TODO>
+description: 替玩家做决定（托管/AI 对战模式）。
 
 appearInStaticData: false
 firstSeenBuild: 34670

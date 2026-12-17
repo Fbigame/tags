@@ -5,7 +5,7 @@ enumName: LETTUCE_CURSED_ABILITY_VISUAL
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵被诅咒技能视觉。
 
 appearInStaticData: false
 firstSeenBuild: 131337

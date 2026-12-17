@@ -5,7 +5,7 @@ enumName: IS_CURRENT_TURN_AN_EXTRA_TURN
 value:
   type: unknown
 
-description: <TODO>
+description: 当前回合是额外回合。
 
 appearInStaticData: false
 firstSeenBuild: 18336

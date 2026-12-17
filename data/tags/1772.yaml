@@ -5,7 +5,7 @@ enumName: PROGRESSBAR_SHOW
 value:
   type: unknown
 
-description: <TODO>
+description: 是否显示。
 
 appearInStaticData: false
 firstSeenBuild: 65614

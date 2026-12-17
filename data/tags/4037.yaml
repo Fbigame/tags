@@ -5,7 +5,7 @@ enumName: PET_VARIANT_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 宠物变体 ID。
 
 appearInStaticData: false
 firstSeenBuild: 221175

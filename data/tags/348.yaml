@@ -5,7 +5,7 @@ enumName: ZONES_REVEALED
 value:
   type: unknown
 
-description: <TODO>
+description: 对局中已看过的区域位图。
 
 appearInStaticData: false
 firstSeenBuild: 13921

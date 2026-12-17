@@ -4,6 +4,8 @@ slug: tag-3768
 value:
   type: unknown
 
+description: 战棋内部标记。
+
 mode: bgs
 
 appearInStaticData: true

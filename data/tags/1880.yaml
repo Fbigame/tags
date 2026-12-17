@@ -4,7 +4,7 @@ slug: tag-1880
 value:
   type: unknown
 
-description: <TODO>
+description: 流血状态第二实现。
 
 appearInStaticData: true
 firstSeenBuild: 137436

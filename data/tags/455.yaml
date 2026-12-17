@@ -5,7 +5,7 @@ enumName: SCORE_VALUE_3
 value:
   type: unknown
 
-description: <TODO>
+description: 计分值 3。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -5,7 +5,7 @@ enumName: IS_ADVENTURE_SCENARIO
 value:
   type: unknown
 
-description: <TODO>
+description: 冒险模式场景标记。
 
 appearInStaticData: false
 firstSeenBuild: 27845

@@ -5,6 +5,6 @@ enumName: REPLACE_NAMEPLATE
 value:
   type: unknown
 
-description: <TODO>
+description: 替换名牌。
 
 appearInStaticData: false

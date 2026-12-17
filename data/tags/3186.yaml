@@ -4,6 +4,8 @@ slug: tag-3186
 value:
   type: unknown
 
+description: 祝福者内部标记。
+
 mode: bgs
 
 appearInStaticData: true

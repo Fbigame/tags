@@ -5,7 +5,7 @@ enumName: TAVERN_SPELL_HEALTH_INCREASE
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆法术生命值提升。
 
 appearInStaticData: false
 firstSeenBuild: 219846

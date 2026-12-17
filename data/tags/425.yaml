@@ -5,7 +5,7 @@ enumName: PREHEALING
 value:
   type: unknown
 
-description: <TODO>
+description: 治疗结算前缓存值。
 
 appearInStaticData: false
 firstSeenBuild: 13921

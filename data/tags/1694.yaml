@@ -5,7 +5,7 @@ enumName: SOURCE_OVERRIDE_FOR_MODIFIER_TEXT
 value:
   type: unknown
 
-description: <TODO>
+description: 修正文本来源覆盖（buff 提示显示为指定来源）。
 
 appearInStaticData: false
 firstSeenBuild: 65614

@@ -4,6 +4,8 @@ slug: tag-2677
 value:
   type: unknown
 
+description: 鬼魅面具内部标记。
+
 mode: bgs
 
 appearInStaticData: true

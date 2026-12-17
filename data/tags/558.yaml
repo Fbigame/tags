@@ -5,7 +5,7 @@ enumName: TREASURE_DEFINTIONAL_ATTACK
 value:
   type: unknown
 
-description: <TODO>
+description: 宝藏定义攻（宝藏对卡牌定义攻的覆盖值）。
 
 appearInStaticData: false
 firstSeenBuild: 22611

@@ -5,7 +5,7 @@ enumName: LITERALLY_UNPLAYABLE
 value:
   type: unknown
 
-description: <TODO>
+description: 完全不可打出（字面意义禁用，比 CANT_PLAY 更强的开发标记）。
 
 appearInStaticData: true
 firstSeenBuild: 84593

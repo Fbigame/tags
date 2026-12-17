@@ -5,7 +5,7 @@ enumName: LUNAHIGHLIGHTHINT
 value:
   type: unknown
 
-description: <TODO>
+description: 露娜高亮提示（月蚀相关高亮标记）。
 
 appearInStaticData: false
 firstSeenBuild: 25770

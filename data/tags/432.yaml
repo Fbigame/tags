@@ -5,7 +5,7 @@ enumName: HISTORY_PROXY_NO_BIG_CARD
 value:
   type: unknown
 
-description: <TODO>
+description: 回放中代理实体不用大卡展示。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -5,7 +5,7 @@ enumName: CREATOR_DBID
 value:
   type: unknown
 
-description: <TODO>
+description: 创建者 dbf id（区别于 CREATOR 实体 id）。
 
 appearInStaticData: false
 firstSeenBuild: 29933

@@ -5,6 +5,6 @@ enumName: THO_LOCAL_ENDED_TURN
 value:
   type: unknown
 
-description: <TODO>
+description: THO 模式中本地玩家已结束回合。
 
 appearInStaticData: false

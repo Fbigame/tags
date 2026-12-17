@@ -4,6 +4,8 @@ slug: tag-3072
 value:
   type: unknown
 
+description: 海巫扎吉拉内部标记。
+
 mode: bgs
 
 appearInStaticData: true

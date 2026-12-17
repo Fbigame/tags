@@ -5,7 +5,7 @@ enumName: CONTROLLER
 value:
   type: unknown
 
-description: <TODO>
+description: 当前控制者（玩家 id）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

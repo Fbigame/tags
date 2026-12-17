@@ -5,7 +5,7 @@ enumName: ACTS_LIKE_A_SPELL
 value:
   type: unknown
 
-description: <TODO>
+description: 非法术实体按法术逻辑处理（战棋英雄技能等）。
 
 appearInStaticData: false
 firstSeenBuild: 22611

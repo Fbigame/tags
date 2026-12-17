@@ -5,7 +5,7 @@ enumName: ARMS_DEALING
 value:
   type: unknown
 
-description: <TODO>
+description: "军火交易（加基森时期内部字段，疑与\"亡语给武器\"类效果有关）。"
 
 appearInStaticData: false
 firstSeenBuild: 15590

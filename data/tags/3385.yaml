@@ -4,6 +4,8 @@ slug: tag-3385
 value:
   type: unknown
 
+description: 远古回响内部标记。
+
 mode: bgs
 
 appearInStaticData: true

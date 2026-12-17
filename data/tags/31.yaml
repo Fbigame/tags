@@ -5,7 +5,7 @@ enumName: TEAM_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 队伍编号（对战中同 PLAYER_ID 语义）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

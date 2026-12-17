@@ -4,6 +4,8 @@ slug: tag-2236
 value:
   type: unknown
 
+description: 仅出现于[跳蛙骑士]相关实体的标记。
+
 mode: bgs
 
 appearInStaticData: true

@@ -5,6 +5,6 @@ enumName: BACON_DUO_NOTPASSABLE
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋双打不可传递。
 
 appearInStaticData: false

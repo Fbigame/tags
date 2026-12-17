@@ -5,7 +5,7 @@ enumName: MERCENARIES_DISCOVER_SOURCE
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵发现来源。
 
 appearInStaticData: false
 firstSeenBuild: 165029

@@ -5,7 +5,7 @@ enumName: EARLY_CONCEDE_POPUP_AVAILABLE
 value:
   type: unknown
 
-description: <TODO>
+description: 提前认输弹窗可用。
 
 appearInStaticData: false
 firstSeenBuild: 131337

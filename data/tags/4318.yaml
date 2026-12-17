@@ -5,6 +5,6 @@ enumName: THO_DEFEATED_OPPOSING_ALLY
 value:
   type: unknown
 
-description: <TODO>
+description: THO 模式中击败了对方队友。
 
 appearInStaticData: false

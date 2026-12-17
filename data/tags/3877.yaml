@@ -5,7 +5,7 @@ enumName: BACON_LOCKED_MULLIGAN_HERO
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋锁定换英雄。
 
 appearInStaticData: false
 firstSeenBuild: 212197

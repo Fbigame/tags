@@ -5,7 +5,7 @@ enumName: BACON_PIRATE_TOOLTIP
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋海盗提示文本。
 
 appearInStaticData: true
 firstSeenBuild: 235290

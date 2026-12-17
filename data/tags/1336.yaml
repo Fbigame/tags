@@ -5,7 +5,7 @@ enumName: HAS_BEEN_REBORN
 value:
   type: unknown
 
-description: <TODO>
+description: 已触发过复生。
 
 appearInStaticData: false
 firstSeenBuild: 32708

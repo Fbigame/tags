@@ -5,7 +5,7 @@ enumName: NUM_TURNS_IN_PLAY
 value:
   type: unknown
 
-description: <TODO>
+description: 在场回合数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

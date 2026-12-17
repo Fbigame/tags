@@ -5,7 +5,7 @@ enumName: BACON_DUO_PASSABLE
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋双打可传递。
 
 appearInStaticData: false
 firstSeenBuild: 198037

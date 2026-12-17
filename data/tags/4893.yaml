@@ -5,7 +5,7 @@ enumName: ALLOW_TARGETING_ARROW_WITH_NO_TARGET
 value:
   type: unknown
 
-description: <TODO>
+description: 允许无目标箭头。
 
 appearInStaticData: false
 firstSeenBuild: 248348

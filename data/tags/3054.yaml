@@ -5,7 +5,7 @@ enumName: CTHUN_ATTACK_BUFF
 value:
   type: unknown
 
-description: <TODO>
+description: 克苏恩攻击力增益。
 
 appearInStaticData: false
 firstSeenBuild: 183876

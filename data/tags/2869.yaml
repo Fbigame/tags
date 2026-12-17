@@ -5,7 +5,7 @@ enumName: IS_USING_FORGE_OPTION
 value:
   type: unknown
 
-description: <TODO>
+description: 正在锻造选项中。
 
 appearInStaticData: false
 firstSeenBuild: 181554

@@ -5,7 +5,7 @@ enumName: DOUBLE_FATIGUE_DAMAGE
 value:
   type: unknown
 
-description: <TODO>
+description: 疲劳伤害翻倍。
 
 appearInStaticData: false
 firstSeenBuild: 33717

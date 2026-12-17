@@ -5,6 +5,6 @@ enumName: BACON_EVOLUTION_CARD_OVERWRITE_ATK
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋进化卡牌文本覆盖攻击力。
 
 appearInStaticData: false

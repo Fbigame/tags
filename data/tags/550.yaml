@@ -5,7 +5,7 @@ enumName: SHIFTING_WEAPON
 value:
   type: unknown
 
-description: <TODO>
+description: 形态会轮换的武器。
 
 appearInStaticData: true
 firstSeenBuild: 18336

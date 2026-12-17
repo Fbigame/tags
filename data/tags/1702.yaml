@@ -26,7 +26,7 @@ value:
     - value: 9
       name: COSMETIC
 
-description: <TODO>
+description: 模拟区域标记。
 
 appearInStaticData: false
 firstSeenBuild: 93227

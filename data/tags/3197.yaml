@@ -5,7 +5,7 @@ enumName: TUTORIAL_HERO_POWER_TARGET_OPPONENT_ANIM
 value:
   type: unknown
 
-description: <TODO>
+description: 指定对手/随从/打出随从/技能指定目标等。
 
 appearInStaticData: false
 firstSeenBuild: 187190

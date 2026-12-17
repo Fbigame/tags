@@ -5,7 +5,7 @@ enumName: SCORE_LABELID_3
 value:
   type: unknown
 
-description: <TODO>
+description: 计分标签 id 3。
 
 appearInStaticData: false
 firstSeenBuild: 13921

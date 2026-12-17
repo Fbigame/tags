@@ -5,7 +5,7 @@ enumName: LETTUCE_HORDE
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵部落阵营标记。
 
 appearInStaticData: true
 firstSeenBuild: 124497

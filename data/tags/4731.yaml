@@ -5,7 +5,7 @@ enumName: FORCE_DISPLAY_CLASS_UI
 value:
   type: unknown
 
-description: <TODO>
+description: 强制显示职业 UI。
 
 appearInStaticData: false
 firstSeenBuild: 241170

@@ -5,7 +5,7 @@ enumName: GOLDRINN_MULTIPLIER
 value:
   type: unknown
 
-description: <TODO>
+description: 戈德林倍率。
 
 appearInStaticData: false
 firstSeenBuild: 217964

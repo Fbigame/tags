@@ -5,6 +5,6 @@ enumName: ASSEMBLE_TARGET
 value:
   type: unknown
 
-description: <TODO>
+description: 组装目标。
 
 appearInStaticData: false

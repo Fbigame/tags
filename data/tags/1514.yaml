@@ -5,7 +5,7 @@ enumName: DISABLE_NONHERO_GOLDEN_ANIMATIONS
 value:
   type: unknown
 
-description: <TODO>
+description: 禁用非英雄金色动画。
 
 appearInStaticData: false
 firstSeenBuild: 39954

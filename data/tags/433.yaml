@@ -5,7 +5,7 @@ enumName: IGNORE_TAUNT
 value:
   type: unknown
 
-description: <TODO>
+description: 无视嘲讽。
 
 appearInStaticData: false
 firstSeenBuild: 44222

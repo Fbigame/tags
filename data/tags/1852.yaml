@@ -5,7 +5,7 @@ enumName: LETTUCE_MERCENARY_EXPERIENCE
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵经验值。
 
 appearInStaticData: false
 firstSeenBuild: 93227

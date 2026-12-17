@@ -5,7 +5,7 @@ enumName: BACON_BARTENDER_CARD_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 酒保卡 id（战棋酒馆界面形象）。
 
 appearInStaticData: false
 firstSeenBuild: 221175

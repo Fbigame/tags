@@ -5,7 +5,7 @@ enumName: ALL_TARGETS_RANDOM
 value:
   type: unknown
 
-description: <TODO>
+description: 指定目标改为随机。
 
 appearInStaticData: false
 firstSeenBuild: 15590

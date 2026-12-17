@@ -5,7 +5,7 @@ enumName: BACON_PORTAL_IN_SOLO
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋单人模式传送门。
 
 appearInStaticData: false
 firstSeenBuild: 216423

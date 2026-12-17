@@ -5,7 +5,7 @@ enumName: SPELL_HEALING_DOUBLE
 value:
   type: unknown
 
-description: <TODO>
+description: 治疗效果翻倍。
 
 appearInStaticData: false
 firstSeenBuild: 13921

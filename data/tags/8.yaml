@@ -5,7 +5,7 @@ enumName: TURN_START
 value:
   type: unknown
 
-description: <TODO>
+description: "触发\"回合开始\"语义的时间点标记。"
 
 appearInStaticData: false
 firstSeenBuild: 13921

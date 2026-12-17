@@ -5,7 +5,7 @@ enumName: LOCATION_ACTION_COOLDOWN
 value:
   type: unknown
 
-description: <TODO>
+description: 地标行动冷却。
 
 appearInStaticData: true
 firstSeenBuild: 145077

@@ -5,7 +5,7 @@ enumName: IS_USING_PASS_OPTION
 value:
   type: unknown
 
-description: <TODO>
+description: 正在使用跳过选项。
 
 appearInStaticData: false
 firstSeenBuild: 198037

@@ -5,7 +5,7 @@ enumName: START_WITH_1_HEALTH
 value:
   type: unknown
 
-description: <TODO>
+description: 开局 1 血（战棋/佣兵英雄标记）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

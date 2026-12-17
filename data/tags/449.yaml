@@ -6,7 +6,7 @@ enumName: RED_MANA_CRYSTALS
 value:
   type: unknown
 
-description: <TODO>
+description: 红法力宝石（开发期字段，未见正式使用）。
 
 appearInStaticData: false
 firstSeenBuild: 15590

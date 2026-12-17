@@ -5,7 +5,7 @@ enumName: SUPPRESS_HERO_STANDARD_SUMMON_FX
 value:
   type: unknown
 
-description: <TODO>
+description: 抑制英雄标准召唤特效。
 
 appearInStaticData: true
 firstSeenBuild: 195635

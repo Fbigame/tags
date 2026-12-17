@@ -4,6 +4,8 @@ slug: tag-4921
 value:
   type: unknown
 
+description: 与战棋黑暗之赠相关的标记。
+
 mode: bgs
 
 appearInStaticData: true

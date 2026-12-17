@@ -5,7 +5,7 @@ enumName: LETTUCE_NODE_TYPE
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵地图节点类型枚举。
 
 appearInStaticData: false
 firstSeenBuild: 93227

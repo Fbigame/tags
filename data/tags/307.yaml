@@ -5,7 +5,7 @@ enumName: STEALTH_READY
 value:
   type: unknown
 
-description: <TODO>
+description: 潜行可视缓存。
 
 appearInStaticData: false
 firstSeenBuild: 13921

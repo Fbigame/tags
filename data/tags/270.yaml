@@ -5,7 +5,7 @@ enumName: CANT_BE_TARGETED_BY_OPPONENTS
 value:
   type: unknown
 
-description: <TODO>
+description: 不可被对手指定为目标。
 
 appearInStaticData: false
 firstSeenBuild: 13921

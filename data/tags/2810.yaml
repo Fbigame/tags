@@ -5,7 +5,7 @@ enumName: MERCENARIES_TREASURE_SCALE_LEVEL
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵宝藏规模等级。
 
 appearInStaticData: false
 firstSeenBuild: 165029

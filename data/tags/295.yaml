@@ -5,7 +5,7 @@ enumName: TEMP_RESOURCES
 value:
   type: unknown
 
-description: <TODO>
+description: "本回合的临时资源（如\"本回合获得1个法力水晶\"）。"
 
 appearInStaticData: false
 firstSeenBuild: 13921

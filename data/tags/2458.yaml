@@ -5,7 +5,7 @@ enumName: HAS_DRAG_TO_BUY
 value:
   type: unknown
 
-description: <TODO>
+description: 支持拖拽购买。
 
 appearInStaticData: false
 firstSeenBuild: 154203

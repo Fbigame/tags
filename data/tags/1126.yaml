@@ -5,7 +5,7 @@ enumName: EXTRA_BATTLECRIES_ADDITIONAL
 value:
   type: unknown
 
-description: <TODO>
+description: 与 base 相对。
 
 appearInStaticData: false
 firstSeenBuild: 27845

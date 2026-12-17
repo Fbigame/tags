@@ -5,7 +5,7 @@ enumName: AMOUNT_HEALED_THIS_GAME
 value:
   type: unknown
 
-description: <TODO>
+description: 本局累计治疗量。
 
 appearInStaticData: false
 firstSeenBuild: 27845

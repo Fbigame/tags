@@ -5,7 +5,7 @@ enumName: IS_EXTRA_TRIGGERED_POWER
 value:
   type: unknown
 
-description: <TODO>
+description: 是额外触发技能。
 
 appearInStaticData: false
 firstSeenBuild: 219846

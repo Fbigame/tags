@@ -5,7 +5,7 @@ enumName: PUZZLE_MODE
 value:
   type: unknown
 
-description: <TODO>
+description: 谜题模式。
 
 appearInStaticData: false
 firstSeenBuild: 25770

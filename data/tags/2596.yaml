@@ -4,6 +4,8 @@ slug: tag-2596
 value:
   type: unknown
 
+description: 仅出现于[古]相关实体的标记。
+
 mode: merc
 
 appearInStaticData: true

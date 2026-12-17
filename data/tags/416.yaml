@@ -5,7 +5,7 @@ enumName: SHADOWFORM
 value:
   type: unknown
 
-description: <TODO>
+description: 暗影形态（牧师英雄技能强化）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

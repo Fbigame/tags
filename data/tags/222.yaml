@@ -5,7 +5,7 @@ enumName: CANT_DAMAGE
 value:
   type: unknown
 
-description: <TODO>
+description: 禁止造成伤害。
 
 appearInStaticData: false
 firstSeenBuild: 13921

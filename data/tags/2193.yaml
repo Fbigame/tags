@@ -5,7 +5,7 @@ enumName: RESOURCES_FROST
 value:
   type: unknown
 
-description: <TODO>
+description: 死亡骑士冰霜符文资源的当前值。
 
 appearInStaticData: false
 firstSeenBuild: 158725

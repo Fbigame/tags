@@ -5,7 +5,7 @@ enumName: MYTHIC
 value:
   type: unknown
 
-description: <TODO>
+description: 神话（异变/品质标记）。
 
 appearInStaticData: false
 firstSeenBuild: 228587

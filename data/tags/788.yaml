@@ -5,7 +5,7 @@ enumName: DISGUISED_TWIN
 value:
   type: unknown
 
-description: <TODO>
+description: 一对卡中未揭示的那张（双子卡机制）。
 
 appearInStaticData: false
 firstSeenBuild: 23966

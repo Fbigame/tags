@@ -5,7 +5,7 @@ enumName: IS_MORPHED
 value:
   type: unknown
 
-description: <TODO>
+description: 已变形状态。
 
 appearInStaticData: false
 firstSeenBuild: 13921

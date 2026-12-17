@@ -5,7 +5,7 @@ enumName: FORGETFUL_ATTACK_VISUAL
 value:
   type: unknown
 
-description: <TODO>
+description: 健忘攻击视觉。
 
 appearInStaticData: false
 firstSeenBuild: 195635

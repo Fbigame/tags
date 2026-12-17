@@ -48,7 +48,7 @@ value:
     - value: 20
       name: MAIN_POST_ACTION
 
-description: <TODO>
+description: 对局流程阶段枚举（预写）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -5,7 +5,7 @@ enumName: ENTITY_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 实体唯一 id。
 
 appearInStaticData: false
 firstSeenBuild: 13921

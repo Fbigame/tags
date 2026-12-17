@@ -5,7 +5,7 @@ enumName: PREPARE_REVEALED
 value:
   type: unknown
 
-description: <TODO>
+description: 准备已揭示。
 
 appearInStaticData: false
 firstSeenBuild: 243002

@@ -5,7 +5,7 @@ enumName: WATERMARK_OVERRIDE_CARD_SET
 value:
   type: unknown
 
-description: <TODO>
+description: 覆盖卡牌水印系列。
 
 appearInStaticData: false
 firstSeenBuild: 44222

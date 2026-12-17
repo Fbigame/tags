@@ -5,7 +5,7 @@ enumName: SIDEKICK
 value:
   type: unknown
 
-description: <TODO>
+description: 助手（英雄副手/伙伴实体标记）。
 
 appearInStaticData: false
 firstSeenBuild: 32708

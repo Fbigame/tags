@@ -4,7 +4,7 @@ slug: tag-4713
 value:
   type: boolean
 
-description: <TODO>
+description: 仅出现于泰蕾苟萨等实体的标记。
 
 appearInStaticData: true
 firstSeenBuild: 239550

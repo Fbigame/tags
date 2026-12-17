@@ -5,7 +5,7 @@ enumName: LOW_HEALTH_THRESHOLD
 value:
   type: unknown
 
-description: <TODO>
+description: "触发\"低血量\"判定条件的阈值。"
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -5,7 +5,7 @@ enumName: LIFESTEAL_DAMAGES_OPPOSING_HERO
 value:
   type: unknown
 
-description: <TODO>
+description: 吸血伤害敌方英雄（吸血效果反向变体）。
 
 appearInStaticData: false
 firstSeenBuild: 65614

@@ -5,7 +5,7 @@ enumName: BACON_HERO_FIRST_TRINKET_LEADERBOARD_SDN2
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋英雄排行榜中第一饰品的展示参数（SDN2）。
 
 appearInStaticData: false
 firstSeenBuild: 205267

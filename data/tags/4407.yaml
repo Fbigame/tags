@@ -5,7 +5,7 @@ enumName: DISPLAY_ENTITY_IN_PLAY_HAS_BLUE_GLOW
 value:
   type: unknown
 
-description: <TODO>
+description: 在场展示实体带蓝光的标记。
 
 appearInStaticData: false
 firstSeenBuild: 229984

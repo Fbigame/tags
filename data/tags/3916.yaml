@@ -5,7 +5,7 @@ enumName: STABILIZED
 value:
   type: unknown
 
-description: <TODO>
+description: 已稳定。
 
 appearInStaticData: false
 firstSeenBuild: 228587

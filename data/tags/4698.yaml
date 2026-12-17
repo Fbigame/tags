@@ -4,7 +4,7 @@ slug: tag-4698
 value:
   type: boolean
 
-description: <TODO>
+description: 仅出现于恶鳞寿司卷等实体的标记。
 
 appearInStaticData: true
 firstSeenBuild: 239550

@@ -5,7 +5,7 @@ enumName: DIVINE_SHIELD_DAMAGE
 value:
   type: unknown
 
-description: <TODO>
+description: 圣盾承受的伤害值。
 
 appearInStaticData: false
 firstSeenBuild: 217964

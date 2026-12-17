@@ -4,6 +4,8 @@ slug: tag-1557
 value:
   type: unknown
 
+description: 仅出现于[左膀右臂]相关实体的标记。
+
 mode: bgs
 
 appearInStaticData: true

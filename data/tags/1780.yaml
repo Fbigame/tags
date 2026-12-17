@@ -5,7 +5,7 @@ enumName: NUM_SPELLS_PLAYED_THIS_GAME
 value:
   type: unknown
 
-description: <TODO>
+description: 本局累计施放法术数。
 
 appearInStaticData: false
 firstSeenBuild: 65614

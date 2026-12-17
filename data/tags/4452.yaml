@@ -5,7 +5,7 @@ enumName: PET_LEVELOVERRIDE
 value:
   type: unknown
 
-description: <TODO>
+description: 宠物等级覆盖。
 
 appearInStaticData: false
 firstSeenBuild: 229984

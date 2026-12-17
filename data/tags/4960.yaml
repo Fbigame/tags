@@ -5,6 +5,6 @@ enumName: OBJECTIVE_COUNTDOWN
 value:
   type: unknown
 
-description: <TODO>
+description: 目标倒计时。
 
 appearInStaticData: true

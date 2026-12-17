@@ -5,7 +5,7 @@ enumName: SIDEKICK_HERO_POWER
 value:
   type: unknown
 
-description: <TODO>
+description: 助手英雄技能。
 
 appearInStaticData: false
 firstSeenBuild: 32708

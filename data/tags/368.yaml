@@ -5,7 +5,7 @@ enumName: NUM_MINIONS_PLAYER_KILLED_THIS_TURN
 value:
   type: unknown
 
-description: <TODO>
+description: 本回合玩家随从被消灭数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

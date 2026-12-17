@@ -5,7 +5,7 @@ enumName: OFF_HAND_WEAPON_ENTITY
 value:
   type: unknown
 
-description: <TODO>
+description: 副手武器实体 id（佣兵/双武器机制）。
 
 appearInStaticData: false
 firstSeenBuild: 221175

@@ -5,7 +5,7 @@ enumName: BACON_DUMMY_PLAYER
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋虚拟玩家（战棋中的假想敌/占位玩家）。
 
 appearInStaticData: false
 firstSeenBuild: 35747

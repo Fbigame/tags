@@ -5,7 +5,7 @@ enumName: SPELL_SHIELD
 value:
   type: unknown
 
-description: <TODO>
+description: 法术护盾（抵挡下一次法术）。
 
 appearInStaticData: false
 firstSeenBuild: 237510

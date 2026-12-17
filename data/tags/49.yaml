@@ -26,7 +26,7 @@ value:
     - value: 9
       name: COSMETIC
 
-description: <TODO>
+description: 实体所在区域枚举。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -5,7 +5,7 @@ enumName: NEXT_OPPONENT_PLAYER_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 下一个对手玩家 id（战棋对阵匹配结果）。
 
 appearInStaticData: false
 firstSeenBuild: 35747

@@ -5,7 +5,7 @@ enumName: GAME_SEED
 value:
   type: unknown
 
-description: <TODO>
+description: 对局随机种子。
 
 appearInStaticData: false
 firstSeenBuild: 93227

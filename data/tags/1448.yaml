@@ -5,7 +5,7 @@ enumName: DISABLE_TURN_INDICATORS
 value:
   type: unknown
 
-description: <TODO>
+description: 禁用回合指示器。
 
 appearInStaticData: false
 firstSeenBuild: 35747

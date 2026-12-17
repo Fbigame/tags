@@ -5,7 +5,7 @@ enumName: CANT_BE_ATTACKED
 value:
   type: unknown
 
-description: <TODO>
+description: 不可被攻击。
 
 appearInStaticData: false
 firstSeenBuild: 13921

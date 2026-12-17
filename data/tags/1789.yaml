@@ -5,7 +5,7 @@ enumName: BACON_COMEONECOMEALL
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋英雄技能内部标记（come one come all）。
 
 appearInStaticData: false
 firstSeenBuild: 65614

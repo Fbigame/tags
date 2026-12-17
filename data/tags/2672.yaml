@@ -5,7 +5,7 @@ enumName: NON_KEYWORD_SPELLBURST
 value:
   type: unknown
 
-description: <TODO>
+description: 非关键字法术迸发。
 
 appearInStaticData: false
 firstSeenBuild: 145077

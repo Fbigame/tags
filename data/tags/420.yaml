@@ -5,7 +5,7 @@ enumName: ELECTRIC_CHARGE_LEVEL
 value:
   type: unknown
 
-description: <TODO>
+description: 电能充能等级（砰砰计划实验室相关内部字段）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

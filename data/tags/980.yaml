@@ -5,7 +5,7 @@ enumName: PUZZLE_PROGRESS
 value:
   type: unknown
 
-description: <TODO>
+description: 谜题当前进度。
 
 appearInStaticData: false
 firstSeenBuild: 25770

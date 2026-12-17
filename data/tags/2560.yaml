@@ -4,6 +4,8 @@ slug: tag-2560
 value:
   type: unknown
 
+description: 纳迦征服内部标记。
+
 mode: bgs
 
 appearInStaticData: true

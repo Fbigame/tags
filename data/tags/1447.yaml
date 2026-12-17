@@ -5,7 +5,7 @@ enumName: PLAYER_TRIPLES
 value:
   type: unknown
 
-description: <TODO>
+description: 玩家三连次数（战棋）。
 
 appearInStaticData: false
 firstSeenBuild: 35747

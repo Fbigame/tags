@@ -5,7 +5,7 @@ enumName: BACON_HERO_EARLY_ACCESS
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋英雄提前体验。
 
 appearInStaticData: false
 firstSeenBuild: 47374

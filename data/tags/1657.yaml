@@ -5,7 +5,7 @@ enumName: LETTUCE_SELECTED_TARGET
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵已选择的目标。
 
 appearInStaticData: false
 firstSeenBuild: 93227

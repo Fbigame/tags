@@ -5,7 +5,7 @@ enumName: MAXHANDSIZE
 value:
   type: unknown
 
-description: <TODO>
+description: 手牌上限（默认 10）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

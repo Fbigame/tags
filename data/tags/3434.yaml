@@ -5,7 +5,7 @@ enumName: CREATED_BY_GIGANTIFY
 value:
   type: unknown
 
-description: <TODO>
+description: 巨化。
 
 appearInStaticData: false
 firstSeenBuild: 198933

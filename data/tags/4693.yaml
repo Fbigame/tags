@@ -5,7 +5,7 @@ enumName: IS_USING_DISGUISED_OPTION
 value:
   type: unknown
 
-description: <TODO>
+description: 正在使用伪装选项。
 
 appearInStaticData: false
 firstSeenBuild: 245258

@@ -5,7 +5,7 @@ enumName: LETTUCE_EQUIPMENT_ID
 value:
   type: unknown
 
-description: <TODO>
+description: 佣兵装备 id。
 
 appearInStaticData: false
 firstSeenBuild: 93227

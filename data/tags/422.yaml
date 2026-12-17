@@ -5,7 +5,7 @@ enumName: DONT_SHOW_IMMUNE
 value:
   type: unknown
 
-description: <TODO>
+description: 免疫但不显示免疫提示（视觉控制）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

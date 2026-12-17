@@ -5,6 +5,6 @@ enumName: MADNESS
 value:
   type: unknown
 
-description: <TODO>
+description: 疯狂（状态/机制标记）。
 
 appearInStaticData: true

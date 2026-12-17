@@ -5,7 +5,7 @@ enumName: BG_COMBAT_SPEED_ATTACKS_REMAINING_BEFORE_SLOW_DOWN_MIN
 value:
   type: unknown
 
-description: <TODO>
+description: 起始/加速/减速/最大速度/降速前剩余攻击数（min/max）。
 
 appearInStaticData: false
 firstSeenBuild: 216423

@@ -5,7 +5,7 @@ enumName: BACON_HERO_SECOND_TRINKET_LEADERBOARD_SDN3
 value:
   type: unknown
 
-description: <TODO>
+description: 酒馆战棋第二件饰品的 SDN3 排行榜展示参数。
 
 appearInStaticData: false
 firstSeenBuild: 219846

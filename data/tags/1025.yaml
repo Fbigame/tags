@@ -5,7 +5,7 @@ enumName: NUM_HERO_POWER_DAMAGE_THIS_GAME
 value:
   type: unknown
 
-description: <TODO>
+description: 本局英雄技能造成的总伤害。
 
 appearInStaticData: false
 firstSeenBuild: 27845

@@ -5,7 +5,7 @@ enumName: SUPPRESS_DEATH_SOUND
 value:
   type: unknown
 
-description: <TODO>
+description: 静音死亡音效（视觉/听觉控制）。
 
 appearInStaticData: false
 firstSeenBuild: 23966

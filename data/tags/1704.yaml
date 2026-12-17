@@ -5,7 +5,7 @@ enumName: LETTUCE_MAX_IN_PLAY_MERCENARIES
 value:
   type: unknown
 
-description: <TODO>
+description: 场上佣兵数量上限。
 
 appearInStaticData: false
 firstSeenBuild: 93227

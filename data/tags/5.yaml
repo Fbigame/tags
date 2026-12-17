@@ -5,7 +5,7 @@ enumName: TAG_SCRIPT_DATA_ENT_2
 value:
   type: unknown
 
-description: <TODO>
+description: 效果脚本传递的第二个实体引用槽（存 entity id）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

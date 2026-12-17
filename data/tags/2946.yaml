@@ -5,7 +5,7 @@ enumName: HIDDEN_CHOICE_OVERRIDE
 value:
   type: unknown
 
-description: <TODO>
+description: 隐藏选项覆盖。
 
 appearInStaticData: false
 firstSeenBuild: 170824

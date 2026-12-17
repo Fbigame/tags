@@ -5,7 +5,7 @@ enumName: CAST_RANDOM_SPELLS
 value:
   type: unknown
 
-description: <TODO>
+description: "施放随机法术（\"随机施放\"状态）。"
 
 appearInStaticData: false
 firstSeenBuild: 13921

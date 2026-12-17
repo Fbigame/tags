@@ -5,7 +5,7 @@ enumName: BACON_GLOBAL_ANOMALY_DBID
 value:
   type: unknown
 
-description: <TODO>
+description: 战棋全局异变卡 dbf id。
 
 appearInStaticData: false
 firstSeenBuild: 183876
