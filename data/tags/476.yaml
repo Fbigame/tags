@@ -3,7 +3,7 @@ slug: multiple-classes
 enumName: MULTIPLE_CLASSES
 
 value:
-  type: unknown
+  type: bitmask
 
 description: 多职业(dec2bin)
 

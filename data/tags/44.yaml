@@ -3,7 +3,7 @@ slug: damage
 enumName: DAMAGE
 
 value:
-  type: unknown
+  type: number
 
 description: 实体当前累积的伤害（满血 - 已扣血）。
 

@@ -3,7 +3,7 @@ slug: bacon-hero-quest-reward-database-id
 enumName: BACON_HERO_QUEST_REWARD_DATABASE_ID
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 酒馆战棋英雄任务奖励卡牌的 ID。
 

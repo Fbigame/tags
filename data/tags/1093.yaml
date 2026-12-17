@@ -3,7 +3,7 @@ slug: customtext1
 enumName: CUSTOMTEXT1
 
 value:
-  type: unknown
+  type: localizedString
 
 description: 动态拼装卡牌文本的参数引用。
 

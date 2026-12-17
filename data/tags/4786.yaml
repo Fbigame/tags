@@ -3,7 +3,7 @@ slug: activatable-minion
 enumName: ACTIVATABLE_MINION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 可激活的随从。
 

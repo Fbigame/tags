@@ -3,7 +3,7 @@ slug: current-spellpower-frost
 enumName: CURRENT_SPELLPOWER_FROST
 
 value:
-  type: unknown
+  type: boolean
 
 description: 当前冰霜法术伤害
 

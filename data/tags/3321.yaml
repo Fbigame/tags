@@ -3,7 +3,7 @@ slug: bacon-pass-tooltip
 enumName: BACON_PASS_TOOLTIP
 
 value:
-  type: unknown
+  type: boolean
 
 description: 传递
 mode: bgs

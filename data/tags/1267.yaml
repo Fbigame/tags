@@ -3,7 +3,7 @@ slug: empower-warlock
 enumName: EMPOWER_WARLOCK
 
 value:
-  type: unknown
+  type: number
 
 description: 祈求：术士
 

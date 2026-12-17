@@ -2,7 +2,7 @@ id: 3062
 slug: tag-3062
 
 value:
-  type: unknown
+  type: number
 
 description: 惊喜元素三连关联种族
 mode: bgs

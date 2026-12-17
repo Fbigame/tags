@@ -3,7 +3,7 @@ slug: dont-show-in-history
 enumName: DONT_SHOW_IN_HISTORY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不显示在历史记录
 

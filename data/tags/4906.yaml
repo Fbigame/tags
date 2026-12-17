@@ -3,7 +3,7 @@ slug: bacon-evolution-card-overwrite-atk
 enumName: BACON_EVOLUTION_CARD_OVERWRITE_ATK
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋进化卡牌文本覆盖攻击力。
 

@@ -3,7 +3,7 @@ slug: craftable-first-half-dbid
 enumName: CRAFTABLE_FIRST_HALF_DBID
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 可合成卡牌前半部分的 DBF ID。
 

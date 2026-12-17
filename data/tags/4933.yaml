@@ -3,7 +3,7 @@ slug: bacon-mystery-attack-in-card-export
 enumName: BACON_MYSTERY_ATTACK_IN_CARD_EXPORT
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 输出问号攻击力
 

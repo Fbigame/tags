@@ -2,7 +2,7 @@ id: 3385
 slug: tag-3385
 
 value:
-  type: unknown
+  type: boolean
 
 description: 远古回响内部标记。
 

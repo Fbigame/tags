@@ -3,7 +3,7 @@ slug: bacon-won-last-combat
 enumName: BACON_WON_LAST_COMBAT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 上一场战斗获胜（战棋）。
 

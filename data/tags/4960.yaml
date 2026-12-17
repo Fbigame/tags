@@ -3,7 +3,7 @@ slug: objective-countdown
 enumName: OBJECTIVE_COUNTDOWN
 
 value:
-  type: unknown
+  type: number
 
 description: 目标倒计时。
 

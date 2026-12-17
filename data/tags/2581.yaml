@@ -2,7 +2,7 @@ id: 2581
 slug: tag-2581
 
 value:
-  type: unknown
+  type: boolean
 
 description: 限制与高难度任务组合
 mode: bgs

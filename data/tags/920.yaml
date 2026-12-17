@@ -3,7 +3,7 @@ slug: enable-health-display
 enumName: ENABLE_HEALTH_DISPLAY
 
 value:
-  type: unknown
+  type: enum
 
 description: 启用显示生命值
 

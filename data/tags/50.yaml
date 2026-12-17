@@ -3,7 +3,7 @@ slug: controller
 enumName: CONTROLLER
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 当前控制者（玩家 id）。
 

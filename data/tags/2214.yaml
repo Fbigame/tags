@@ -3,7 +3,7 @@ slug: lettuce-bleed
 enumName: LETTUCE_BLEED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 流血
 mode: merc

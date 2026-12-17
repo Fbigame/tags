@@ -3,7 +3,7 @@ slug: protoss
 enumName: PROTOSS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 星灵
 

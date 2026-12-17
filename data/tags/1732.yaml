@@ -3,7 +3,7 @@ slug: lettuce-skip-mercenary-reserve
 enumName: LETTUCE_SKIP_MERCENARY_RESERVE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 跳过佣兵预备队。
 

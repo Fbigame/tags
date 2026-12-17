@@ -3,7 +3,7 @@ slug: num-turns-last-affected-by
 enumName: NUM_TURNS_LAST_AFFECTED_BY
 
 value:
-  type: unknown
+  type: number
 
 description: 被最后影响者影响的回合数。
 

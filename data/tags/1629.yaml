@@ -3,7 +3,7 @@ slug: bacon-mukla-banana-spawn-count
 enumName: BACON_MUKLA_BANANA_SPAWN_COUNT
 
 value:
-  type: unknown
+  type: number
 
 description: 战棋穆克拉香蕉生成数量。
 

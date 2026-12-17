@@ -3,7 +3,7 @@ slug: lettuce-show-opposing-fake-hand
 enumName: LETTUCE_SHOW_OPPOSING_FAKE_HAND
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵显示对手假手牌。
 

@@ -3,7 +3,7 @@ slug: silver-hand-recruit-hp-buff
 enumName: SILVER_HAND_RECRUIT_HP_BUFF
 
 value:
-  type: unknown
+  type: number
 
 description: 白银之手新兵生命值增益。
 

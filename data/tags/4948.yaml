@@ -3,7 +3,7 @@ slug: uldir-quarantine-pip-blood
 enumName: ULDIR_QUARANTINE_PIP_BLOOD
 
 value:
-  type: unknown
+  type: number
 
 description: 奥杜尔检疫追踪器与血/冰/邪计数点。
 

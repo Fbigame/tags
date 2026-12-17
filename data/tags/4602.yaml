@@ -3,7 +3,7 @@ slug: herald-colossal-premium
 enumName: HERALD_COLOSSAL_PREMIUM
 
 value:
-  type: unknown
+  type: boolean
 
 description: 先驱庞大肢体金色版。
 

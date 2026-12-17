@@ -3,7 +3,7 @@ slug: bacon-override-bg-cost
 enumName: BACON_OVERRIDE_BG_COST
 
 value:
-  type: unknown
+  type: number
 
 description: 覆盖酒馆战棋费用。
 

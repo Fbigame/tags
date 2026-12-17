@@ -3,7 +3,7 @@ slug: suppress-all-summon-vo
 enumName: SUPPRESS_ALL_SUMMON_VO
 
 value:
-  type: unknown
+  type: boolean
 
 description: "标记一张随从卡牌的召唤语音不播放召唤台词、不播放召唤音效"
 

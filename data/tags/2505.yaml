@@ -3,7 +3,7 @@ slug: immolating
 enumName: IMMOLATING
 
 value:
-  type: unknown
+  type: boolean
 
 description: "每回合升级，3回合后弃掉"
 

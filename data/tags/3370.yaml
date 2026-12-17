@@ -2,7 +2,7 @@ id: 3370
 slug: tag-3370
 
 value:
-  type: unknown
+  type: boolean
 
 description: 优先攻击可击杀目标。
 

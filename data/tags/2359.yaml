@@ -3,7 +3,7 @@ slug: bacon-spellcraft-id
 enumName: BACON_SPELLCRAFT_ID
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 塑造法术
 mode: bgs

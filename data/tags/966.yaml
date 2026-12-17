@@ -3,7 +3,7 @@ slug: zombeast-debug-max-iterations
 enumName: ZOMBEAST_DEBUG_MAX_ITERATIONS
 
 value:
-  type: unknown
+  type: number
 
 description: 当前野兽 dbf id / 当前迭代 / 最大迭代。
 

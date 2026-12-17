@@ -3,7 +3,7 @@ slug: bmec-early-concede-warning-available
 enumName: BMEC_EARLY_CONCEDE_WARNING_AVAILABLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 提前认输警告可用。
 

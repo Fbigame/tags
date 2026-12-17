@@ -3,7 +3,7 @@ slug: bacon-deep-blue
 enumName: BACON_DEEP_BLUE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋深海蓝（英雄机制内部标记）。
 

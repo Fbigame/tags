@@ -3,7 +3,7 @@ slug: overload-owed
 enumName: OVERLOAD_OWED
 
 value:
-  type: unknown
+  type: number
 
 description: "OVERLOAD_OWED 是挂在 Player 实体上的\"过载欠费\"计数 tag"
 

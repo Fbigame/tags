@@ -3,7 +3,7 @@ slug: disable-nonhero-golden-animations
 enumName: DISABLE_NONHERO_GOLDEN_ANIMATIONS
 
 value:
-  type: unknown
+  type: number
 
 description: 禁用非英雄金色动画。
 

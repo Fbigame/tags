@@ -3,7 +3,7 @@ slug: dont-show-immune
 enumName: DONT_SHOW_IMMUNE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 免疫但不显示免疫提示（视觉控制）。
 

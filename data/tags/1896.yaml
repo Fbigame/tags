@@ -3,7 +3,7 @@ slug: ignore-deck-ruleset
 enumName: IGNORE_DECK_RULESET
 
 value:
-  type: unknown
+  type: boolean
 
 description: 忽略卡组规则集（可违反常规构建限制）。
 

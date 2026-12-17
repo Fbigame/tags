@@ -2,7 +2,7 @@ id: 3080
 slug: tag-3080
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 惊喜元素额外效果关联卡牌
 mode: bgs

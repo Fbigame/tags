@@ -2,7 +2,7 @@ id: 2028
 slug: tag-2028
 
 value:
-  type: unknown
+  type: boolean
 
 description: 赛丹相关内部标记。
 

@@ -3,7 +3,7 @@ slug: bacon-died-last-combat-hint
 enumName: BACON_DIED_LAST_COMBAT_HINT
 
 value:
-  type: unknown
+  type: number
 
 description: 上场战斗中死亡
 mode: bgs

@@ -3,7 +3,7 @@ slug: bg-combat-speed-max-speed
 enumName: BG_COMBAT_SPEED_MAX_SPEED
 
 value:
-  type: unknown
+  type: number
 
 description: 起始/加速/减速/最大速度/降速前剩余攻击数（min/max）。
 

@@ -3,7 +3,7 @@ slug: transform
 enumName: TRANSFORM
 
 value:
-  type: unknown
+  type: boolean
 
 description: 变形动作标记。
 

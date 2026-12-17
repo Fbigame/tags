@@ -3,7 +3,7 @@ slug: defending
 enumName: DEFENDING
 
 value:
-  type: unknown
+  type: boolean
 
 description: 当前被攻击的目标。
 

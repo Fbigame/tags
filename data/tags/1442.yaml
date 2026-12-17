@@ -3,7 +3,7 @@ slug: tech-level-mana-gem
 enumName: TECH_LEVEL_MANA_GEM
 
 value:
-  type: unknown
+  type: number
 
 description: 科技等级法力宝石（升级酒馆所需铸币的抽象）。
 

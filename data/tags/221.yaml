@@ -3,7 +3,7 @@ slug: cant-heal
 enumName: CANT_HEAL
 
 value:
-  type: unknown
+  type: boolean
 
 description: 此实体无法造成治疗。
 

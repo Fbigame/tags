@@ -3,7 +3,7 @@ slug: dont-suppress-keyword-vo
 enumName: DONT_SUPPRESS_KEYWORD_VO
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不静音关键字语音。
 

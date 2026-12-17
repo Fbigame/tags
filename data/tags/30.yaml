@@ -3,7 +3,7 @@ slug: player-id
 enumName: PLAYER_ID
 
 value:
-  type: unknown
+  type: number
 
 description: 玩家槽位编号（1/2）。
 

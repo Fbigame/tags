@@ -3,7 +3,7 @@ slug: bacon-pair-candidate
 enumName: BACON_PAIR_CANDIDATE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋配对候选（双打配对提示）。
 

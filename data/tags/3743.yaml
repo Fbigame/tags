@@ -3,7 +3,7 @@ slug: bacon-heropower-trinket-database-id
 enumName: BACON_HEROPOWER_TRINKET_DATABASE_ID
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 英雄技能饰品卡 id。
 

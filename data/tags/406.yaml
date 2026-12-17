@@ -3,7 +3,7 @@ slug: heropower-activations-this-turn
 enumName: HEROPOWER_ACTIVATIONS_THIS_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合英雄技能已使用次数。
 

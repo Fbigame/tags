@@ -3,7 +3,7 @@ slug: parent-card
 enumName: PARENT_CARD
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 衍生物/附属物所属的卡牌。
 

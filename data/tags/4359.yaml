@@ -3,7 +3,7 @@ slug: hamuul-requirement
 enumName: HAMUUL_REQUIREMENT
 
 value:
-  type: unknown
+  type: boolean
 
 description: "哈缪尔·构筑限制检测用"
 

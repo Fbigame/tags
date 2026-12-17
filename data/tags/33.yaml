@@ -3,7 +3,7 @@ slug: recently-arrived
 enumName: RECENTLY_ARRIVED
 
 value:
-  type: unknown
+  type: boolean
 
 description: "本回合中新进入战场的随从（呼应\"上回合/本回合入场\"类效果）。"
 

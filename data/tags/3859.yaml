@@ -3,7 +3,7 @@ slug: divine-shield-damage
 enumName: DIVINE_SHIELD_DAMAGE
 
 value:
-  type: unknown
+  type: number
 
 description: 圣盾承受的伤害值。
 

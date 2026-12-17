@@ -3,7 +3,7 @@ slug: cant-be-set-aside
 enumName: CANT_BE_SET_ASIDE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不可被移出游戏（受动）。
 

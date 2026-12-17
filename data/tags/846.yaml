@@ -3,7 +3,7 @@ slug: echo
 enumName: ECHO
 
 value:
-  type: unknown
+  type: boolean
 
 description: 回响
 

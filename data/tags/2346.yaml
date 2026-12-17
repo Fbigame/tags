@@ -3,7 +3,7 @@ slug: bacon-player-num-hero-buddies-gained
 enumName: BACON_PLAYER_NUM_HERO_BUDDIES_GAINED
 
 value:
-  type: unknown
+  type: number
 
 description: 玩家已获得英雄伙伴数。
 

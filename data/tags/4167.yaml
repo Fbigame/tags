@@ -3,7 +3,7 @@ slug: hamuul-active
 enumName: HAMUUL_ACTIVE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 哈缪尔激活。
 

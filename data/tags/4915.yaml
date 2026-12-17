@@ -3,7 +3,7 @@ slug: bacon-old-god-health
 enumName: BACON_OLD_GOD_HEALTH
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋古神生命值。
 

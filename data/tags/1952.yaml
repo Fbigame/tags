@@ -3,7 +3,7 @@ slug: spellpower-physical
 enumName: SPELLPOWER_PHYSICAL
 
 value:
-  type: boolean
+  type: number
 
 description: 物理派系当前法术伤害加成。
 

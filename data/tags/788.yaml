@@ -3,7 +3,7 @@ slug: disguised-twin
 enumName: DISGUISED_TWIN
 
 value:
-  type: unknown
+  type: boolean
 
 description: 一对卡中未揭示的那张（双子卡机制）。
 

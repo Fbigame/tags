@@ -3,7 +3,7 @@ slug: lettuce-controller
 enumName: LETTUCE_CONTROLLER
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 佣兵战纪控制器标记。
 

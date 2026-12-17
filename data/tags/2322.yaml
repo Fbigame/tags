@@ -3,7 +3,7 @@ slug: lettuce-elves
 enumName: LETTUCE_ELVES
 
 value:
-  type: unknown
+  type: boolean
 
 description: 精灵
 mode: merc

@@ -3,7 +3,7 @@ slug: empower-shaman
 enumName: EMPOWER_SHAMAN
 
 value:
-  type: unknown
+  type: number
 
 description: 祈求：萨满祭司
 

@@ -3,7 +3,7 @@ slug: bacon-mulligan-hero-reroll-active
 enumName: BACON_MULLIGAN_HERO_REROLL_ACTIVE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋换英雄重掷激活。
 

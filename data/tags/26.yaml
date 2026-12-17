@@ -3,7 +3,7 @@ slug: resources
 enumName: RESOURCES
 
 value:
-  type: unknown
+  type: number
 
 description: 法力水晶总量（本回合可用资源上限）。
 

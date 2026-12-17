@@ -3,7 +3,7 @@ slug: prepared
 enumName: PREPARED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 已准备。
 

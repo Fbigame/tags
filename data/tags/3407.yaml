@@ -3,7 +3,7 @@ slug: bacon-trinket
 enumName: BACON_TRINKET
 
 value:
-  type: unknown
+  type: boolean
 
 description: 饰品
 mode: bgs

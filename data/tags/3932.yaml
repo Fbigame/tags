@@ -3,7 +3,7 @@ slug: bacon-trigger-xy-stay
 enumName: BACON_TRIGGER_XY_STAY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 计数器持续倒数
 mode: bgs

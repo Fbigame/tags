@@ -2,7 +2,7 @@ id: 1203
 slug: tag-1203
 
 value:
-  type: unknown
+  type: number
 
 description: 冒险 Boss 难度参数（数值疑为 Boss 血量/难度档位）。
 

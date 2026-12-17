@@ -3,7 +3,7 @@ slug: pet-treats-fed
 enumName: PET_TREATS_FED
 
 value:
-  type: unknown
+  type: number
 
 description: 已喂食的宠物零食数。
 

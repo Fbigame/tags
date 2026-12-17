@@ -3,7 +3,7 @@ slug: zilliax-customizable-linked-functionalmoudle
 enumName: ZILLIAX_CUSTOMIZABLE_LINKED_FUNCTIONALMOUDLE
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 奇-3000外观对应模块
 

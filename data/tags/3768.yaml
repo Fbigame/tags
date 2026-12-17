@@ -2,7 +2,7 @@ id: 3768
 slug: tag-3768
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋内部标记。
 

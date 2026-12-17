@@ -3,7 +3,7 @@ slug: bacon-black-market-extra-chronum
 enumName: BACON_BLACK_MARKET_EXTRA_CHRONUM
 
 value:
-  type: unknown
+  type: number
 
 description: 战棋黑市额外克洛诺姆。
 

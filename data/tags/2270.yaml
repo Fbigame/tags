@@ -2,7 +2,7 @@ id: 2270
 slug: tag-2270
 
 value:
-  type: unknown
+  type: boolean
 
 description: 回合结束
 mode: merc

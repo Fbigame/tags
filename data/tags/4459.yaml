@@ -3,7 +3,7 @@ slug: prepare-revealed
 enumName: PREPARE_REVEALED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 准备已揭示。
 

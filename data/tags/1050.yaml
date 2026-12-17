@@ -3,7 +3,7 @@ slug: hide-out-of-cards-warning
 enumName: HIDE_OUT_OF_CARDS_WARNING
 
 value:
-  type: unknown
+  type: boolean
 
 description: "隐藏\"牌库空了\"警告。"
 

@@ -3,7 +3,7 @@ slug: bacon-show-refresh-left-banner
 enumName: BACON_SHOW_REFRESH_LEFT_BANNER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 显示刷新横幅
 mode: bgs

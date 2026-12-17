@@ -3,7 +3,7 @@ slug: num-turns-left
 enumName: NUM_TURNS_LEFT
 
 value:
-  type: unknown
+  type: number
 
 description: 剩余回合数（限时效果/抉择倒计时）。
 

@@ -2,7 +2,7 @@ id: 2787
 slug: tag-2787
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 磁力对应额外效果
 

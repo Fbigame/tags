@@ -3,7 +3,7 @@ slug: bacon-global-anomaly-dbid
 enumName: BACON_GLOBAL_ANOMALY_DBID
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 战棋全局异变卡 dbf id。
 

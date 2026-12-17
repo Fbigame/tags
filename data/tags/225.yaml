@@ -3,7 +3,7 @@ slug: cant-ready
 enumName: CANT_READY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不能被解除横置。
 

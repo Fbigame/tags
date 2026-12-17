@@ -3,7 +3,7 @@ slug: replace-nameplate
 enumName: REPLACE_NAMEPLATE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 替换名牌。
 

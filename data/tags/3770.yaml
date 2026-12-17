@@ -2,7 +2,7 @@ id: 3770
 slug: tag-3770
 
 value:
-  type: boolean
+  type: number
 
 description: 动态数值
 mode: bgs

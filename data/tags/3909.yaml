@@ -3,7 +3,7 @@ slug: bg-combat-speed-start-time
 enumName: BG_COMBAT_SPEED_START_TIME
 
 value:
-  type: unknown
+  type: number
 
 description: 起始/加速/减速/最大速度/降速前剩余攻击数（min/max）。
 

@@ -3,7 +3,7 @@ slug: low-health-threshold
 enumName: LOW_HEALTH_THRESHOLD
 
 value:
-  type: unknown
+  type: number
 
 description: "触发\"低血量\"判定条件的阈值。"
 

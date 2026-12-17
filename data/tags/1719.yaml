@@ -3,7 +3,7 @@ slug: transformed-from-card-visual-type
 enumName: TRANSFORMED_FROM_CARD_VISUAL_TYPE
 
 value:
-  type: unknown
+  type: enum
 
 description: 变形卡牌特效
 

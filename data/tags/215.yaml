@@ -3,7 +3,7 @@ slug: overload
 enumName: OVERLOAD
 
 value:
-  type: boolean
+  type: number
 
 description: "打出此卡牌时，下回合会锁定指定数量的法力水晶"
 

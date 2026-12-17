@@ -2,7 +2,7 @@ id: 3521
 slug: tag-3521
 
 value:
-  type: unknown
+  type: boolean
 
 description: "酒馆法术的引用"
 mode: bgs

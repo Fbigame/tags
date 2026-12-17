@@ -2,7 +2,7 @@ id: 2132
 slug: tag-2132
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅出现于{攻击}相关实体的标记。
 

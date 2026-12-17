@@ -2,7 +2,7 @@ id: 2721
 slug: tag-2721
 
 value:
-  type: unknown
+  type: boolean
 
 description: 金枪非法目标
 mode: bgs

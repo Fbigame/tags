@@ -2,7 +2,7 @@ id: 1958
 slug: tag-1958
 
 value:
-  type: unknown
+  type: number
 
 description: 推进战斗
 mode: pve

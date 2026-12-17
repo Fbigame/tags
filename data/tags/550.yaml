@@ -3,7 +3,7 @@ slug: shifting-weapon
 enumName: SHIFTING_WEAPON
 
 value:
-  type: unknown
+  type: boolean
 
 description: 形态会轮换的武器。
 

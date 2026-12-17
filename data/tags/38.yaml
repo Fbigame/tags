@@ -3,7 +3,7 @@ slug: attacking
 enumName: ATTACKING
 
 value:
-  type: unknown
+  type: boolean
 
 description: 正在攻击。
 

@@ -3,7 +3,7 @@ slug: created-by-gigantify
 enumName: CREATED_BY_GIGANTIFY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 巨化。
 

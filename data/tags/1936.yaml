@@ -3,7 +3,7 @@ slug: current-spellpower-arcane
 enumName: CURRENT_SPELLPOWER_ARCANE
 
 value:
-  type: unknown
+  type: number
 
 description: 奥术派系当前法术伤害加成。
 

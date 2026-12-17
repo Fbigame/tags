@@ -2,7 +2,7 @@ id: 4466
 slug: tag-4466
 
 value:
-  type: unknown
+  type: boolean
 
 description: 小型时空扭曲
 mode: bgs

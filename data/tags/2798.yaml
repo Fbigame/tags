@@ -3,7 +3,7 @@ slug: unplayable-visuals
 enumName: UNPLAYABLE_VISUALS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不可打出视觉（显示为灰色的视觉控制）。
 

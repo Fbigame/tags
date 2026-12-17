@@ -2,7 +2,7 @@ id: 4344
 slug: tag-4344
 
 value:
-  type: unknown
+  type: boolean
 
 description: "多次释放只能生效一次"
 mode: bgs

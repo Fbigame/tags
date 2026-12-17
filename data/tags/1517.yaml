@@ -3,7 +3,7 @@ slug: watermark-override-card-set
 enumName: WATERMARK_OVERRIDE_CARD_SET
 
 value:
-  type: unknown
+  type: enum
 
 description: 覆盖卡牌水印系列。
 

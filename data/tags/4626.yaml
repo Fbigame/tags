@@ -3,7 +3,7 @@ slug: should-track-deck-cost
 enumName: SHOULD_TRACK_DECK_COST
 
 value:
-  type: unknown
+  type: number
 
 description: 追踪构筑卡牌消耗
 

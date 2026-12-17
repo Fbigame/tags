@@ -3,7 +3,7 @@ slug: goldsparkles-hint
 enumName: GOLDSPARKLES_HINT
 
 value:
-  type: unknown
+  type: number
 
 description: 金色火花提示（金色卡牌提示）。
 

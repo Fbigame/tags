@@ -3,7 +3,7 @@ slug: spellpower
 enumName: SPELLPOWER
 
 value:
-  type: boolean
+  type: number
 
 description: "具有法强就会有这个tag"
 

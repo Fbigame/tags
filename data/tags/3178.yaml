@@ -3,7 +3,7 @@ slug: bacon-duo-passable
 enumName: BACON_DUO_PASSABLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 酒馆战棋双打可传递。
 

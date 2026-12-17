@@ -2,7 +2,7 @@ id: 2596
 slug: tag-2596
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅出现于[古]相关实体的标记。
 

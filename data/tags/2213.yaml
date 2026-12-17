@@ -3,7 +3,7 @@ slug: has-unholy-plague
 enumName: HAS_UNHOLY_PLAGUE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 实体身上带有邪瘟疫。
 

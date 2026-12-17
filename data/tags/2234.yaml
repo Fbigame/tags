@@ -2,7 +2,7 @@ id: 2234
 slug: tag-2234
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵无行动。
 

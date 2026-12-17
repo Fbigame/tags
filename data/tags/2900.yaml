@@ -2,7 +2,7 @@ id: 2900
 slug: tag-2900
 
 value:
-  type: boolean
+  type: number
 
 description: 畸变
 mode: bgs

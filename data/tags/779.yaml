@@ -3,7 +3,7 @@ slug: valeerashadow
 enumName: VALEERASHADOW
 
 value:
-  type: unknown
+  type: boolean
 
 description: 瓦莉拉的暗影（盗贼皮肤相关内部标记）。
 

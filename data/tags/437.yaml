@@ -3,7 +3,7 @@ slug: cast-random-spells
 enumName: CAST_RANDOM_SPELLS
 
 value:
-  type: unknown
+  type: boolean
 
 description: "施放随机法术（\"随机施放\"状态）。"
 

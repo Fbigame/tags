@@ -3,7 +3,7 @@ slug: additional-hero-power-index
 enumName: ADDITIONAL_HERO_POWER_INDEX
 
 value:
-  type: unknown
+  type: number
 
 description: 额外英雄技能序号。
 

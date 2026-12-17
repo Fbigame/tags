@@ -2,7 +2,7 @@ id: 3096
 slug: tag-3096
 
 value:
-  type: unknown
+  type: boolean
 
 description: 部分 战斗开始时
 mode: bgs

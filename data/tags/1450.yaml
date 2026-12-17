@@ -2,7 +2,7 @@ id: 1450
 slug: tag-1450
 
 value:
-  type: unknown
+  type: boolean
 
 description: by Spell Damage受法术伤害加成影响
 

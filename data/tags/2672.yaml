@@ -3,7 +3,7 @@ slug: non-keyword-spellburst
 enumName: NON_KEYWORD_SPELLBURST
 
 value:
-  type: unknown
+  type: boolean
 
 description: 非关键字法术迸发。
 

@@ -3,7 +3,7 @@ slug: ai-makes-decisions-for-player
 enumName: AI_MAKES_DECISIONS_FOR_PLAYER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 替玩家做决定（托管/AI 对战模式）。
 

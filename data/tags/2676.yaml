@@ -3,7 +3,7 @@ slug: secret-locked
 enumName: SECRET_LOCKED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 奥秘锁定（暂不触发的奥秘）。
 

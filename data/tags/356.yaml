@@ -3,7 +3,7 @@ slug: spellpower-double
 enumName: SPELLPOWER_DOUBLE
 
 value:
-  type: unknown
+  type: number
 
 description: 法术伤害加成翻倍。
 

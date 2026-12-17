@@ -2,7 +2,7 @@ id: 4953
 slug: tag-4953
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅出现于一些发动牌等实体的标记。
 

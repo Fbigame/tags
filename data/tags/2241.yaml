@@ -3,7 +3,7 @@ slug: lettuce-start-of-game-ability
 enumName: LETTUCE_START_OF_GAME_ABILITY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 对战开始时
 mode: merc

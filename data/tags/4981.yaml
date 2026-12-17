@@ -3,7 +3,7 @@ slug: yogg-fog
 enumName: YOGG_FOG
 
 value:
-  type: unknown
+  type: boolean
 
 description: 尤格萨隆迷雾。
 

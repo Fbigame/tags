@@ -3,7 +3,7 @@ slug: bacon-hero-heropower-quest-reward-completed
 enumName: BACON_HERO_HEROPOWER_QUEST_REWARD_COMPLETED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 酒馆战棋英雄技能任务奖励是否已完成。
 

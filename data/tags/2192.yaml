@@ -3,7 +3,7 @@ slug: resources-blood
 enumName: RESOURCES_BLOOD
 
 value:
-  type: unknown
+  type: number
 
 description: 死亡骑士血符文资源的当前值。
 

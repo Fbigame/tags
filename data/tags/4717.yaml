@@ -3,7 +3,7 @@ slug: godfrey-overdraw-protection
 enumName: GODFREY_OVERDRAW_PROTECTION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 戈弗雷爆牌保护。
 

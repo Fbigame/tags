@@ -3,7 +3,7 @@ slug: max-excavate-tier
 enumName: MAX_EXCAVATE_TIER
 
 value:
-  type: unknown
+  type: number
 
 description: 挖掘层数上限。
 

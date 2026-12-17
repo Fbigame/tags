@@ -3,7 +3,7 @@ slug: card-target
 enumName: CARD_TARGET
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 打出时指定的目标实体 id。
 

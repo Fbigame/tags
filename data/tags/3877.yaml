@@ -3,7 +3,7 @@ slug: bacon-locked-mulligan-hero
 enumName: BACON_LOCKED_MULLIGAN_HERO
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋锁定换英雄。
 

@@ -3,7 +3,7 @@ slug: all-healing-double
 enumName: ALL_HEALING_DOUBLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 所有治疗效果翻倍。
 

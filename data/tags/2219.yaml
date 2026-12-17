@@ -3,7 +3,7 @@ slug: lettuce-keyword-critical-damage
 enumName: LETTUCE_KEYWORD_CRITICAL_DAMAGE
 
 value:
-  type: unknown
+  type: number
 
 description: 暴击伤害
 mode: merc

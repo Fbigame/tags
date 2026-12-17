@@ -3,7 +3,7 @@ slug: heroic-hero-power
 enumName: HEROIC_HERO_POWER
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: "BOSS在冒险模式英雄难度下的技能牌 ID"
 

@@ -3,7 +3,7 @@ slug: lettuce-disable-auto-select-next-merc
 enumName: LETTUCE_DISABLE_AUTO_SELECT_NEXT_MERC
 
 value:
-  type: unknown
+  type: boolean
 
 description: 禁用自动选择下一佣兵。
 

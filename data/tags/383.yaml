@@ -3,7 +3,7 @@ slug: steady-shot-can-target
 enumName: STEADY_SHOT_CAN_TARGET
 
 value:
-  type: unknown
+  type: boolean
 
 description: 猎人技能可打随从的标记。
 

@@ -3,7 +3,7 @@ slug: skip-armor-animation
 enumName: SKIP_ARMOR_ANIMATION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 跳过护甲动画
 

@@ -3,7 +3,7 @@ slug: bacon-timewarp-turn1-tooltip
 enumName: BACON_TIMEWARP_TURN1_TOOLTIP
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋时光扭曲第 1 回合提示文本。
 

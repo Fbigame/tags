@@ -3,7 +3,7 @@ slug: zilliax-customizable-saved-version
 enumName: ZILLIAX_CUSTOMIZABLE_SAVED_VERSION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 泽瑞克斯自定义已保存版本。
 

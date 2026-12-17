@@ -2,7 +2,7 @@ id: 2641
 slug: tag-2641
 
 value:
-  type: unknown
+  type: boolean
 
 description: 奖励
 mode: bgs

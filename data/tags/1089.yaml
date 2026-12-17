@@ -3,7 +3,7 @@ slug: quest-reward-database-id
 enumName: QUEST_REWARD_DATABASE_ID
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 任务奖励
 

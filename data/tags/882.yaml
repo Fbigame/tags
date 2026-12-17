@@ -3,7 +3,7 @@ slug: extra-deathrattles-base
 enumName: EXTRA_DEATHRATTLES_BASE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 额外亡语
 

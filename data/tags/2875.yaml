@@ -3,7 +3,7 @@ slug: bacon-putricides-creation-tooltip
 enumName: BACON_PUTRICIDES_CREATION_TOOLTIP
 
 value:
-  type: unknown
+  type: boolean
 
 description: "普崔塞德的作品"
 mode: bgs

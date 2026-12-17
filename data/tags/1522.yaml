@@ -3,7 +3,7 @@ slug: bacon-in-combat-phase
 enumName: BACON_IN_COMBAT_PHASE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋处于战斗阶段。
 

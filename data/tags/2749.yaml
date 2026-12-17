@@ -3,7 +3,7 @@ slug: bacon-hero-heropower-reward-card-dbid
 enumName: BACON_HERO_HEROPOWER_REWARD_CARD_DBID
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 英雄技能奖励卡 id。
 

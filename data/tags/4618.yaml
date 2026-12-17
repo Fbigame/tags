@@ -2,7 +2,7 @@ id: 4618
 slug: tag-4618
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 仅出现于古言术等实体的标记。
 

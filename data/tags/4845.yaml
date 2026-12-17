@@ -3,7 +3,7 @@ slug: bacon-dark-gifts-active
 enumName: BACON_DARK_GIFTS_ACTIVE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋黑暗赠礼激活。
 

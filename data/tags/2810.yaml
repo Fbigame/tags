@@ -3,7 +3,7 @@ slug: mercenaries-treasure-scale-level
 enumName: MERCENARIES_TREASURE_SCALE_LEVEL
 
 value:
-  type: unknown
+  type: number
 
 description: 佣兵宝藏规模等级。
 

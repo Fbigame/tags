@@ -3,7 +3,7 @@ slug: has-dark-gift
 enumName: HAS_DARK_GIFT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 具有黑暗之赐
 

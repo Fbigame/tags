@@ -3,7 +3,7 @@ slug: ai-one-shot-kill
 enumName: AI_ONE_SHOT_KILL
 
 value:
-  type: unknown
+  type: boolean
 
 description: 冒险模式 AI 优先用此牌斩杀的指令。
 

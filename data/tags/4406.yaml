@@ -3,7 +3,7 @@ slug: nozdormu-hint
 enumName: NOZDORMU_HINT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 诺兹多姆（时光回溯）相关提示标记。
 

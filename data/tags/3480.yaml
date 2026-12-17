@@ -3,7 +3,7 @@ slug: player-abandoned-by-teammate
 enumName: PLAYER_ABANDONED_BY_TEAMMATE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 玩家被队友抛弃（双打退赛处理）。
 

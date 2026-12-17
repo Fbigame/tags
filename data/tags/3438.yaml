@@ -3,7 +3,7 @@ slug: suppress-hero-standard-summon-fx
 enumName: SUPPRESS_HERO_STANDARD_SUMMON_FX
 
 value:
-  type: unknown
+  type: boolean
 
 description: 抑制英雄标准召唤特效。
 

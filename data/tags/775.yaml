@@ -3,7 +3,7 @@ slug: off-hand-weapon-entity
 enumName: OFF_HAND_WEAPON_ENTITY
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 副手武器实体 id（佣兵/双武器机制）。
 

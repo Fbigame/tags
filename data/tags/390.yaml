@@ -3,7 +3,7 @@ slug: can-summon-maxplusone-minion
 enumName: CAN_SUMMON_MAXPLUSONE_MINION
 
 value:
-  type: unknown
+  type: number
 
 description: 场上随从上限+1。
 

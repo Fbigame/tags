@@ -3,7 +3,7 @@ slug: lettuce-ability-owner
 enumName: LETTUCE_ABILITY_OWNER
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 佣兵技能所属者。
 

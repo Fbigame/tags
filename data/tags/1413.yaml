@@ -2,7 +2,7 @@ id: 1413
 slug: tag-1413
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 视为复制
 

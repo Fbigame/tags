@@ -3,7 +3,7 @@ slug: bacon-hero-heropower-quest-reward-sdn1
 enumName: BACON_HERO_HEROPOWER_QUEST_REWARD_SDN1
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 酒馆战棋英雄技能任务奖励的 SDN1 展示参数。
 

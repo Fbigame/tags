@@ -2,7 +2,7 @@ id: 4021
 slug: tag-4021
 
 value:
-  type: unknown
+  type: boolean
 
 description: 开局选择随从。
 

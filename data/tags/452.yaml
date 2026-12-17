@@ -3,7 +3,7 @@ slug: score-labelid-2
 enumName: SCORE_LABELID_2
 
 value:
-  type: unknown
+  type: number
 
 description: 计分标签 id 2。
 

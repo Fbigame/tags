@@ -3,7 +3,7 @@ slug: num-cards-played-this-turn
 enumName: NUM_CARDS_PLAYED_THIS_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合已打出的牌数。
 

@@ -3,7 +3,7 @@ slug: use-discover-visuals
 enumName: USE_DISCOVER_VISUALS
 
 value:
-  type: unknown
+  type: boolean
 
 description: "此 tag 标记一张卡牌应使用\"发现\"UI（三选一界面）展示选择效果"
 

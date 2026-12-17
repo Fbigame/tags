@@ -3,7 +3,7 @@ slug: cares-about-imbue-cards
 enumName: CARES_ABOUT_IMBUE_CARDS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 灌注相关
 

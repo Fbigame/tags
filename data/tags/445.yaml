@@ -3,7 +3,7 @@ slug: seen-cthun
 enumName: SEEN_CTHUN
 
 value:
-  type: unknown
+  type: boolean
 
 description: 已见到克苏恩强化完成（客户端展示标记）。
 

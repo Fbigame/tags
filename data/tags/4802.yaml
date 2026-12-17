@@ -3,7 +3,7 @@ slug: sideboard-cards-count-as-max
 enumName: SIDEBOARD_CARDS_COUNT_AS_MAX
 
 value:
-  type: unknown
+  type: boolean
 
 description: 附加栏卡牌数量视为最大
 

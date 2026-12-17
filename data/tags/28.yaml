@@ -3,7 +3,7 @@ slug: maxhandsize
 enumName: MAXHANDSIZE
 
 value:
-  type: unknown
+  type: number
 
 description: 手牌上限（默认 10）。
 

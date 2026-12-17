@@ -3,7 +3,7 @@ slug: times-been-transformed
 enumName: TIMES_BEEN_TRANSFORMED
 
 value:
-  type: unknown
+  type: number
 
 description: 被变形次数。
 

@@ -3,7 +3,7 @@ slug: next-opponent-player-id
 enumName: NEXT_OPPONENT_PLAYER_ID
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 下一个对手玩家 id（战棋对阵匹配结果）。
 

@@ -3,7 +3,7 @@ slug: elemental-powered-up
 enumName: ELEMENTAL_POWERED_UP
 
 value:
-  type: unknown
+  type: boolean
 
 description: "上场条件满足（\"上回合打过元素牌\"）。"
 

@@ -3,7 +3,7 @@ slug: ignore-hide-stats-for-big-card
 enumName: IGNORE_HIDE_STATS_FOR_BIG_CARD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 隐藏“巨大”卡牌属性(疑似废弃)
 

@@ -3,7 +3,7 @@ slug: show-discover-from-deck
 enumName: SHOW_DISCOVER_FROM_DECK
 
 value:
-  type: unknown
+  type: boolean
 
 description: "从牌库发现"
 

@@ -3,7 +3,7 @@ slug: bacon-show-overriden-minion-cost
 enumName: BACON_SHOW_OVERRIDEN_MINION_COST
 
 value:
-  type: unknown
+  type: number
 
 description: 战棋显示被覆盖的随从费用。
 

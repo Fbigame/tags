@@ -3,7 +3,7 @@ slug: shifting-top
 enumName: SHIFTING_TOP
 
 value:
-  type: unknown
+  type: number
 
 description: 变幻-顶部（变幻效果顶部槽）。
 

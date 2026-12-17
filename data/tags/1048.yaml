@@ -3,7 +3,7 @@ slug: whizbang-deck-id
 enumName: WHIZBANG_DECK_ID
 
 value:
-  type: unknown
+  type: deckId
 
 description: 奇瓦亚卡组 id（威兹班那套预设卡组编号）。
 

@@ -3,7 +3,7 @@ slug: extra-deathrattles-additional
 enumName: EXTRA_DEATHRATTLES_ADDITIONAL
 
 value:
-  type: unknown
+  type: number
 
 description: 额外亡语次数（附加分量）。
 

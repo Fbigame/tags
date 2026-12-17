@@ -3,7 +3,7 @@ slug: bacon-subset-aberration
 enumName: BACON_SUBSET_ABERRATION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 畸变怪卡池
 mode: bgs

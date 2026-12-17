@@ -3,7 +3,7 @@ slug: bacon-mystery-tier-in-card-export
 enumName: BACON_MYSTERY_TIER_IN_CARD_EXPORT
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 输出问号酒馆等级
 

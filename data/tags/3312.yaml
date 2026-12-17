@@ -2,7 +2,7 @@ id: 3312
 slug: tag-3312
 
 value:
-  type: unknown
+  type: number
 
 description: 废弃
 mode: bgs

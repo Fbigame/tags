@@ -3,7 +3,7 @@ slug: herald-colossal-amount
 enumName: HERALD_COLOSSAL_AMOUNT
 
 value:
-  type: unknown
+  type: number
 
 description: 先驱庞大肢体数量。
 

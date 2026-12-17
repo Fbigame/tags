@@ -3,7 +3,7 @@ slug: bacon-premium-free-rerolls
 enumName: BACON_PREMIUM_FREE_REROLLS
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋高级免费重掷次数。
 

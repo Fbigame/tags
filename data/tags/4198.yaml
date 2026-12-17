@@ -3,7 +3,7 @@ slug: bacon-tavern-spell-tooltip
 enumName: BACON_TAVERN_SPELL_TOOLTIP
 
 value:
-  type: unknown
+  type: string
 
 description: 酒馆战棋酒馆法术提示文本。
 

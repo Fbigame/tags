@@ -3,7 +3,7 @@ slug: show-sleep-zzz-override
 enumName: SHOW_SLEEP_ZZZ_OVERRIDE
 
 value:
-  type: unknown
+  type: boolean
 
 description: "显示\"沉睡\"ZZZ 覆盖。"
 

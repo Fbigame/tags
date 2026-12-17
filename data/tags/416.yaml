@@ -3,7 +3,7 @@ slug: shadowform
 enumName: SHADOWFORM
 
 value:
-  type: unknown
+  type: boolean
 
 description: 暗影形态（牧师英雄技能强化）。
 

@@ -3,7 +3,7 @@ slug: game-mode-button-is-exhaustable
 enumName: GAME_MODE_BUTTON_IS_EXHAUSTABLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 按钮有限使用
 

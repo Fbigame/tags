@@ -3,7 +3,7 @@ slug: last-affected-by
 enumName: LAST_AFFECTED_BY
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 最后一次改变此实体效果来源的实体 id。
 

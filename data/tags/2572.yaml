@@ -3,7 +3,7 @@ slug: copied-hint
 enumName: COPIED_HINT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 已复制提示。
 

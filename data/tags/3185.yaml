@@ -3,7 +3,7 @@ slug: is-using-pass-option
 enumName: IS_USING_PASS_OPTION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 正在使用跳过选项。
 

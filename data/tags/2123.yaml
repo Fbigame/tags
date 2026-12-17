@@ -3,7 +3,7 @@ slug: lettuce-overtime
 enumName: LETTUCE_OVERTIME
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵加时。
 

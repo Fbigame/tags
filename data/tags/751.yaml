@@ -3,7 +3,7 @@ slug: score-footerid
 enumName: SCORE_FOOTERID
 
 value:
-  type: unknown
+  type: number
 
 description: 计分界面脚注文本引用。
 

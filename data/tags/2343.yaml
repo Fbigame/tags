@@ -2,7 +2,7 @@ id: 2343
 slug: tag-2343
 
 value:
-  type: unknown
+  type: boolean
 
 description: 布鲁坎伙伴记忆
 mode: bgs

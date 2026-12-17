@@ -2,7 +2,7 @@ id: 4931
 slug: tag-4931
 
 value:
-  type: unknown
+  type: boolean
 
 description: 拼装-获取卡牌互斥
 

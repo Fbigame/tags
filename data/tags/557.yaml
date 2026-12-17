@@ -3,7 +3,7 @@ slug: treasure
 enumName: TREASURE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 冒险模式宝藏牌标记。
 

@@ -2,7 +2,7 @@ id: 3798
 slug: tag-3798
 
 value:
-  type: unknown
+  type: boolean
 
 description: "酒馆复生保留最大攻击力"
 mode: bgs

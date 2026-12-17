@@ -3,7 +3,7 @@ slug: num-spells-played-this-game
 enumName: NUM_SPELLS_PLAYED_THIS_GAME
 
 value:
-  type: unknown
+  type: number
 
 description: 本局累计施放法术数。
 

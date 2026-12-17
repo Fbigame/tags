@@ -3,7 +3,7 @@ slug: cant-be-healed
 enumName: CANT_BE_HEALED
 
 value:
-  type: unknown
+  type: number
 
 description: 不可被治疗。
 

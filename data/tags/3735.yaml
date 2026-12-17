@@ -2,7 +2,7 @@ id: 3735
 slug: tag-3735
 
 value:
-  type: unknown
+  type: boolean
 
 description: 临时复生附加效果
 mode: bgs

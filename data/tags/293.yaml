@@ -3,7 +3,7 @@ slug: morph
 enumName: MORPH
 
 value:
-  type: unknown
+  type: boolean
 
 description: "变形为指定随从的附加效果"
 

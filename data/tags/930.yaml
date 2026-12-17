@@ -3,7 +3,7 @@ slug: attackable-by-rush
 enumName: ATTACKABLE_BY_RUSH
 
 value:
-  type: unknown
+  type: boolean
 
 description: 突袭随从攻击此实体的标记（战棋嘲讽类扩展）。
 

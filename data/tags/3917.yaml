@@ -3,7 +3,7 @@ slug: unstable
 enumName: UNSTABLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不稳定。
 

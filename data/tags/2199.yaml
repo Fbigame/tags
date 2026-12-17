@@ -3,7 +3,7 @@ slug: cost-death
 enumName: COST_DEATH
 
 value:
-  type: unknown
+  type: number
 
 description: 死亡符文
 

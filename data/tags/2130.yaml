@@ -3,7 +3,7 @@ slug: bacon-companion-id
 enumName: BACON_COMPANION_ID
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 伙伴
 mode: bgs

@@ -3,7 +3,7 @@ slug: embrace-the-shadow
 enumName: EMBRACE_THE_SHADOW
 
 value:
-  type: unknown
+  type: boolean
 
 description: 拥抱暗影（牧师相关技能/形态标记）。
 

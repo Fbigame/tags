@@ -3,7 +3,7 @@ slug: taunt-ready
 enumName: TAUNT_READY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 嘲讽可用（横置状态下的嘲讽可视缓存）。
 

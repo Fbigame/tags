@@ -3,7 +3,7 @@ slug: cthun-ability4-used
 enumName: CTHUN_ABILITY4_USED
 
 value:
-  type: unknown
+  type: number
 
 description: 克苏恩技能 4 已使用。
 

@@ -3,7 +3,7 @@ slug: bacon-combat-phase-hero
 enumName: BACON_COMBAT_PHASE_HERO
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋战斗阶段英雄。
 

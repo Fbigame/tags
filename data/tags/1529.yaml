@@ -3,7 +3,7 @@ slug: force-no-custom-spells
 enumName: FORCE_NO_CUSTOM_SPELLS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 强制不使用自定义法术视觉。
 

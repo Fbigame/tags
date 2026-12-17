@@ -3,7 +3,7 @@ slug: use-fast-actor-transition-animations
 enumName: USE_FAST_ACTOR_TRANSITION_ANIMATIONS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 使用快速过场动画。
 

@@ -3,7 +3,7 @@ slug: activatable-minion-ability-used-2
 enumName: ACTIVATABLE_MINION_ABILITY_USED_2
 
 value:
-  type: unknown
+  type: number
 
 description: 可激活随从的第 2 个技能已使用。
 

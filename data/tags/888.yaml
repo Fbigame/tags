@@ -3,7 +3,7 @@ slug: phased-restart
 enumName: PHASED_RESTART
 
 value:
-  type: unknown
+  type: boolean
 
 description: 分阶段重开（冒险/战棋重开流程标记）。
 

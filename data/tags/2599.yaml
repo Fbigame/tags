@@ -2,7 +2,7 @@ id: 2599
 slug: tag-2599
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 技能
 mode: merc

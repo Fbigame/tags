@@ -3,7 +3,7 @@ slug: allow-move-minion
 enumName: ALLOW_MOVE_MINION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 允许拖动随从（战棋摆位）。
 

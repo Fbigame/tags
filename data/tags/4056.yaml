@@ -3,7 +3,7 @@ slug: agamaggan-curse
 enumName: AGAMAGGAN_CURSE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 阿加玛甘诅咒。
 

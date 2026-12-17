@@ -3,7 +3,7 @@ slug: end-of-turn-trigger
 enumName: END_OF_TURN_TRIGGER
 
 value:
-  type: unknown
+  type: number
 
 description: 回合结束效果
 mode: bgs

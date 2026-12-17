@@ -2,7 +2,7 @@ id: 758
 slug: tag-758
 
 value:
-  type: unknown
+  type: boolean
 
 description: 与晶化（Crystallized）相关的内部标记。
 

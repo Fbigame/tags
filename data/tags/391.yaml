@@ -3,7 +3,7 @@ slug: obfuscated
 enumName: OBFUSCATED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 文本待揭示（如发现/随机展示前隐藏真实文本）。
 

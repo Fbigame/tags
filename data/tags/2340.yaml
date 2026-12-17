@@ -3,7 +3,7 @@ slug: early-concede-popup-available
 enumName: EARLY_CONCEDE_POPUP_AVAILABLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 提前认输弹窗可用。
 

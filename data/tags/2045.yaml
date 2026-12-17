@@ -3,7 +3,7 @@ slug: is-using-trade-option
 enumName: IS_USING_TRADE_OPTION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 正在交易选项中。
 

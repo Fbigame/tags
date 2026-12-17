@@ -3,7 +3,7 @@ slug: bacon-subset-quillboar
 enumName: BACON_SUBSET_QUILLBOAR
 
 value:
-  type: unknown
+  type: boolean
 
 description: 野猪人卡池
 mode: bgs

@@ -3,7 +3,7 @@ slug: turn
 enumName: TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 当前回合数。
 

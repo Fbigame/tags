@@ -2,7 +2,7 @@ id: 974
 slug: tag-974
 
 value:
-  type: unknown
+  type: boolean
 
 description: "对手回合生效，冰封王座的服务端老代码在用这个tag大概"
 

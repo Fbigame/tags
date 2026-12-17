@@ -3,7 +3,7 @@ slug: team-id
 enumName: TEAM_ID
 
 value:
-  type: unknown
+  type: number
 
 description: 队伍编号（对战中同 PLAYER_ID 语义）。
 

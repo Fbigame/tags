@@ -3,7 +3,7 @@ slug: move-minion-hover-target-slot
 enumName: MOVE_MINION_HOVER_TARGET_SLOT
 
 value:
-  type: unknown
+  type: number
 
 description: "酒馆·拖动"
 mode: bgs

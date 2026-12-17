@@ -2,7 +2,7 @@ id: 2887
 slug: tag-2887
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅出现于[特邀侦探]相关实体的标记。
 

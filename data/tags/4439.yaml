@@ -3,7 +3,7 @@ slug: hero-cant-be-destroyed
 enumName: HERO_CANT_BE_DESTROYED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 英雄不可被消灭。
 

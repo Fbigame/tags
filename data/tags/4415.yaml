@@ -3,7 +3,7 @@ slug: lock-visual-state
 enumName: LOCK_VISUAL_STATE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 锁定视觉状态。
 

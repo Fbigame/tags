@@ -2,7 +2,7 @@ id: 2443
 slug: tag-2443
 
 value:
-  type: unknown
+  type: enum
 
 description: 酒馆战棋双打内部标签，具体含义未确认。
 

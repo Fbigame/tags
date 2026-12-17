@@ -3,7 +3,7 @@ slug: draenei-trigger-hint
 enumName: DRAENEI_TRIGGER_HINT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 德莱尼触发提示。
 

@@ -3,7 +3,7 @@ slug: collectionmanager-filter-mana-odd
 enumName: COLLECTIONMANAGER_FILTER_MANA_ODD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 收藏 筛选奇数
 

@@ -3,7 +3,7 @@ slug: bacon-coin-on-enemy-minions
 enumName: BACON_COIN_ON_ENEMY_MINIONS
 
 value:
-  type: unknown
+  type: number
 
 description: 敌方随从上的铸币（战棋特定英雄机制）。
 

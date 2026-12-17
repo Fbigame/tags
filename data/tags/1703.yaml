@@ -3,7 +3,7 @@ slug: fake-zone-position
 enumName: FAKE_ZONE_POSITION
 
 value:
-  type: unknown
+  type: number
 
 description: 模拟区域中的位置。
 

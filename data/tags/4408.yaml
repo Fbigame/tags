@@ -2,7 +2,7 @@ id: 4408
 slug: tag-4408
 
 value:
-  type: unknown
+  type: number
 
 description: 时空扭曲池
 mode: bgs

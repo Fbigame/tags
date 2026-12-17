@@ -3,7 +3,7 @@ slug: targeting-arrow-text
 enumName: TARGETING_ARROW_TEXT
 
 value:
-  type: unknown
+  type: localizedString
 
 description: 指定目标时的箭头提示文本。
 

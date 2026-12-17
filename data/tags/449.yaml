@@ -4,7 +4,7 @@ enumName: RED_MANA_CRYSTALS
 # GAME_TAG aliases: RED_MANA_GEM
 
 value:
-  type: unknown
+  type: number
 
 description: 红法力宝石（开发期字段，未见正式使用）。
 

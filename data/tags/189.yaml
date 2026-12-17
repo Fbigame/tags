@@ -3,7 +3,7 @@ slug: windfury
 enumName: WINDFURY
 
 value:
-  type: boolean
+  type: enum
 
 description: "曾经超级风怒绑定在这个tag上（tag189=3,但是现在已经没这么操作了）"
 

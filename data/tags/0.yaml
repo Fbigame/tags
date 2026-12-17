@@ -3,7 +3,7 @@ slug: tag-not-set
 enumName: TAG_NOT_SET
 
 value:
-  type: unknown
+  type: number
 
 description: 标签未设置时的哨兵值。
 

@@ -3,7 +3,7 @@ slug: skip-mulligan
 enumName: SKIP_MULLIGAN
 
 value:
-  type: unknown
+  type: boolean
 
 description: "跳过起手换牌"
 

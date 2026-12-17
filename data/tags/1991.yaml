@@ -3,7 +3,7 @@ slug: lettuce-selected-ability-queue-order
 enumName: LETTUCE_SELECTED_ABILITY_QUEUE_ORDER
 
 value:
-  type: unknown
+  type: number
 
 description: 佣兵已选技能的队列顺序。
 

@@ -3,7 +3,7 @@ slug: ourobosdeathrattle
 enumName: OUROBOSDEATHRATTLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 乌洛波洛斯亡语（陨烬蛇相关）。
 

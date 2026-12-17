@@ -3,7 +3,7 @@ slug: health-display
 enumName: HEALTH_DISPLAY
 
 value:
-  type: unknown
+  type: enum
 
 description: "HEALTH_DISPLAY 是自定义生命值显示 tag。当实体同时拥有 ENABLE_HEALTH_DISPLAY (920) tag 时，客户端用 HEALTH_DISPLAY 的值替代正常的（生命值 - 伤害）计算结果来显示。"
 

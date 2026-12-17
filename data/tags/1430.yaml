@@ -3,7 +3,7 @@ slug: rulebook
 enumName: RULEBOOK
 
 value:
-  type: unknown
+  type: boolean
 
 description: 规则书（教程/规则引导实体）。
 

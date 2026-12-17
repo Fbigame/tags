@@ -3,7 +3,7 @@ slug: bacon-duo-player-fights-first-next-combat
 enumName: BACON_DUO_PLAYER_FIGHTS_FIRST_NEXT_COMBAT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 双打玩家下场战斗先手。
 

@@ -3,7 +3,7 @@ slug: avenge
 enumName: AVENGE
 
 value:
-  type: boolean
+  type: number
 
 description: 复仇
 mode: bgs

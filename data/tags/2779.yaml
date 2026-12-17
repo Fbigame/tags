@@ -3,7 +3,7 @@ slug: lettuce-charge
 enumName: LETTUCE_CHARGE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 冲锋
 mode: merc

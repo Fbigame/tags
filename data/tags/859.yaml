@@ -3,7 +3,7 @@ slug: real-time-transform
 enumName: REAL_TIME_TRANSFORM
 
 value:
-  type: unknown
+  type: boolean
 
 description: 实时变形（不经过亡语/离场流程的即时变形）。
 

@@ -3,7 +3,7 @@ slug: maxresources-frost
 enumName: MAXRESOURCES_FROST
 
 value:
-  type: unknown
+  type: number
 
 description: 死亡骑士冰霜符文资源的上限。
 

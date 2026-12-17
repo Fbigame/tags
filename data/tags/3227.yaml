@@ -2,7 +2,7 @@ id: 3227
 slug: tag-3227
 
 value:
-  type: unknown
+  type: boolean
 
 description: 驾驶旋翼机内部标记。
 

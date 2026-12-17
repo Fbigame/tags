@@ -3,7 +3,7 @@ slug: tho-local-ended-turn
 enumName: THO_LOCAL_ENDED_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: THO 模式中本地玩家已结束回合。
 

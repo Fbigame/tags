@@ -3,7 +3,7 @@ slug: bacon-quest-completed
 enumName: BACON_QUEST_COMPLETED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋任务已完成。
 

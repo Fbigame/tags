@@ -3,7 +3,7 @@ slug: bacon-bloodgembuffhealthvalue
 enumName: BACON_BLOODGEMBUFFHEALTHVALUE
 
 value:
-  type: unknown
+  type: number
 
 description: 战棋血宝石生命加成值。
 

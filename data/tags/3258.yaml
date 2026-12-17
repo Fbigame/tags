@@ -3,7 +3,7 @@ slug: alone-ranger
 enumName: ALONE_RANGER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 独行游侠（猎人体系标记）。
 

@@ -3,7 +3,7 @@ slug: suppress-jobs-done-vo
 enumName: SUPPRESS_JOBS_DONE_VO
 
 value:
-  type: unknown
+  type: boolean
 
 description: "静音\"活儿干完了\"语音。"
 

@@ -2,7 +2,7 @@ id: 2107
 slug: tag-2107
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 英雄变身前
 mode: bgs

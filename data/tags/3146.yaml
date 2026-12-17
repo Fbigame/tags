@@ -3,7 +3,7 @@ slug: bacon-duo-pair-candidate-teammate
 enumName: BACON_DUO_PAIR_CANDIDATE_TEAMMATE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 酒馆战棋双打配对候选队友。
 

@@ -3,7 +3,7 @@ slug: mug-zee
 enumName: MUG_ZEE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 穆格·兹伊
 

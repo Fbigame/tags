@@ -3,7 +3,7 @@ slug: lettuce-spelldamageholy
 enumName: LETTUCE_SPELLDAMAGEHOLY
 
 value:
-  type: unknown
+  type: number
 
 description: 提供神圣派系的法术伤害加成（佣兵战纪中为技能法强）。
 

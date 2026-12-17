@@ -3,7 +3,7 @@ slug: multiply-hero-damage
 enumName: MULTIPLY_HERO_DAMAGE
 
 value:
-  type: unknown
+  type: number
 
 description: 英雄伤害倍率。
 

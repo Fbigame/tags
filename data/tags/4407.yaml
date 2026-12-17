@@ -3,7 +3,7 @@ slug: display-entity-in-play-has-blue-glow
 enumName: DISPLAY_ENTITY_IN_PLAY_HAS_BLUE_GLOW
 
 value:
-  type: unknown
+  type: boolean
 
 description: 在场展示实体带蓝光的标记。
 

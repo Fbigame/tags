@@ -3,7 +3,7 @@ slug: pet-medium-xp-trigger-count
 enumName: PET_MEDIUM_XP_TRIGGER_COUNT
 
 value:
-  type: unknown
+  type: number
 
 description: 中型宠物经验触发计数。
 

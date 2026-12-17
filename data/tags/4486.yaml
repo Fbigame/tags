@@ -3,7 +3,7 @@ slug: is-a-shop-choice-card
 enumName: IS_A_SHOP_CHOICE_CARD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 是否为商店选项卡牌。
 

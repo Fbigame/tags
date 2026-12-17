@@ -2,7 +2,7 @@ id: 1489
 slug: tag-1489
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 磁力效果来源
 mode: bgs

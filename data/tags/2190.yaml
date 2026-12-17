@@ -3,7 +3,7 @@ slug: maxresources-unholy
 enumName: MAXRESOURCES_UNHOLY
 
 value:
-  type: unknown
+  type: number
 
 description: 死亡骑士邪符文资源的上限。
 

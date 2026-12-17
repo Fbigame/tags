@@ -3,7 +3,7 @@ slug: choose-both
 enumName: CHOOSE_BOTH
 
 value:
-  type: unknown
+  type: boolean
 
 description: "抉择卡强化为\"两个选项都执行\"。"
 

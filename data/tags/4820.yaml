@@ -3,7 +3,7 @@ slug: display-custom-ui-type-on-mouseover
 enumName: DISPLAY_CUSTOM_UI_TYPE_ON_MOUSEOVER
 
 value:
-  type: unknown
+  type: enum
 
 description: 悬停显示自定义 UI 类型。
 

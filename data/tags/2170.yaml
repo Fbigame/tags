@@ -3,7 +3,7 @@ slug: lettuce-is-treasure-card
 enumName: LETTUCE_IS_TREASURE_CARD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵宝藏牌。
 

@@ -3,7 +3,7 @@ slug: hero-passive-id
 enumName: HERO_PASSIVE_ID
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: "绑定对应被动"
 mode: twist

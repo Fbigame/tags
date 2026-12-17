@@ -3,7 +3,7 @@ slug: pet-entity
 enumName: PET_ENTITY
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 宠物实体。
 

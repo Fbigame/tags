@@ -3,7 +3,7 @@ slug: bacon-is-bob-quest
 enumName: BACON_IS_BOB_QUEST
 
 value:
-  type: unknown
+  type: boolean
 
 description: 任务版本初始任务
 mode: bgs

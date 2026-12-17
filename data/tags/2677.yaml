@@ -2,7 +2,7 @@ id: 2677
 slug: tag-2677
 
 value:
-  type: unknown
+  type: boolean
 
 description: 鬼魅面具内部标记。
 

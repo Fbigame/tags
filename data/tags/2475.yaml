@@ -2,7 +2,7 @@ id: 2475
 slug: tag-2475
 
 value:
-  type: unknown
+  type: boolean
 
 description: UNKNOWN2475
 mode: bgs

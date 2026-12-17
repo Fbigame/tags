@@ -3,7 +3,7 @@ slug: pet-large-xp-trigger-count
 enumName: PET_LARGE_XP_TRIGGER_COUNT
 
 value:
-  type: unknown
+  type: number
 
 description: 大型宠物经验触发计数。
 

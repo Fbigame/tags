@@ -3,7 +3,7 @@ slug: stampede
 enumName: STAMPEDE
 
 value:
-  type: unknown
+  type: boolean
 
 description: "狂奔标记（猎人\"狂奔\"相关；疑同 414 上膛类 buff 标记）。"
 

@@ -3,7 +3,7 @@ slug: allow-move-bacon-spell
 enumName: ALLOW_MOVE_BACON_SPELL
 
 value:
-  type: unknown
+  type: boolean
 
 description: 允许拖动战棋法术。
 

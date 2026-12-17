@@ -3,7 +3,7 @@ slug: affected-by-healing-does-damage
 enumName: AFFECTED_BY_HEALING_DOES_DAMAGE
 
 value:
-  type: unknown
+  type: number
 
 description: "受毒奶影响"
 

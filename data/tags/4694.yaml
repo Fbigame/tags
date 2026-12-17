@@ -3,7 +3,7 @@ slug: assemble-target
 enumName: ASSEMBLE_TARGET
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 组装目标。
 

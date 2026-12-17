@@ -3,7 +3,7 @@ slug: bacon-skin-parent-id
 enumName: BACON_SKIN_PARENT_ID
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 英雄皮肤原皮
 mode: bgs

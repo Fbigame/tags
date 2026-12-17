@@ -3,7 +3,7 @@ slug: fast-battlecry
 enumName: FAST_BATTLECRY
 
 value:
-  type: unknown
+  type: boolean
 
 description: "战吼动画以快速模式播放"
 

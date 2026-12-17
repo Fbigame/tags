@@ -3,7 +3,7 @@ slug: spells-cast-twice
 enumName: SPELLS_CAST_TWICE
 
 value:
-  type: unknown
+  type: boolean
 
 description: "法术施放两次（\"你的法术施放两次\"状态）。"
 

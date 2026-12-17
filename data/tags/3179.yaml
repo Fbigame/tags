@@ -3,7 +3,7 @@ slug: bacon-duo-notpassable
 enumName: BACON_DUO_NOTPASSABLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 酒馆战棋双打不可传递。
 

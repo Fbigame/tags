@@ -3,7 +3,7 @@ slug: multiply-buff-value
 enumName: MULTIPLY_BUFF_VALUE
 
 value:
-  type: unknown
+  type: number
 
 description: 多个增益数值
 

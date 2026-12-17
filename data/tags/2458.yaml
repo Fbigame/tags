@@ -3,7 +3,7 @@ slug: has-drag-to-buy
 enumName: HAS_DRAG_TO_BUY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 支持拖拽购买。
 

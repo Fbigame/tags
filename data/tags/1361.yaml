@@ -3,7 +3,7 @@ slug: main-galakrond
 enumName: MAIN_GALAKROND
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 玩家真正的迦拉克隆实体（区别于代理）。
 

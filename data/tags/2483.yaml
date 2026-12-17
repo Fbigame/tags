@@ -3,7 +3,7 @@ slug: bacon-died-last-combat
 enumName: BACON_DIED_LAST_COMBAT
 
 value:
-  type: unknown
+  type: number
 
 description: 上一场战斗中死亡（战棋）。
 

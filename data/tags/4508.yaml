@@ -3,7 +3,7 @@ slug: visible-player-enchantment-card
 enumName: VISIBLE_PLAYER_ENCHANTMENT_CARD
 
 value:
-  type: unknown
+  type: boolean
 
 description: "可见的玩家附加效果"
 

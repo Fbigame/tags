@@ -2,7 +2,7 @@ id: 2046
 slug: tag-2046
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 专属随从皮肤原皮
 mode: bgs

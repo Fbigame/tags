@@ -2,7 +2,7 @@ id: 4856
 slug: tag-4856
 
 value:
-  type: unknown
+  type: number
 
 description: 黑暗之赐概率调整
 mode: bgs

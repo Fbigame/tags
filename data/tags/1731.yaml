@@ -3,7 +3,7 @@ slug: lettuce-mercenary-reserve
 enumName: LETTUCE_MERCENARY_RESERVE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵预备队。
 

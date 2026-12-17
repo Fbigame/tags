@@ -3,7 +3,7 @@ slug: darkmoon-faire-prizes-active
 enumName: DARKMOON_FAIRE_PRIZES_ACTIVE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 启用暗月奖品机制
 mode: bgs

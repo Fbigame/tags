@@ -3,7 +3,7 @@ slug: ui-buff-durability-up
 enumName: UI_BUFF_DURABILITY_UP
 
 value:
-  type: unknown
+  type: number
 
 description: 耐久值增加
 

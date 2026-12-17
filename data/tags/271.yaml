@@ -3,7 +3,7 @@ slug: num-turns-in-play
 enumName: NUM_TURNS_IN_PLAY
 
 value:
-  type: unknown
+  type: number
 
 description: 在场回合数。
 

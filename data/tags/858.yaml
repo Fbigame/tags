@@ -2,7 +2,7 @@ id: 858
 slug: tag-858
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 创建副本自
 

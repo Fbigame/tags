@@ -3,7 +3,7 @@ slug: lettuce-spelldamagefire
 enumName: LETTUCE_SPELLDAMAGEFIRE
 
 value:
-  type: unknown
+  type: number
 
 description: 提供火焰派系的法术伤害加成（佣兵战纪中为技能法强）。
 

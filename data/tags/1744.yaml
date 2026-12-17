@@ -3,7 +3,7 @@ slug: bacon-avalanche
 enumName: BACON_AVALANCHE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋雪崩（英雄技能相关）。
 

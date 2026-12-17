@@ -3,7 +3,7 @@ slug: bacon-omit-when-out-of-rotation
 enumName: BACON_OMIT_WHEN_OUT_OF_ROTATION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 轮换外时省略。
 

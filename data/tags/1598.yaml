@@ -3,7 +3,7 @@ slug: bacon-verdantspheres
 enumName: BACON_VERDANTSPHERES
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋翡翠之球（玛法里奥技能相关）。
 

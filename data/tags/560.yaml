@@ -3,7 +3,7 @@ slug: treasure-defintional-health
 enumName: TREASURE_DEFINTIONAL_HEALTH
 
 value:
-  type: unknown
+  type: number
 
 description: 宝藏定义生命。
 

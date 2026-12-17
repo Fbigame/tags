@@ -3,7 +3,7 @@ slug: lettuce-alliance
 enumName: LETTUCE_ALLIANCE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵联盟阵营标记。
 

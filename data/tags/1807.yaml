@@ -3,7 +3,7 @@ slug: lettuce-ability-used-last-turn
 enumName: LETTUCE_ABILITY_USED_LAST_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 上回合已使用佣兵技能。
 

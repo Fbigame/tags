@@ -3,7 +3,7 @@ slug: played-cthun-maw
 enumName: PLAYED_CTHUN_MAW
 
 value:
-  type: unknown
+  type: number
 
 description: 克苏恩的“巨口”部件已打出。
 

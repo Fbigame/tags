@@ -3,7 +3,7 @@ slug: cardtext-entity-7
 enumName: CARDTEXT_ENTITY_7
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 动态文本中引用的实体（如 {0} 占位符对应的实体）。
 

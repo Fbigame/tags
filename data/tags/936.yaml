@@ -3,7 +3,7 @@ slug: shifting-spell
 enumName: SHIFTING_SPELL
 
 value:
-  type: unknown
+  type: boolean
 
 description: 变形法术
 

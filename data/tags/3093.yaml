@@ -3,7 +3,7 @@ slug: suppres-all-sounds-for-entity
 enumName: SUPPRES_ALL_SOUNDS_FOR_ENTITY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 静音实体所有音效。原始名称拼写有误（SUPPRES）。
 

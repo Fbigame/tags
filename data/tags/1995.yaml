@@ -3,7 +3,7 @@ slug: questline-requirement-met-2
 enumName: QUESTLINE_REQUIREMENT_MET_2
 
 value:
-  type: unknown
+  type: boolean
 
 description: 任务线第 1–3 步条件已达成。
 

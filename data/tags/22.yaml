@@ -3,7 +3,7 @@ slug: fatigue
 enumName: FATIGUE
 
 value:
-  type: unknown
+  type: number
 
 description: 抽空牌库后受到的递增疲劳伤害层数。
 

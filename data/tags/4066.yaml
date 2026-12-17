@@ -3,7 +3,7 @@ slug: immune-to-fire-spells
 enumName: IMMUNE_TO_FIRE_SPELLS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 免疫火焰法术。
 

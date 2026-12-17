@@ -3,7 +3,7 @@ slug: lettuce-keyword-silence
 enumName: LETTUCE_KEYWORD_SILENCE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 沉默
 mode: merc

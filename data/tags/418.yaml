@@ -3,7 +3,7 @@ slug: num-resources-spent-this-game
 enumName: NUM_RESOURCES_SPENT_THIS_GAME
 
 value:
-  type: unknown
+  type: number
 
 description: 本局累计消耗法力值。
 

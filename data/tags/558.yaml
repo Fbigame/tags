@@ -3,7 +3,7 @@ slug: treasure-defintional-attack
 enumName: TREASURE_DEFINTIONAL_ATTACK
 
 value:
-  type: unknown
+  type: number
 
 description: 宝藏定义攻（宝藏对卡牌定义攻的覆盖值）。
 

@@ -2,7 +2,7 @@ id: 2861
 slug: tag-2861
 
 value:
-  type: unknown
+  type: boolean
 
 description: 计数器
 mode: bgs

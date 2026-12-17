@@ -3,7 +3,7 @@ slug: demon-portal-deck
 enumName: DEMON_PORTAL_DECK
 
 value:
-  type: unknown
+  type: deckId
 
 description: 恶魔传送门卡组。
 

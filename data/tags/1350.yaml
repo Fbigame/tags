@@ -3,7 +3,7 @@ slug: squelch-lifetime-effects
 enumName: SQUELCH_LIFETIME_EFFECTS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 屏蔽生命周期效果（静默实体的一生期触发）。
 

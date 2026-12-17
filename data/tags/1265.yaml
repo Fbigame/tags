@@ -3,7 +3,7 @@ slug: empower-rogue
 enumName: EMPOWER_ROGUE
 
 value:
-  type: unknown
+  type: number
 
 description: 祈求：潜行者
 

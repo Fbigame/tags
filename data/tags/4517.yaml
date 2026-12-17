@@ -3,7 +3,7 @@ slug: bacon-timewarp-tooltip
 enumName: BACON_TIMEWARP_TOOLTIP
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: "酒馆·时光扭曲提示"
 mode: bgs

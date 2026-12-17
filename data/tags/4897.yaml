@@ -3,7 +3,7 @@ slug: only-gold-in-guide
 enumName: ONLY_GOLD_IN_GUIDE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 图鉴中仅金色
 

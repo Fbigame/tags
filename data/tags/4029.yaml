@@ -3,7 +3,7 @@ slug: additional-hero-power-entity-1
 enumName: ADDITIONAL_HERO_POWER_ENTITY_1
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 额外英雄技能实体 1。
 

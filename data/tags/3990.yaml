@@ -3,7 +3,7 @@ slug: tavern-spell-health-increase
 enumName: TAVERN_SPELL_HEALTH_INCREASE
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆法术生命值提升。
 

@@ -3,7 +3,7 @@ slug: powered-up
 enumName: POWERED_UP
 
 value:
-  type: unknown
+  type: boolean
 
 description: "打出时条件达成、进入强化态（如\"生效中\"的强化战吼）。"
 

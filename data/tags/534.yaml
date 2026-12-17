@@ -3,7 +3,7 @@ slug: quest-progress
 enumName: QUEST_PROGRESS
 
 value:
-  type: unknown
+  type: number
 
 description: 任务进度
 

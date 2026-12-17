@@ -3,7 +3,7 @@ slug: main-hand-weapon-entity
 enumName: MAIN_HAND_WEAPON_ENTITY
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 主手武器实体 id。
 

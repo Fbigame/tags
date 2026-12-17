@@ -3,7 +3,7 @@ slug: defining-enchantment
 enumName: DEFINING_ENCHANTMENT
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: "幻形效果原型"
 

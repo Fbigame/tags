@@ -3,7 +3,7 @@ slug: tool
 enumName: TOOL
 
 value:
-  type: unknown
+  type: boolean
 
 description: 工具
 

@@ -3,7 +3,7 @@ slug: bacon-evolution-card-id-2
 enumName: BACON_EVOLUTION_CARD_ID_2
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 肖像饰品额外影响
 mode: bgs

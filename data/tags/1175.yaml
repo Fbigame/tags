@@ -2,7 +2,7 @@ id: 1175
 slug: tag-1175
 
 value:
-  type: unknown
+  type: boolean
 
 description: 拉斯塔哈宝藏内部标记。
 

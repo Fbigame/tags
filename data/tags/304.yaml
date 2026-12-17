@@ -3,7 +3,7 @@ slug: first-card-played-this-turn
 enumName: FIRST_CARD_PLAYED_THIS_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合打出的第一张牌（标记该实体为本回合首牌）。
 

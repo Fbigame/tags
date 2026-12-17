@@ -3,7 +3,7 @@ slug: lettuce-equipment-id
 enumName: LETTUCE_EQUIPMENT_ID
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 佣兵装备 id。
 

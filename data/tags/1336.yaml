@@ -3,7 +3,7 @@ slug: has-been-reborn
 enumName: HAS_BEEN_REBORN
 
 value:
-  type: unknown
+  type: boolean
 
 description: 已触发过复生。
 

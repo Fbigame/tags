@@ -3,7 +3,7 @@ slug: mill-spell-override
 enumName: MILL_SPELL_OVERRIDE
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 爆牌法术覆盖。
 

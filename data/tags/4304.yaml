@@ -2,7 +2,7 @@ id: 4304
 slug: tag-4304
 
 value:
-  type: unknown
+  type: boolean
 
 description: "出售一个随从"
 mode: bgs

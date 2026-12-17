@@ -3,7 +3,7 @@ slug: bacon-num-max-reroll-per-hero
 enumName: BACON_NUM_MAX_REROLL_PER_HERO
 
 value:
-  type: unknown
+  type: number
 
 description: 每英雄换英雄重掷上限。
 

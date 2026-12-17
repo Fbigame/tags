@@ -3,7 +3,7 @@ slug: duos-queued-not-on-team
 enumName: DUOS_QUEUED_NOT_ON_TEAM
 
 value:
-  type: unknown
+  type: boolean
 
 description: 双打排队但未组队。
 

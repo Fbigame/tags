@@ -2,7 +2,7 @@ id: 3076
 slug: tag-3076
 
 value:
-  type: unknown
+  type: boolean
 
 description: 克苏恩标记。
 

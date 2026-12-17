@@ -2,7 +2,7 @@ id: 3194
 slug: tag-3194
 
 value:
-  type: unknown
+  type: boolean
 
 description: 启用伙伴机制
 mode: bgs

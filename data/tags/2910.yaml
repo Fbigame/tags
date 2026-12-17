@@ -2,7 +2,7 @@ id: 2910
 slug: tag-2910
 
 value:
-  type: unknown
+  type: number
 
 description: 铠甲效果
 mode: bgs

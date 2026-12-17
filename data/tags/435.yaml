@@ -3,7 +3,7 @@ slug: transformed-from-card
 enumName: TRANSFORMED_FROM_CARD
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 变形自
 

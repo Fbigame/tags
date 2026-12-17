@@ -3,7 +3,7 @@ slug: bacon-triple-candidate
 enumName: BACON_TRIPLE_CANDIDATE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋三连候选（场上凑三连提示）。
 

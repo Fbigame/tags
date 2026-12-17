@@ -3,7 +3,7 @@ slug: shifting-minion
 enumName: SHIFTING_MINION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 形态会轮换的随从（shift 系列随从）。
 

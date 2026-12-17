@@ -2,6 +2,6 @@ id: 424
 slug: tag-424
 
 value:
-  type: unknown
+  type: boolean
 
 description: 废弃仪式

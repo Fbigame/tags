@@ -3,7 +3,7 @@ slug: overload-locked
 enumName: OVERLOAD_LOCKED
 
 value:
-  type: unknown
+  type: number
 
 description: 已锁定法力水晶数（当前因过载被锁的数量）。
 

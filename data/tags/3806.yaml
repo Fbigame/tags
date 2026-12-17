@@ -3,7 +3,7 @@ slug: bacon-hero-second-trinket-leaderboard-sdn1
 enumName: BACON_HERO_SECOND_TRINKET_LEADERBOARD_SDN1
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 战棋英雄排行榜中第二饰品的展示参数（SDN1）。
 

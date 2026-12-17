@@ -3,7 +3,7 @@ slug: wild
 enumName: WILD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 狂野模式卡牌标记。
 

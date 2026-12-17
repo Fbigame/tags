@@ -3,7 +3,7 @@ slug: prehealing
 enumName: PREHEALING
 
 value:
-  type: unknown
+  type: number
 
 description: 治疗结算前缓存值。
 

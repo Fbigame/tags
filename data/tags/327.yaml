@@ -3,7 +3,7 @@ slug: database-id
 enumName: DATABASE_ID
 
 value:
-  type: number
+  type: cardDbfId
 
 description: "平时说的dbfid，初始化阶段会从card.asset加载到GAME_TAG.DATABASE_ID"
 

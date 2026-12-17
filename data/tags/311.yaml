@@ -3,7 +3,7 @@ slug: cant-be-targeted-by-spells
 enumName: CANT_BE_TARGETED_BY_SPELLS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不可被法术指定为目标。
 

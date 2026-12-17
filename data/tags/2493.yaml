@@ -3,7 +3,7 @@ slug: lettuce-ability-tier
 enumName: LETTUCE_ABILITY_TIER
 
 value:
-  type: unknown
+  type: number
 
 description: 技能等级
 mode: merc

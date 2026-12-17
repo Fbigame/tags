@@ -3,7 +3,7 @@ slug: bacon-hero-buddy-progress
 enumName: BACON_HERO_BUDDY_PROGRESS
 
 value:
-  type: unknown
+  type: number
 
 description: 战棋伙伴进度。
 

@@ -3,7 +3,7 @@ slug: baku-odd-requirement
 enumName: BAKU_ODD_REQUIREMENT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 噬月者巴库_奇数
 

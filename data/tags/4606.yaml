@@ -3,7 +3,7 @@ slug: dormant-awakened-this-turn
 enumName: DORMANT_AWAKENED_THIS_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合已苏醒。
 

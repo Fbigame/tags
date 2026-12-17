@@ -3,7 +3,7 @@ slug: empower-warrior
 enumName: EMPOWER_WARRIOR
 
 value:
-  type: unknown
+  type: number
 
 description: 祈求：战士
 

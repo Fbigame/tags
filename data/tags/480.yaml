@@ -2,7 +2,7 @@ id: 480
 slug: tag-480
 
 value:
-  type: unknown
+  type: enum
 
 description: "MULTI_CLASS_GROUP多职业分组"
 

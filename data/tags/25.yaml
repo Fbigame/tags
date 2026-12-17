@@ -3,7 +3,7 @@ slug: resources-used
 enumName: RESOURCES_USED
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合已使用法力水晶数。
 

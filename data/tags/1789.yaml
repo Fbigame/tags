@@ -3,7 +3,7 @@ slug: bacon-comeonecomeall
 enumName: BACON_COMEONECOMEALL
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋英雄技能内部标记（come one come all）。
 

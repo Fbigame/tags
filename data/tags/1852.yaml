@@ -3,7 +3,7 @@ slug: lettuce-mercenary-experience
 enumName: LETTUCE_MERCENARY_EXPERIENCE
 
 value:
-  type: unknown
+  type: number
 
 description: 佣兵经验值。
 

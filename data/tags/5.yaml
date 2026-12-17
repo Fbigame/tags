@@ -3,7 +3,7 @@ slug: tag-script-data-ent-2
 enumName: TAG_SCRIPT_DATA_ENT_2
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 效果脚本传递的第二个实体引用槽（存 entity id）。
 

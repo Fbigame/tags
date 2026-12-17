@@ -3,7 +3,7 @@ slug: deck-power-up
 enumName: DECK_POWER_UP
 
 value:
-  type: unknown
+  type: boolean
 
 description: 卡组强化（冒险模式卡组升级）。
 

@@ -3,7 +3,7 @@ slug: can-not-be-redrafted
 enumName: CAN_NOT_BE_REDRAFTED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不可被重掷。
 

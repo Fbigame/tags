@@ -3,7 +3,7 @@ slug: bacon-max-leaderboard-armor
 enumName: BACON_MAX_LEADERBOARD_ARMOR
 
 value:
-  type: unknown
+  type: number
 
 description: 排行榜护甲上限。
 

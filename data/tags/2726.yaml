@@ -2,7 +2,7 @@ id: 2726
 slug: tag-2726
 
 value:
-  type: unknown
+  type: deckId
 
 description: AI假人套牌
 

@@ -3,7 +3,7 @@ slug: counter
 enumName: COUNTER
 
 value:
-  type: boolean
+  type: number
 
 description: 反制
 

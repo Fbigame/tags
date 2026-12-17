@@ -3,7 +3,7 @@ slug: lettuce-use-deterministic-team-ability-queuing
 enumName: LETTUCE_USE_DETERMINISTIC_TEAM_ABILITY_QUEUING
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵使用确定性的队伍技能排队。
 

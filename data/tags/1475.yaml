@@ -2,7 +2,7 @@ id: 1475
 slug: tag-1475
 
 value:
-  type: unknown
+  type: enum
 
 description: 磁力额外效果
 mode: bgs

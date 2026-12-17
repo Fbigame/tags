@@ -3,7 +3,7 @@ slug: acts-like-a-spell
 enumName: ACTS_LIKE_A_SPELL
 
 value:
-  type: unknown
+  type: boolean
 
 description: 非法术实体按法术逻辑处理（战棋英雄技能等）。
 

@@ -3,7 +3,7 @@ slug: bacon-max-player-tech-level
 enumName: BACON_MAX_PLAYER_TECH_LEVEL
 
 value:
-  type: unknown
+  type: number
 
 description: 玩家科技等级上限。
 

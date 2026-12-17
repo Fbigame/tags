@@ -3,7 +3,7 @@ slug: quest-contributor
 enumName: QUEST_CONTRIBUTOR
 
 value:
-  type: unknown
+  type: number
 
 description: 为任务进度做出贡献的实体。
 

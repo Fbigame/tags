@@ -3,7 +3,7 @@ slug: lettuce-ability-tile-visual-self-only
 enumName: LETTUCE_ABILITY_TILE_VISUAL_SELF_ONLY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵技能格视觉仅自己可见。
 

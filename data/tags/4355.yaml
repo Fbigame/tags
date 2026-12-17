@@ -3,7 +3,7 @@ slug: tho-unpassable
 enumName: THO_UNPASSABLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: THO 模式中不可通过。
 

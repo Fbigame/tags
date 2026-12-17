@@ -2,7 +2,7 @@ id: 3580
 slug: tag-3580
 
 value:
-  type: unknown
+  type: boolean
 
 description: "恩佐斯的鱼"
 mode: bgs

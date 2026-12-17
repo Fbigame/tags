@@ -3,7 +3,7 @@ slug: hidden-choice
 enumName: HIDDEN_CHOICE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 对客户端不显示的抉择项。
 

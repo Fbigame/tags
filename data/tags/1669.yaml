@@ -3,7 +3,7 @@ slug: lettuce-cooldown-config
 enumName: LETTUCE_COOLDOWN_CONFIG
 
 value:
-  type: unknown
+  type: number
 
 description: 冷却
 mode: merc

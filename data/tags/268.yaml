@@ -2,7 +2,7 @@ id: 268
 slug: tag-268
 
 value:
-  type: unknown
+  type: enum
 
 description: "DevState开发状态标记"
 

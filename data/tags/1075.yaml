@@ -3,7 +3,7 @@ slug: card-does-nothing
 enumName: CARD_DOES_NOTHING
 
 value:
-  type: unknown
+  type: boolean
 
 description: "此牌无事发生（\"打出后什么都不做\"的占位）。"
 

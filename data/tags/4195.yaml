@@ -3,7 +3,7 @@ slug: spell-shield
 enumName: SPELL_SHIELD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 法术护盾（抵挡下一次法术）。
 

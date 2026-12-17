@@ -3,7 +3,7 @@ slug: black-empire-weapon-vfx-idle
 enumName: BLACK_EMPIRE_WEAPON_VFX_IDLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 黑帝国武器空闲视觉特效。
 

@@ -3,7 +3,7 @@ slug: current-spellpower-physical
 enumName: CURRENT_SPELLPOWER_PHYSICAL
 
 value:
-  type: unknown
+  type: number
 
 description: 物理派系当前法术伤害加成。
 

@@ -2,7 +2,7 @@ id: 2506
 slug: tag-2506
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 高难度效果事件
 mode: merc

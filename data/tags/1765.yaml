@@ -3,7 +3,7 @@ slug: played-cthun-body
 enumName: PLAYED_CTHUN_BODY
 
 value:
-  type: unknown
+  type: number
 
 description: 克苏恩的“躯干”部件已打出。
 

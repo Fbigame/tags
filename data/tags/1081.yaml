@@ -3,7 +3,7 @@ slug: sidekick
 enumName: SIDEKICK
 
 value:
-  type: unknown
+  type: boolean
 
 description: 助手（英雄副手/伙伴实体标记）。
 

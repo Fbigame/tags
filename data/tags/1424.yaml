@@ -3,7 +3,7 @@ slug: highlight-attacking-minion-during-combat
 enumName: HIGHLIGHT_ATTACKING_MINION_DURING_COMBAT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战斗阶段高亮攻击中的随从。
 

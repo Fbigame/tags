@@ -2,7 +2,7 @@ id: 4932
 slug: tag-4932
 
 value:
-  type: unknown
+  type: boolean
 
 description: 拼装-英雄攻击互斥
 

@@ -3,7 +3,7 @@ slug: lettuce-spelldamageshadow
 enumName: LETTUCE_SPELLDAMAGESHADOW
 
 value:
-  type: unknown
+  type: number
 
 description: 提供暗影派系的法术伤害加成（佣兵战纪中为技能法强）。
 

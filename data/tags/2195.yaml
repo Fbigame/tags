@@ -3,7 +3,7 @@ slug: resources-death
 enumName: RESOURCES_DEATH
 
 value:
-  type: unknown
+  type: number
 
 description: 死亡骑士通用符文资源的当前值。
 

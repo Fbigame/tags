@@ -2,7 +2,7 @@ id: 2128
 slug: tag-2128
 
 value:
-  type: unknown
+  type: boolean
 
 description: 废弃凯瑞尔旧技能阶段
 mode: bgs

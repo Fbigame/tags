@@ -3,7 +3,7 @@ slug: coin-mana-gem-for-choice-cards
 enumName: COIN_MANA_GEM_FOR_CHOICE_CARDS
 
 value:
-  type: unknown
+  type: number
 
 description: 抉择卡的临时法力标记。
 

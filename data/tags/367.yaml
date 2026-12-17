@@ -3,7 +3,7 @@ slug: ai-must-play
 enumName: AI_MUST_PLAY
 
 value:
-  type: unknown
+  type: boolean
 
 description: "冒险boss强制使用手牌，防止boss发呆"
 

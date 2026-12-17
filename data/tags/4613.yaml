@@ -3,7 +3,7 @@ slug: bacon-pirate-tooltip
 enumName: BACON_PIRATE_TOOLTIP
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋海盗提示文本。
 

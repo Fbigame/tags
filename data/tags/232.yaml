@@ -3,7 +3,7 @@ slug: cant-draw
 enumName: CANT_DRAW
 
 value:
-  type: unknown
+  type: boolean
 
 description: 禁止抽牌。
 

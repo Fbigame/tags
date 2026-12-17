@@ -3,7 +3,7 @@ slug: contraband
 enumName: CONTRABAND
 
 value:
-  type: unknown
+  type: boolean
 
 description: 走私品（黑市体系标记）。
 

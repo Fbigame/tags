@@ -4,7 +4,7 @@ enumName: BACON_FODDER_TOOLTIP
 # GAME_TAG aliases: BACON_FODDERS_IN_REFRESH
 
 value:
-  type: unknown
+  type: number
 
 description: 刷新中的炮灰数量。
 

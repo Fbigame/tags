@@ -3,7 +3,7 @@ slug: entity-id
 enumName: ENTITY_ID
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 实体唯一 id。
 

@@ -3,7 +3,7 @@ slug: player-tech-level
 enumName: PLAYER_TECH_LEVEL
 
 value:
-  type: unknown
+  type: number
 
 description: 玩家科技等级（战棋酒馆等级）。
 

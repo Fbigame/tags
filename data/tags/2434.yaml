@@ -3,7 +3,7 @@ slug: lettuce-keyword-healing-power
 enumName: LETTUCE_KEYWORD_HEALING_POWER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 治疗能力
 mode: merc

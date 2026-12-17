@@ -2,7 +2,7 @@ id: 2221
 slug: tag-2221
 
 value:
-  type: unknown
+  type: boolean
 
 description: 技能变形
 mode: merc

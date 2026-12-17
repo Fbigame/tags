@@ -3,9 +3,9 @@ slug: tag-script-data-num-2
 enumName: TAG_SCRIPT_DATA_NUM_2
 
 value:
-  type: number
+  type: multipurpose
 
-description: "{1}"
+description: 同上，第二个数值槽。
 
 appearInStaticData: true
 firstSeenBuild: 13921

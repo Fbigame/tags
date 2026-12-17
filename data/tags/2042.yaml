@@ -3,7 +3,7 @@ slug: game-seed
 enumName: GAME_SEED
 
 value:
-  type: unknown
+  type: number
 
 description: 对局随机种子。
 

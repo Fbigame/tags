@@ -3,7 +3,7 @@ slug: cant-be-destroyed
 enumName: CANT_BE_DESTROYED
 
 value:
-  type: unknown
+  type: boolean
 
 description: "无法被摧毁"
 

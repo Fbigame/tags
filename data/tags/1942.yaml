@@ -3,7 +3,7 @@ slug: current-spellpower-fel
 enumName: CURRENT_SPELLPOWER_FEL
 
 value:
-  type: unknown
+  type: number
 
 description: 邪能派系当前法术伤害加成。
 

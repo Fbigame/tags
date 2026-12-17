@@ -3,7 +3,7 @@ slug: bacon-alt-tavern-system-active
 enumName: BACON_ALT_TAVERN_SYSTEM_ACTIVE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 酒馆战棋另类酒馆系统已激活。
 

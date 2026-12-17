@@ -3,7 +3,7 @@ slug: played-cthun-heart
 enumName: PLAYED_CTHUN_HEART
 
 value:
-  type: unknown
+  type: number
 
 description: 克苏恩的“心脏”部件已打出。
 

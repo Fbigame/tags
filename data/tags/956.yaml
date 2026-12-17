@@ -3,7 +3,7 @@ slug: collectionmanager-filter-mana-even
 enumName: COLLECTIONMANAGER_FILTER_MANA_EVEN
 
 value:
-  type: unknown
+  type: boolean
 
 description: 收藏 筛选偶数
 

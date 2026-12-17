@@ -3,7 +3,7 @@ slug: good-ol-generic-friendly-dragon-discover-visuals
 enumName: GOOD_OL_GENERIC_FRIENDLY_DRAGON_DISCOVER_VISUALS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 通用友方龙发现视觉（发现界面显示龙的通用视觉标记）。
 

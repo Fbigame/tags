@@ -3,7 +3,7 @@ slug: current-healing-power
 enumName: CURRENT_HEALING_POWER
 
 value:
-  type: unknown
+  type: number
 
 description: 当前治疗强度（法术治疗加成）。
 

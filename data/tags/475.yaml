@@ -3,7 +3,7 @@ slug: modify-definition-cost
 enumName: MODIFY_DEFINITION_COST
 
 value:
-  type: unknown
+  type: number
 
 description: 修改定义费用。
 

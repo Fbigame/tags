@@ -3,7 +3,7 @@ slug: divine-shield
 enumName: DIVINE_SHIELD
 
 value:
-  type: boolean
+  type: number
 
 description: 圣盾
 

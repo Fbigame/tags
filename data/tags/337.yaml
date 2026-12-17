@@ -3,7 +3,7 @@ slug: health-minimum
 enumName: HEALTH_MINIMUM
 
 value:
-  type: unknown
+  type: number
 
 description: 生命不会低于该值。
 

@@ -3,7 +3,7 @@ slug: current-spellpower-nature
 enumName: CURRENT_SPELLPOWER_NATURE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 当前自然法术伤害
 

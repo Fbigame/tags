@@ -3,7 +3,7 @@ slug: bacon-old-god-attack
 enumName: BACON_OLD_GOD_ATTACK
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋古神攻击力。
 

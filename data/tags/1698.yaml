@@ -3,7 +3,7 @@ slug: lettuce-ability-tile-visual-all-visible
 enumName: LETTUCE_ABILITY_TILE_VISUAL_ALL_VISIBLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵技能格视觉对所有玩家可见。
 

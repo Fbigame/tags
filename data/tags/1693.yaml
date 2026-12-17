@@ -3,7 +3,7 @@ slug: force-green-glow-active
 enumName: FORCE_GREEN_GLOW_ACTIVE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 强制绿色辉光（可操作提示高亮）。
 

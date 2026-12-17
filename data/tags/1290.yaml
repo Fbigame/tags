@@ -3,7 +3,7 @@ slug: fatigue-reference
 enumName: FATIGUE_REFERENCE
 
 value:
-  type: unknown
+  type: number
 
 description: 疲劳
 

@@ -3,7 +3,7 @@ slug: lifesteal-does-damage-hint
 enumName: LIFESTEAL_DOES_DAMAGE_HINT
 
 value:
-  type: unknown
+  type: number
 
 description: 吸血转伤害提示。
 

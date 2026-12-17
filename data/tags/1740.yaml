@@ -3,7 +3,7 @@ slug: player-id-lookup
 enumName: PLAYER_ID_LOOKUP
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 玩家 id 查找引用。
 

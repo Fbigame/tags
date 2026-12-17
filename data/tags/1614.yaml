@@ -3,7 +3,7 @@ slug: force-no-custom-summon-spells
 enumName: FORCE_NO_CUSTOM_SUMMON_SPELLS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 强制不使用自定义的召唤法术视觉。
 

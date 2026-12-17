@@ -3,7 +3,7 @@ slug: spawn-time-count
 enumName: SPAWN_TIME_COUNT
 
 value:
-  type: unknown
+  type: number
 
 description: 生成次数计数。
 

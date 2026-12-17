@@ -3,7 +3,7 @@ slug: lettuce-cooldown-while-benched
 enumName: LETTUCE_COOLDOWN_WHILE_BENCHED
 
 value:
-  type: unknown
+  type: number
 
 description: 佣兵替补席冷却。
 

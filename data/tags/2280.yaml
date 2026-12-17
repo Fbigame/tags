@@ -3,7 +3,7 @@ slug: lettuce-horde
 enumName: LETTUCE_HORDE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵部落阵营标记。
 

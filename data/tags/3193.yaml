@@ -3,7 +3,7 @@ slug: tutorial-target-minion-anim
 enumName: TUTORIAL_TARGET_MINION_ANIM
 
 value:
-  type: unknown
+  type: enum
 
 description: 指定对手/随从/打出随从/技能指定目标等。
 

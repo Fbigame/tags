@@ -3,7 +3,7 @@ slug: dormant-awaken-condition-enchant
 enumName: DORMANT_AWAKEN_CONDITION_ENCHANT
 
 value:
-  type: unknown
+  type: boolean
 
 description: "dbf 中有 41 张卡牌配置了 DORMANT_AWAKEN_CONDITION_ENCHANT，值均为 1"
 

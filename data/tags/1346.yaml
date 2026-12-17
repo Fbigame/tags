@@ -3,7 +3,7 @@ slug: double-fatigue-damage
 enumName: DOUBLE_FATIGUE_DAMAGE
 
 value:
-  type: unknown
+  type: number
 
 description: 疲劳伤害翻倍。
 

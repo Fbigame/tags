@@ -2,7 +2,7 @@ id: 3860
 slug: tag-3860
 
 value:
-  type: unknown
+  type: boolean
 
 description: 最佳伙伴内部标记。
 

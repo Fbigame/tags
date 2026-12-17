@@ -2,7 +2,7 @@ id: 2872
 slug: tag-2872
 
 value:
-  type: unknown
+  type: boolean
 
 description: 复生保留额外效果
 mode: bgs

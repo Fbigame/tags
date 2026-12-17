@@ -3,7 +3,7 @@ slug: alexstrasza-healthtracker
 enumName: ALEXSTRASZA_HEALTHTRACKER
 
 value:
-  type: unknown
+  type: number
 
 description: 阿莱克丝塔萨生命追踪。
 

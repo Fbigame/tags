@@ -3,7 +3,7 @@ slug: emotecharacter
 enumName: EMOTECHARACTER
 
 value:
-  type: unknown
+  type: enum
 
 description: "皮肤角色"
 

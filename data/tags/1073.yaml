@@ -3,7 +3,7 @@ slug: puzzle-mode
 enumName: PUZZLE_MODE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 谜题模式。
 

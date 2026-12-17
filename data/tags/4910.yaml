@@ -3,7 +3,7 @@ slug: black-empire-weapon-vfx-active
 enumName: BLACK_EMPIRE_WEAPON_VFX_ACTIVE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 黑帝国武器激活视觉特效。
 

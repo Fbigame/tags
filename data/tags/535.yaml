@@ -3,7 +3,7 @@ slug: quest-progress-total
 enumName: QUEST_PROGRESS_TOTAL
 
 value:
-  type: unknown
+  type: number
 
 description: "任务所需总次数"
 

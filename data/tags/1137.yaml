@@ -2,7 +2,7 @@ id: 1137
 slug: tag-1137
 
 value:
-  type: unknown
+  type: boolean
 
 description: 函数观察（调试用）。
 

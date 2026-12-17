@@ -3,7 +3,7 @@ slug: bacon-old-god
 enumName: BACON_OLD_GOD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 神明
 mode: bgs

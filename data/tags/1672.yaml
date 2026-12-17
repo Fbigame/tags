@@ -2,7 +2,7 @@ id: 1672
 slug: tag-1672
 
 value:
-  type: unknown
+  type: number
 
 description: 冷却
 mode: merc

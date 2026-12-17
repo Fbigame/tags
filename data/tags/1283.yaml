@@ -3,7 +3,7 @@ slug: drustvar-horror-debug-max-iterations
 enumName: DRUSTVAR_HORROR_DEBUG_MAX_ITERATIONS
 
 value:
-  type: unknown
+  type: number
 
 description: 当前法术 dbf id/迭代/最大迭代。
 

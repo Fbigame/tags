@@ -3,7 +3,7 @@ slug: invoke-counter
 enumName: INVOKE_COUNTER
 
 value:
-  type: unknown
+  type: number
 
 description: 祈求次数计数。
 

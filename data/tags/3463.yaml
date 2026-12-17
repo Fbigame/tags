@@ -3,7 +3,7 @@ slug: shudderwockhighlighthint
 enumName: SHUDDERWOCKHIGHLIGHTHINT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 震撼赞格高亮提示。
 

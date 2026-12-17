@@ -3,7 +3,7 @@ slug: turn-indicator-alternative-appearance
 enumName: TURN_INDICATOR_ALTERNATIVE_APPEARANCE
 
 value:
-  type: unknown
+  type: number
 
 description: 回合指示器替代外观。
 

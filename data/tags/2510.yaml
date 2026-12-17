@@ -3,7 +3,7 @@ slug: mercs-explorer
 enumName: MERCS_EXPLORER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 探险者
 mode: merc

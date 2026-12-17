@@ -3,7 +3,7 @@ slug: num-hero-power-damage-this-game
 enumName: NUM_HERO_POWER_DAMAGE_THIS_GAME
 
 value:
-  type: unknown
+  type: number
 
 description: 本局英雄技能造成的总伤害。
 

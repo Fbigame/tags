@@ -3,7 +3,7 @@ slug: battlegrounds-premium-emotes
 enumName: BATTLEGROUNDS_PREMIUM_EMOTES
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋高级表情。
 

@@ -3,7 +3,7 @@ slug: suppress-spell-power-in-text
 enumName: SUPPRESS_SPELL_POWER_IN_TEXT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 文本中不显示法伤加成。
 

@@ -3,7 +3,7 @@ slug: bacon-pirate-buffhealthvalue
 enumName: BACON_PIRATE_BUFFHEALTHVALUE
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋海盗生命值加成值。
 

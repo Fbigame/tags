@@ -3,7 +3,7 @@ slug: nozdormu-dormant-effect-helper
 enumName: NOZDORMU_DORMANT_EFFECT_HELPER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 诺兹多姆休眠效果的辅助实体。
 

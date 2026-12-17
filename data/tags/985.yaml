@@ -3,7 +3,7 @@ slug: concede-button-alternative-text
 enumName: CONCEDE_BUTTON_ALTERNATIVE_TEXT
 
 value:
-  type: unknown
+  type: enum
 
 description: "认输按钮替代文本（谜题模式中\"重试\"等文案）。"
 

@@ -3,7 +3,7 @@ slug: minion-type-mask
 enumName: MINION_TYPE_MASK
 
 value:
-  type: unknown
+  type: bitmask
 
 description: 随从类型位掩码（多种族掩码）。
 

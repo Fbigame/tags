@@ -3,7 +3,7 @@ slug: one-sided-ghostly
 enumName: ONE_SIDED_GHOSTLY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅对一方呈半透明展示。
 

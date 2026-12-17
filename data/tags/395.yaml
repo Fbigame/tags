@@ -3,7 +3,7 @@ slug: current-heropower-damage-bonus
 enumName: CURRENT_HEROPOWER_DAMAGE_BONUS
 
 value:
-  type: unknown
+  type: number
 
 description: 当前英雄技能伤害加成。
 

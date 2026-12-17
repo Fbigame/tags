@@ -3,7 +3,7 @@ slug: mercenaries-discover-source
 enumName: MERCENARIES_DISCOVER_SOURCE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵发现来源。
 

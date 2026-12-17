@@ -2,7 +2,7 @@ id: 2436
 slug: tag-2436
 
 value:
-  type: unknown
+  type: boolean
 
 description: 多次战吼单次动画
 mode: bgs

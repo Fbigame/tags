@@ -3,7 +3,7 @@ slug: bacon-player-overdrawn-gold-next-turn
 enumName: BACON_PLAYER_OVERDRAWN_GOLD_NEXT_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋玩家下回合透支金币。
 

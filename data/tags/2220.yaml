@@ -3,7 +3,7 @@ slug: lettuce-keyword-root
 enumName: LETTUCE_KEYWORD_ROOT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 缠绕
 mode: merc

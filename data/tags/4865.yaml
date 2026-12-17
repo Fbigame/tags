@@ -3,7 +3,7 @@ slug: dark-gift-entity
 enumName: DARK_GIFT_ENTITY
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 黑暗赠礼实体。
 

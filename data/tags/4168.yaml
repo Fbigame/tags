@@ -3,7 +3,7 @@ slug: imbue-sub-counter
 enumName: IMBUE_SUB_COUNTER
 
 value:
-  type: unknown
+  type: number
 
 description: 灌注子计数。
 

@@ -3,7 +3,7 @@ slug: hero-flying
 enumName: HERO_FLYING
 
 value:
-  type: unknown
+  type: boolean
 
 description: 英雄飞行（棋盘特效/英雄漂浮状态）。
 

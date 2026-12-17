@@ -3,7 +3,7 @@ slug: evil-twin-mustache
 enumName: EVIL_TWIN_MUSTACHE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 邪恶双胞胎胡子（视觉彩蛋标记）。
 

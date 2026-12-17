@@ -3,7 +3,7 @@ slug: definition
 enumName: DEFINITION
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 实体的卡牌定义（dbf）引用。
 

@@ -3,7 +3,7 @@ slug: bacon-tripled-base-minion-id
 enumName: BACON_TRIPLED_BASE_MINION_ID
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 随从普通版
 mode: bgs

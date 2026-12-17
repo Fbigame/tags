@@ -3,7 +3,7 @@ slug: allow-game-speedup
 enumName: ALLOW_GAME_SPEEDUP
 
 value:
-  type: unknown
+  type: number
 
 description: 允许加速游戏动画。
 

@@ -3,7 +3,7 @@ slug: health-display-negative
 enumName: HEALTH_DISPLAY_NEGATIVE
 
 value:
-  type: unknown
+  type: number
 
 description: 生命值显示为负数。
 

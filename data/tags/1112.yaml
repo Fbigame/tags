@@ -3,7 +3,7 @@ slug: extra-minion-battlecries-base
 enumName: EXTRA_MINION_BATTLECRIES_BASE
 
 value:
-  type: unknown
+  type: number
 
 description: 额外战吼次数（随从本体版，与 411 相对的另一种实现）。
 

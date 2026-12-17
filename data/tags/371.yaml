@@ -3,7 +3,7 @@ slug: extra-minion-deathrattles-base
 enumName: EXTRA_MINION_DEATHRATTLES_BASE
 
 value:
-  type: unknown
+  type: number
 
 description: 亡语触发多次的引擎计数。
 

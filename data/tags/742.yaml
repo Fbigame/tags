@@ -3,7 +3,7 @@ slug: override-emote-2
 enumName: OVERRIDE_EMOTE_2
 
 value:
-  type: unknown
+  type: localizedString
 
 description: 皮肤/特殊英雄替换默认快捷表情的文本引用。
 

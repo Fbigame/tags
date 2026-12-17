@@ -3,7 +3,7 @@ slug: bacon-tripled-base-minion-id3
 enumName: BACON_TRIPLED_BASE_MINION_ID3
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 酒馆战棋三连后的第 3 个基础随从 ID。
 

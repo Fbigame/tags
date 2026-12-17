@@ -3,7 +3,7 @@ slug: bacon-player-mulligan-hero-been-rerolled
 enumName: BACON_PLAYER_MULLIGAN_HERO_BEEN_REROLLED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 酒馆战棋玩家换牌阶段的英雄已被重掷。
 

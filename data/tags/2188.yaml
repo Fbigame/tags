@@ -3,7 +3,7 @@ slug: maxresources-blood
 enumName: MAXRESOURCES_BLOOD
 
 value:
-  type: unknown
+  type: number
 
 description: 死亡骑士血符文资源的上限。
 

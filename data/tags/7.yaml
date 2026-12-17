@@ -3,7 +3,7 @@ slug: timeout
 enumName: TIMEOUT
 
 value:
-  type: unknown
+  type: number
 
 description: 对局操作计时器剩余秒数。
 

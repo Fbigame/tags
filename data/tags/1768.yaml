@@ -3,7 +3,7 @@ slug: proxy-cthun-shattered
 enumName: PROXY_CTHUN_SHATTERED
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 破碎克苏恩代理。
 

@@ -3,7 +3,7 @@ slug: ui-buff-cost-up
 enumName: UI_BUFF_COST_UP
 
 value:
-  type: unknown
+  type: number
 
 description: 法力值消耗增加
 

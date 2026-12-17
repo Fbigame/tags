@@ -3,7 +3,7 @@ slug: hide-stats
 enumName: HIDE_STATS
 
 value:
-  type: boolean
+  type: number
 
 description: 隐藏属性值
 

@@ -3,7 +3,7 @@ slug: bacon-second-trinket-database-id
 enumName: BACON_SECOND_TRINKET_DATABASE_ID
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 酒馆战棋第二件饰品的卡牌 ID。
 

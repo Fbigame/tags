@@ -2,7 +2,7 @@ id: 4060
 slug: tag-4060
 
 value:
-  type: unknown
+  type: boolean
 
 description: 引入特殊规则的畸变
 mode: bgs

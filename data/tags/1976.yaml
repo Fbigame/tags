@@ -3,7 +3,7 @@ slug: lettuce-keep-last-standing-minion-actor
 enumName: LETTUCE_KEEP_LAST_STANDING_MINION_ACTOR
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵保留最后存活的随从展示。
 

@@ -2,7 +2,7 @@ id: 3101
 slug: tag-3101
 
 value:
-  type: unknown
+  type: boolean
 
 description: 吉尔尼斯战争号角内部标记。
 

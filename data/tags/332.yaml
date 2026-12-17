@@ -3,7 +3,7 @@ slug: cant-be-targeted-by-hero-powers
 enumName: CANT_BE_TARGETED_BY_HERO_POWERS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不可被英雄技能指定为目标。
 

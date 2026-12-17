@@ -3,7 +3,7 @@ slug: empowered-treasure
 enumName: EMPOWERED_TREASURE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 已强化宝藏（冒险模式升级后的宝藏标记）。
 

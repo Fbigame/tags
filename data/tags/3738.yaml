@@ -3,7 +3,7 @@ slug: bacon-turns-left-to-discover-trinket
 enumName: BACON_TURNS_LEFT_TO_DISCOVER_TRINKET
 
 value:
-  type: unknown
+  type: number
 
 description: 发现饰品剩余回合
 mode: bgs

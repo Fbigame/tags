@@ -3,7 +3,7 @@ slug: num-minions-played-this-turn
 enumName: NUM_MINIONS_PLAYED_THIS_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合打出的随从数。
 

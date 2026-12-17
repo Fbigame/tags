@@ -3,7 +3,7 @@ slug: forced-play
 enumName: FORCED_PLAY
 
 value:
-  type: unknown
+  type: boolean
 
 description: "被强制打出（如被回合结束\"强制打出手中牌\"效果打出）。"
 

@@ -3,7 +3,7 @@ slug: bacon-card-dbid-reward
 enumName: BACON_CARD_DBID_REWARD
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: "默认的奖励牌card id"
 mode: bgs

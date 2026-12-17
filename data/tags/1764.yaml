@@ -3,7 +3,7 @@ slug: played-cthun-eye
 enumName: PLAYED_CTHUN_EYE
 
 value:
-  type: unknown
+  type: number
 
 description: 克苏恩的“眼”部件已打出。
 

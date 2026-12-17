@@ -3,7 +3,7 @@ slug: alternate-chapter-vo
 enumName: ALTERNATE_CHAPTER_VO
 
 value:
-  type: unknown
+  type: boolean
 
 description: 替代章节语音（冒险模式章节切换配音）。
 

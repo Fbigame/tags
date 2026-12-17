@@ -3,7 +3,7 @@ slug: current-spellpower-holy
 enumName: CURRENT_SPELLPOWER_HOLY
 
 value:
-  type: unknown
+  type: number
 
 description: 神圣派系当前法术伤害加成。
 

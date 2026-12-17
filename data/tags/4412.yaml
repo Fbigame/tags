@@ -2,7 +2,7 @@ id: 4412
 slug: tag-4412
 
 value:
-  type: unknown
+  type: boolean
 
 description: 保持当前时间线的标记。
 

@@ -3,7 +3,7 @@ slug: current-temp-spellpower-fel
 enumName: CURRENT_TEMP_SPELLPOWER_FEL
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合临时的邪能派系法术伤害加成。
 

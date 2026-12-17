@@ -3,7 +3,7 @@ slug: mission-event
 enumName: MISSION_EVENT
 
 value:
-  type: unknown
+  type: enum
 
 description: 冒险模式中触发剧情事件的编号。
 

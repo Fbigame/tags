@@ -3,7 +3,7 @@ slug: affected-by-spell-power
 enumName: AFFECTED_BY_SPELL_POWER
 
 value:
-  type: unknown
+  type: boolean
 
 description: "受到法术伤害加成影响"
 

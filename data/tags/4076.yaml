@@ -3,7 +3,7 @@ slug: pet-small-xp-trigger-count
 enumName: PET_SMALL_XP_TRIGGER_COUNT
 
 value:
-  type: unknown
+  type: number
 
 description: 小型宠物经验触发计数。
 

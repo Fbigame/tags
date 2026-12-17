@@ -3,7 +3,7 @@ slug: board-visual-state
 enumName: BOARD_VISUAL_STATE
 
 value:
-  type: unknown
+  type: enum
 
 description: 棋盘视觉状态。
 

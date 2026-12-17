@@ -3,7 +3,7 @@ slug: untouchable
 enumName: UNTOUCHABLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: "不可选中 类似某种休眠/免疫状态"
 

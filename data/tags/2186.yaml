@@ -3,7 +3,7 @@ slug: corpses
 enumName: CORPSES
 
 value:
-  type: unknown
+  type: number
 
 description: 尸体数（死骑资源）。
 

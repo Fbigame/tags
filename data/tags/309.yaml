@@ -2,7 +2,7 @@ id: 309
 slug: tag-309
 
 value:
-  type: unknown
+  type: boolean
 
 description: "疑似某种免疫"
 

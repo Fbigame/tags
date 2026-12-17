@@ -3,7 +3,7 @@ slug: display-card-on-mouseover
 enumName: DISPLAY_CARD_ON_MOUSEOVER
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 悬停显示衍生物
 

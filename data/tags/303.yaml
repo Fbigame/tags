@@ -3,7 +3,7 @@ slug: magnet
 enumName: MAGNET
 
 value:
-  type: unknown
+  type: boolean
 
 description: 机械可吸附于另一机械。
 

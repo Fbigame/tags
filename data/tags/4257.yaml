@@ -3,7 +3,7 @@ slug: uses-charges
 enumName: USES_CHARGES
 
 value:
-  type: unknown
+  type: boolean
 
 description: 使用冲锋
 

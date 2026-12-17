@@ -3,7 +3,7 @@ slug: lettuce-ability-summoned-minion
 enumName: LETTUCE_ABILITY_SUMMONED_MINION
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 召唤物
 mode: merc

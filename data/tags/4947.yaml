@@ -3,7 +3,7 @@ slug: uldir-quarantine-tracker
 enumName: ULDIR_QUARANTINE_TRACKER
 
 value:
-  type: unknown
+  type: number
 
 description: 奥迪尔隔离区追踪器
 

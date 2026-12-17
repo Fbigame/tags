@@ -2,7 +2,7 @@ id: 3299
 slug: tag-3299
 
 value:
-  type: unknown
+  type: number
 
 description: 废弃
 mode: bgs

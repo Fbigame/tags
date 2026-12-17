@@ -3,7 +3,7 @@ slug: cant-be-targeted-by-opponents
 enumName: CANT_BE_TARGETED_BY_OPPONENTS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不可被对手指定为目标。
 

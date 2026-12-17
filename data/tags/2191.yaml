@@ -3,7 +3,7 @@ slug: maxresources-death
 enumName: MAXRESOURCES_DEATH
 
 value:
-  type: unknown
+  type: number
 
 description: 死亡骑士通用符文资源的上限。
 

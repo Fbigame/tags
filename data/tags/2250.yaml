@@ -3,7 +3,7 @@ slug: current-temp-spellpower-arcane
 enumName: CURRENT_TEMP_SPELLPOWER_ARCANE
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合临时的奥术派系法术伤害加成。
 

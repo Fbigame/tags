@@ -3,7 +3,7 @@ slug: fake-controller
 enumName: FAKE_CONTROLLER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 客户端展示用归属。
 

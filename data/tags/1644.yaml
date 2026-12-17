@@ -3,7 +3,7 @@ slug: metamorphosis
 enumName: METAMORPHOSIS
 
 value:
-  type: unknown
+  type: boolean
 
 description: "化身变形（恶魔猎手\"次元潜能\"变身后状态）。"
 

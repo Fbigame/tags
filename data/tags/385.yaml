@@ -3,7 +3,7 @@ slug: displayed-creator
 enumName: DISPLAYED_CREATOR
 
 value:
-  type: unknown
+  type: number
 
 description: "卡牌来源展示用的生成者（与 CREATOR 区分，用于\"由XX生成\"提示）。"
 

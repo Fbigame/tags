@@ -3,7 +3,7 @@ slug: run-progress
 enumName: RUN_PROGRESS
 
 value:
-  type: unknown
+  type: number
 
 description: 单局闯关进度（地下城/冒险本局进度计数）。
 

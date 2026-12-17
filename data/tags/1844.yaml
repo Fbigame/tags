@@ -3,7 +3,7 @@ slug: bacon-bloodgembuffatkvalue
 enumName: BACON_BLOODGEMBUFFATKVALUE
 
 value:
-  type: unknown
+  type: number
 
 description: 战棋血宝石攻击加成值（野猪人体系缓存）。
 

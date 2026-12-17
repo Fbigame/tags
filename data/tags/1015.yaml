@@ -3,7 +3,7 @@ slug: wand
 enumName: WAND
 
 value:
-  type: unknown
+  type: boolean
 
 description: 魔杖（暗月竞速赛法杖相关内部标记）。
 

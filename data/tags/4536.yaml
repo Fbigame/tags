@@ -3,7 +3,7 @@ slug: bacon-free-refresh-count
 enumName: BACON_FREE_REFRESH_COUNT
 
 value:
-  type: unknown
+  type: number
 
 description: "免费刷新次数"
 mode: bgs

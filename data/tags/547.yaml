@@ -3,7 +3,7 @@ slug: is-current-turn-an-extra-turn
 enumName: IS_CURRENT_TURN_AN_EXTRA_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 当前回合是额外回合。
 

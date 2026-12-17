@@ -3,7 +3,7 @@ slug: healing-does-damage
 enumName: HEALING_DOES_DAMAGE
 
 value:
-  type: unknown
+  type: number
 
 description: 毒奶
 

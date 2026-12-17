@@ -3,7 +3,7 @@ slug: forgetful-attack-visual
 enumName: FORGETFUL_ATTACK_VISUAL
 
 value:
-  type: unknown
+  type: boolean
 
 description: 健忘攻击视觉。
 

@@ -3,7 +3,7 @@ slug: progressbar-cardid
 enumName: PROGRESSBAR_CARDID
 
 value:
-  type: unknown
+  type: number
 
 description: 卡图。
 

@@ -3,7 +3,7 @@ slug: zone-position
 enumName: ZONE_POSITION
 
 value:
-  type: unknown
+  type: number
 
 description: 在手牌/牌库/战场中的序号。
 

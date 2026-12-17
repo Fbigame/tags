@@ -3,7 +3,7 @@ slug: copied-by-khadgar
 enumName: COPIED_BY_KHADGAR
 
 value:
-  type: unknown
+  type: boolean
 
 description: 该实体是卡德加效果生成的复制。
 

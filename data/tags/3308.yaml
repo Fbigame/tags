@@ -2,7 +2,7 @@ id: 3308
 slug: tag-3308
 
 value:
-  type: unknown
+  type: number
 
 description: 疑似概率
 mode: bgs

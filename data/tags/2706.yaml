@@ -3,7 +3,7 @@ slug: bacon-is-heropower-questreward
 enumName: BACON_IS_HEROPOWER_QUESTREWARD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 该英雄技能是否为任务奖励。
 

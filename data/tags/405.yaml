@@ -3,7 +3,7 @@ slug: heropower-additional-activations
 enumName: HEROPOWER_ADDITIONAL_ACTIVATIONS
 
 value:
-  type: unknown
+  type: number
 
 description: 英雄技能额外可使用次数。
 

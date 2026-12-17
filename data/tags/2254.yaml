@@ -3,7 +3,7 @@ slug: current-temp-spellpower-nature
 enumName: CURRENT_TEMP_SPELLPOWER_NATURE
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合临时的自然派系法术伤害加成。
 

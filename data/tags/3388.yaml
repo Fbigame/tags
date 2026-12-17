@@ -2,7 +2,7 @@ id: 3388
 slug: tag-3388
 
 value:
-  type: unknown
+  type: boolean
 
 description: 中立饰品
 mode: bgs

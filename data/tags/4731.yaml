@@ -3,7 +3,7 @@ slug: force-display-class-ui
 enumName: FORCE_DISPLAY_CLASS_UI
 
 value:
-  type: unknown
+  type: boolean
 
 description: 强制显示职业 UI。
 

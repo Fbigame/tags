@@ -3,7 +3,7 @@ slug: bacon-triple-upgrade-minion-id
 enumName: BACON_TRIPLE_UPGRADE_MINION_ID
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 随从金色版
 mode: bgs

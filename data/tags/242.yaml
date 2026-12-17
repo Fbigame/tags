@@ -3,7 +3,7 @@ slug: cant-be-removed-from-game
 enumName: CANT_BE_REMOVED_FROM_GAME
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不可从游戏中移除（受动）。
 

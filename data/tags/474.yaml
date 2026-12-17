@@ -3,7 +3,7 @@ slug: modify-definition-health
 enumName: MODIFY_DEFINITION_HEALTH
 
 value:
-  type: unknown
+  type: number
 
 description: 修改定义生命值。
 

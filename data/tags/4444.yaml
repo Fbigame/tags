@@ -3,7 +3,7 @@ slug: bacon-alt-tavern-coin-used
 enumName: BACON_ALT_TAVERN_COIN_USED
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋另类酒馆铸币已使用。
 

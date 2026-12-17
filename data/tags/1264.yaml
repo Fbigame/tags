@@ -3,7 +3,7 @@ slug: empower-priest
 enumName: EMPOWER_PRIEST
 
 value:
-  type: unknown
+  type: number
 
 description: 祈求：牧师
 

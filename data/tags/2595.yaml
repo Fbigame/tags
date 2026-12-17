@@ -2,7 +2,7 @@ id: 2595
 slug: tag-2595
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅出现于[加尔]相关实体的标记。
 

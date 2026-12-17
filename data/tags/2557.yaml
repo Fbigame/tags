@@ -3,7 +3,7 @@ slug: spellcraft-hint
 enumName: SPELLCRAFT_HINT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 法术锻造提示。
 

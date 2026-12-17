@@ -3,7 +3,7 @@ slug: score-value-1
 enumName: SCORE_VALUE_1
 
 value:
-  type: unknown
+  type: number
 
 description: 计数1
 

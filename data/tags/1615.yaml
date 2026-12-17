@@ -3,7 +3,7 @@ slug: force-no-custom-keyword-spells
 enumName: FORCE_NO_CUSTOM_KEYWORD_SPELLS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 强制不使用自定义的关键字法术视觉。
 

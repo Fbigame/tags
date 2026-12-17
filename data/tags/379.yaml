@@ -3,7 +3,7 @@ slug: cant-be-targeted-by-battlecries
 enumName: CANT_BE_TARGETED_BY_BATTLECRIES
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不可被战吼指定为目标。
 

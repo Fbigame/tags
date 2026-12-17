@@ -3,7 +3,7 @@ slug: always-use-fast-actor-triggers
 enumName: ALWAYS_USE_FAST_ACTOR_TRIGGERS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 总是使用快速触发动画。
 

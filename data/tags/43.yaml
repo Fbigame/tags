@@ -3,7 +3,7 @@ slug: exhausted
 enumName: EXHAUSTED
 
 value:
-  type: unknown
+  type: number
 
 description: 随从已攻击过或费用资源已消耗（武器已用、技能已用等）。
 

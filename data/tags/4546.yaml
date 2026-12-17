@@ -2,7 +2,7 @@ id: 4546
 slug: tag-4546
 
 value:
-  type: unknown
+  type: boolean
 
 description: 非拼装主体
 

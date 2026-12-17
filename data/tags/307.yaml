@@ -3,7 +3,7 @@ slug: stealth-ready
 enumName: STEALTH_READY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 潜行可视缓存。
 

@@ -2,7 +2,7 @@ id: 2033
 slug: tag-2033
 
 value:
-  type: unknown
+  type: number
 
 description: 废弃迪亚波罗战利品等级
 mode: bgs

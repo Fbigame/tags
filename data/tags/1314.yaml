@@ -3,7 +3,7 @@ slug: debug-display-tag-top-right
 enumName: DEBUG_DISPLAY_TAG_TOP_RIGHT
 
 value:
-  type: unknown
+  type: tagId
 
 description: 在卡牌右上角显示指定标签值。
 

@@ -3,7 +3,7 @@ slug: azure-arcane-spell-buff
 enumName: AZURE_ARCANE_SPELL_BUFF
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 蔚蓝奥术法术增益。
 

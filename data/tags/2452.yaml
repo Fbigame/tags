@@ -3,7 +3,7 @@ slug: bacon-number-hero-refresh-available
 enumName: BACON_NUMBER_HERO_REFRESH_AVAILABLE
 
 value:
-  type: unknown
+  type: number
 
 description: 战棋英雄可刷新次数。
 

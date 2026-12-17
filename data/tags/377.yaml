@@ -2,6 +2,6 @@ id: 377
 slug: tag-377
 
 value:
-  type: unknown
+  type: boolean
 
 description: 废弃抽到时释放

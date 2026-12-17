@@ -3,7 +3,7 @@ slug: start-with-1-health
 enumName: START_WITH_1_HEALTH
 
 value:
-  type: unknown
+  type: number
 
 description: 开局 1 血（战棋/佣兵英雄标记）。
 

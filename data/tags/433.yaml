@@ -3,7 +3,7 @@ slug: ignore-taunt
 enumName: IGNORE_TAUNT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 无视嘲讽。
 

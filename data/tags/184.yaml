@@ -3,7 +3,7 @@ slug: cardtext
 enumName: CARDTEXT
 
 value:
-  type: unknown
+  type: localizedString
 
 description: 卡牌描述
 

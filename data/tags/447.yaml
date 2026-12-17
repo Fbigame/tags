@@ -3,7 +3,7 @@ slug: minion-type-reference
 enumName: MINION_TYPE_REFERENCE
 
 value:
-  type: unknown
+  type: enum
 
 description: 该卡效果引用的种族枚举。
 

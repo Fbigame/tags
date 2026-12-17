@@ -3,7 +3,7 @@ slug: additional-play-reqs-1
 enumName: ADDITIONAL_PLAY_REQS_1
 
 value:
-  type: unknown
+  type: enum
 
 description: 附加打出条件枚举。
 

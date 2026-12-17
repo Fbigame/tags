@@ -3,7 +3,7 @@ slug: bacon-hero-first-trinket-leaderboard-sdn2
 enumName: BACON_HERO_FIRST_TRINKET_LEADERBOARD_SDN2
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 战棋英雄排行榜中第一饰品的展示参数（SDN2）。
 

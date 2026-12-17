@@ -3,7 +3,7 @@ slug: tavern-spell-attack-increase
 enumName: TAVERN_SPELL_ATTACK_INCREASE
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆法术攻击力提升。
 

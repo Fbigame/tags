@@ -3,7 +3,7 @@ slug: burning
 enumName: BURNING
 
 value:
-  type: unknown
+  type: boolean
 
 description: 燃烧状态。
 

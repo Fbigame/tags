@@ -3,7 +3,7 @@ slug: disable-turn-indicators
 enumName: DISABLE_TURN_INDICATORS
 
 value:
-  type: unknown
+  type: number
 
 description: 禁用回合指示器。
 

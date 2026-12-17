@@ -3,7 +3,7 @@ slug: bacon-hero-first-trinket-leaderboard-alt-text
 enumName: BACON_HERO_FIRST_TRINKET_LEADERBOARD_ALT_TEXT
 
 value:
-  type: unknown
+  type: localizedString
 
 description: 战棋英雄排行榜中第一饰品的展示参数（替代文本）。
 

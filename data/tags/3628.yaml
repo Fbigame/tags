@@ -3,7 +3,7 @@ slug: tag-launchpad-ability
 enumName: TAG_LAUNCHPAD_ABILITY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 发射台技能。
 

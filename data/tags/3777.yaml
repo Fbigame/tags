@@ -3,7 +3,7 @@ slug: bacon-override-cost-color
 enumName: BACON_OVERRIDE_COST_COLOR
 
 value:
-  type: unknown
+  type: number
 
 description: 战棋覆盖费用颜色。
 

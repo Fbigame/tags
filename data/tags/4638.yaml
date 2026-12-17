@@ -3,7 +3,7 @@ slug: bacon-timewarp-chronum-tooltip
 enumName: BACON_TIMEWARP_CHRONUM_TOOLTIP
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋时光扭曲 Chronum 提示文本。
 

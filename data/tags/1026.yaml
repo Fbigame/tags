@@ -3,7 +3,7 @@ slug: puzzle-name
 enumName: PUZZLE_NAME
 
 value:
-  type: unknown
+  type: localizedString
 
 description: 谜题名称。
 

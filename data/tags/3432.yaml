@@ -3,7 +3,7 @@ slug: created-by-twinspell
 enumName: CREATED_BY_TWINSPELL
 
 value:
-  type: unknown
+  type: boolean
 
 description: 双生法术。
 

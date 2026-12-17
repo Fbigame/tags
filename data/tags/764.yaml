@@ -3,7 +3,7 @@ slug: loot-card-1
 enumName: LOOT_CARD_1
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 掉落奖励卡引用（地下城冒险用）。
 

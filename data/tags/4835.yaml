@@ -3,7 +3,7 @@ slug: chef-nethrek-requirement
 enumName: CHEF_NETHREK_REQUIREMENT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 主厨奈瑟雷克
 

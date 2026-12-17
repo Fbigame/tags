@@ -3,7 +3,7 @@ slug: modify-definition-attack
 enumName: MODIFY_DEFINITION_ATTACK
 
 value:
-  type: unknown
+  type: number
 
 description: 直接改卡牌定义的攻（影响所有同卡实体）。
 

@@ -3,7 +3,7 @@ slug: protecting
 enumName: PROTECTING
 
 value:
-  type: unknown
+  type: boolean
 
 description: 随从当前正作为嘲讽者拦截攻击。
 

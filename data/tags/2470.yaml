@@ -3,7 +3,7 @@ slug: lettuce-ability-tile-visual-public-speed
 enumName: LETTUCE_ABILITY_TILE_VISUAL_PUBLIC_SPEED
 
 value:
-  type: unknown
+  type: number
 
 description: 佣兵技能格公共速度视觉。
 

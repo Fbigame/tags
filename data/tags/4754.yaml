@@ -3,7 +3,7 @@ slug: old-god
 enumName: OLD_GOD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 古神
 

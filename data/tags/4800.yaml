@@ -3,7 +3,7 @@ slug: cosmetic-action
 enumName: COSMETIC_ACTION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 装饰品动作
 

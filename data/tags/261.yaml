@@ -3,7 +3,7 @@ slug: just-played
 enumName: JUST_PLAYED
 
 value:
-  type: unknown
+  type: number
 
 description: "本回合刚被打出（常用于\"刚打出的随从\"判定）。"
 

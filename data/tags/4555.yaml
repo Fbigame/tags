@@ -3,7 +3,7 @@ slug: madness-card
 enumName: MADNESS_CARD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 疯狂卡。
 

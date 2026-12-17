@@ -3,7 +3,7 @@ slug: echoing-ooze-spell
 enumName: ECHOING_OOZE_SPELL
 
 value:
-  type: unknown
+  type: boolean
 
 description: "回响软泥法术（\"软泥怪回响\"内部标记）。"
 

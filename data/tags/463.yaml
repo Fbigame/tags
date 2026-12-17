@@ -2,7 +2,7 @@ id: 463
 slug: tag-463
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅用于 Boss 暴龙王克鲁什（King Krush）的战斗标记。
 

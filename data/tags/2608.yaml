@@ -2,7 +2,7 @@ id: 2608
 slug: tag-2608
 
 value:
-  type: unknown
+  type: number
 
 description: 破旧的鱼人技能
 mode: merc

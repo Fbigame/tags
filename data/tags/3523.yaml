@@ -3,7 +3,7 @@ slug: quest-hide-progress
 enumName: QUEST_HIDE_PROGRESS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 隐藏任务进度
 

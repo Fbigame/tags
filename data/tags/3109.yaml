@@ -3,7 +3,7 @@ slug: fx-datanum-3
 enumName: FX_DATANUM_3
 
 value:
-  type: unknown
+  type: number
 
 description: 特效数据编号 3。
 

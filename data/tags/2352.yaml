@@ -3,7 +3,7 @@ slug: location-action-cost
 enumName: LOCATION_ACTION_COST
 
 value:
-  type: unknown
+  type: number
 
 description: 激活地标法力值消耗(疑似废弃)
 

@@ -3,7 +3,7 @@ slug: electric-charge-level
 enumName: ELECTRIC_CHARGE_LEVEL
 
 value:
-  type: unknown
+  type: number
 
 description: 电能充能等级（砰砰计划实验室相关内部字段）。
 

@@ -2,7 +2,7 @@ id: 3800
 slug: tag-3800
 
 value:
-  type: unknown
+  type: boolean
 
 description: "酒馆复生保留最大生命值"
 mode: bgs

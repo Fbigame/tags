@@ -3,7 +3,7 @@ slug: bacon-maneuver
 enumName: BACON_MANEUVER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋机动。
 

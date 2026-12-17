@@ -3,7 +3,7 @@ slug: num-minions-killed-this-turn
 enumName: NUM_MINIONS_KILLED_THIS_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合消灭随从数。
 

@@ -3,7 +3,7 @@ slug: block-all-input
 enumName: BLOCK_ALL_INPUT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 屏蔽所有输入（过场动画期间锁操作）。
 

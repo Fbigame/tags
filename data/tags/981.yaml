@@ -3,7 +3,7 @@ slug: puzzle-progress-total
 enumName: PUZZLE_PROGRESS_TOTAL
 
 value:
-  type: unknown
+  type: number
 
 description: 谜题目标进度。
 

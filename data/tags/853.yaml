@@ -2,7 +2,7 @@ id: 853
 slug: tag-853
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 磁力额外效果来源卡牌
 

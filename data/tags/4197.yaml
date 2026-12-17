@@ -3,7 +3,7 @@ slug: bacon-elemental-tooltip
 enumName: BACON_ELEMENTAL_TOOLTIP
 
 value:
-  type: unknown
+  type: string
 
 description: 酒馆战棋元素提示文本。
 

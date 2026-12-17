@@ -3,7 +3,7 @@ slug: progressbar-total
 enumName: PROGRESSBAR_TOTAL
 
 value:
-  type: unknown
+  type: number
 
 description: 总量。
 

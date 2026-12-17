@@ -3,7 +3,7 @@ slug: was-discover-option
 enumName: WAS_DISCOVER_OPTION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 曾是发现选项。
 

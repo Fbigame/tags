@@ -3,7 +3,7 @@ slug: hero-power-entity
 enumName: HERO_POWER_ENTITY
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 英雄技能实体引用。
 

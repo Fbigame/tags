@@ -2,7 +2,7 @@ id: 333
 slug: tag-333
 
 value:
-  type: unknown
+  type: boolean
 
 description: "某种食尸鬼tag"
 

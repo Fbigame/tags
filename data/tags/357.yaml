@@ -3,7 +3,7 @@ slug: spell-healing-double
 enumName: SPELL_HEALING_DOUBLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 治疗效果翻倍。
 

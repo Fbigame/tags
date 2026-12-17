@@ -3,7 +3,7 @@ slug: cant-be-readied
 enumName: CANT_BE_READIED
 
 value:
-  type: unknown
+  type: number
 
 description: 不可被就绪（受动）。
 

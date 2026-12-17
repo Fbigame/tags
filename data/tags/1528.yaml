@@ -3,7 +3,7 @@ slug: poisonous-instant
 enumName: POISONOUS_INSTANT
 
 value:
-  type: unknown
+  type: number
 
 description: 即时剧毒（不等伤害结算直接消灭）。
 

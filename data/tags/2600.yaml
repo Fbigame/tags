@@ -3,7 +3,7 @@ slug: immolatestage
 enumName: IMMOLATESTAGE
 
 value:
-  type: unknown
+  type: enum
 
 description: "IMMOLATESTAGE 控制献祭（Immolate）动画的当前阶段"
 

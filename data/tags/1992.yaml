@@ -3,7 +3,7 @@ slug: questline-final-reward-database-id
 enumName: QUESTLINE_FINAL_REWARD_DATABASE_ID
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 任务线最终奖励
 

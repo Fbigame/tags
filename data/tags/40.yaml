@@ -3,7 +3,7 @@ slug: attached
 enumName: ATTACHED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 该实体（附魔/光环/武器）正附着于某实体。
 

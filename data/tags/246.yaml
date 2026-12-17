@@ -3,7 +3,7 @@ slug: cant-be-targeted
 enumName: CANT_BE_TARGETED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不可被指定为目标（泛指）。
 

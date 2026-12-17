@@ -3,7 +3,7 @@ slug: hide-restart-button
 enumName: HIDE_RESTART_BUTTON
 
 value:
-  type: unknown
+  type: boolean
 
 description: 隐藏重开按钮。
 

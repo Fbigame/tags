@@ -3,7 +3,7 @@ slug: pet-leveloverride
 enumName: PET_LEVELOVERRIDE
 
 value:
-  type: unknown
+  type: number
 
 description: 宠物等级覆盖。
 

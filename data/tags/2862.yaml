@@ -2,7 +2,7 @@ id: 2862
 slug: tag-2862
 
 value:
-  type: unknown
+  type: boolean
 
 description: 引用技能
 mode: merc

@@ -3,7 +3,7 @@ slug: lettuce-spelldamagefrost
 enumName: LETTUCE_SPELLDAMAGEFROST
 
 value:
-  type: unknown
+  type: number
 
 description: 提供冰霜派系的法术伤害加成（佣兵战纪中为技能法强）。
 

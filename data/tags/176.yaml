@@ -3,7 +3,7 @@ slug: maxresources
 enumName: MAXRESOURCES
 
 value:
-  type: unknown
+  type: number
 
 description: 曾达到的最大法力水晶数（如古夫·血松的+法力上限效果）。
 

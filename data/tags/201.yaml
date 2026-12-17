@@ -3,7 +3,7 @@ slug: faction
 enumName: FACTION
 
 value:
-  type: unknown
+  type: enum
 
 description: "阵营，其实没啥用"
 

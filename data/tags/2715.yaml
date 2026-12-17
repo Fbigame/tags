@@ -3,7 +3,7 @@ slug: bacon-hero-quest-reward-completed
 enumName: BACON_HERO_QUEST_REWARD_COMPLETED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 酒馆战棋英雄任务奖励是否已完成。
 

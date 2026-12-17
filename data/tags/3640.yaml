@@ -3,7 +3,7 @@ slug: starship-launch-cost-discount
 enumName: STARSHIP_LAUNCH_COST_DISCOUNT
 
 value:
-  type: unknown
+  type: number
 
 description: 星舰发射费用减免。
 

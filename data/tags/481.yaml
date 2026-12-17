@@ -2,6 +2,6 @@ id: 481
 slug: tag-481
 
 value:
-  type: unknown
+  type: number
 
 description: 废弃消耗生命值

@@ -2,7 +2,7 @@ id: 2439
 slug: tag-2439
 
 value:
-  type: unknown
+  type: boolean
 
 description: 死而复生内部标记。
 

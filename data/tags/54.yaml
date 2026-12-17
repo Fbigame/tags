@@ -3,7 +3,7 @@ slug: history-proxy
 enumName: HISTORY_PROXY
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 回放历史中代表另一实体的代理实体。
 

@@ -2,7 +2,7 @@ id: 2711
 slug: tag-2711
 
 value:
-  type: unknown
+  type: boolean
 
 description: 大副标记。
 

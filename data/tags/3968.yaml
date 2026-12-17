@@ -3,7 +3,7 @@ slug: non-keyword-charge
 enumName: NON_KEYWORD_CHARGE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 非关键字冲锋。
 

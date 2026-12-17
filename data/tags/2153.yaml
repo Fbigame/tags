@@ -2,7 +2,7 @@ id: 2153
 slug: tag-2153
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 英雄变身后
 mode: bgs

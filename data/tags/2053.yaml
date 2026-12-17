@@ -3,7 +3,7 @@ slug: bacon-bartender-card-id
 enumName: BACON_BARTENDER_CARD_ID
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 酒保卡 id（战棋酒馆界面形象）。
 

@@ -3,7 +3,7 @@ slug: pending-transform-to-card
 enumName: PENDING_TRANSFORM_TO_CARD
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 待变形为某卡（延迟变形队列）。
 

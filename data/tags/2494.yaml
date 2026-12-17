@@ -3,7 +3,7 @@ slug: lettuce-equipment-tier
 enumName: LETTUCE_EQUIPMENT_TIER
 
 value:
-  type: unknown
+  type: number
 
 description: 装备等级
 mode: merc

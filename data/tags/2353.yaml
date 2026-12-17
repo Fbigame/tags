@@ -3,7 +3,7 @@ slug: location-action-cooldown
 enumName: LOCATION_ACTION_COOLDOWN
 
 value:
-  type: unknown
+  type: number
 
 description: 地标行动冷却。
 

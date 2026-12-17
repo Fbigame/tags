@@ -2,7 +2,7 @@ id: 3573
 slug: tag-3573
 
 value:
-  type: unknown
+  type: boolean
 
 description: 废弃
 mode: bgs

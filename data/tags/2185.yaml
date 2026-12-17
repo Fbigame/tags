@@ -3,7 +3,7 @@ slug: deathblow
 enumName: DEATHBLOW
 
 value:
-  type: unknown
+  type: boolean
 
 description: "佣兵·击杀"
 mode: merc

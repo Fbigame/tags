@@ -3,7 +3,7 @@ slug: bacon-hero-early-access
 enumName: BACON_HERO_EARLY_ACCESS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋英雄提前体验。
 

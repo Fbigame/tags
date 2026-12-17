@@ -3,7 +3,7 @@ slug: shifting
 enumName: SHIFTING
 
 value:
-  type: unknown
+  type: number
 
 description: 值会周期性改变的卡（shift 系列卡牌标记）。
 

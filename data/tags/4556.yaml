@@ -4,7 +4,7 @@ enumName: CRAFT
 # GAME_TAG aliases: ASSEMBLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 拼装
 

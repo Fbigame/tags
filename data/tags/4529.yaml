@@ -3,7 +3,7 @@ slug: bacon-turns-until-alt-tavern
 enumName: BACON_TURNS_UNTIL_ALT_TAVERN
 
 value:
-  type: unknown
+  type: number
 
 description: 距离下次另类酒馆的回合数。
 

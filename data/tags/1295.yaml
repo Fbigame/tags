@@ -3,7 +3,7 @@ slug: ui-buff-set-cost-zero
 enumName: UI_BUFF_SET_COST_ZERO
 
 value:
-  type: unknown
+  type: boolean
 
 description: 法力值消耗置0
 

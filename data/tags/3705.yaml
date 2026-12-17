@@ -3,7 +3,7 @@ slug: bacon-is-potential-trinket
 enumName: BACON_IS_POTENTIAL_TRINKET
 
 value:
-  type: unknown
+  type: boolean
 
 description: "标记一个实体为\"潜在饰品\""
 mode: bgs

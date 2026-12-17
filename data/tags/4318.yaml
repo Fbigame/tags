@@ -3,7 +3,7 @@ slug: tho-defeated-opposing-ally
 enumName: THO_DEFEATED_OPPOSING_ALLY
 
 value:
-  type: unknown
+  type: boolean
 
 description: THO 模式中击败了对方队友。
 

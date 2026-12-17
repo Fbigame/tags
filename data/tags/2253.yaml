@@ -3,7 +3,7 @@ slug: current-temp-spellpower-frost
 enumName: CURRENT_TEMP_SPELLPOWER_FROST
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合临时的冰霜派系法术伤害加成。
 

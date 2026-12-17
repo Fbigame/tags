@@ -3,7 +3,7 @@ slug: current-temp-spellpower-physical
 enumName: CURRENT_TEMP_SPELLPOWER_PHYSICAL
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合临时的物理派系法术伤害加成。
 

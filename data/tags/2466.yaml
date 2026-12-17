@@ -2,7 +2,7 @@ id: 2466
 slug: tag-2466
 
 value:
-  type: unknown
+  type: boolean
 
 description: 任务
 mode: bgs

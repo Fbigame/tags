@@ -2,7 +2,7 @@ id: 3218
 slug: tag-3218
 
 value:
-  type: unknown
+  type: boolean
 
 description: 禁用刷新
 mode: bgs

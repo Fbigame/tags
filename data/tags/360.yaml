@@ -3,7 +3,7 @@ slug: to-be-destroyed
 enumName: TO_BE_DESTROYED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 本回合结束将被消灭（斩杀标记）。
 

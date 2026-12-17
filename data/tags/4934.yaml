@@ -3,7 +3,7 @@ slug: bacon-mystery-health-in-card-export
 enumName: BACON_MYSTERY_HEALTH_IN_CARD_EXPORT
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 输出问号生命值
 

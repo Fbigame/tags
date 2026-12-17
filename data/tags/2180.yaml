@@ -3,7 +3,7 @@ slug: vulnerable
 enumName: VULNERABLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 被易伤状态。
 

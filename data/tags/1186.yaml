@@ -3,7 +3,7 @@ slug: deprecated-twinspell-copy
 enumName: DEPRECATED_TWINSPELL_COPY
 
 value:
-  type: unknown
+  type: number
 
 description: (废弃的)使用后衍生
 

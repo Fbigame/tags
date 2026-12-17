@@ -3,7 +3,7 @@ slug: forges-into
 enumName: FORGES_INTO
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 锻造为
 

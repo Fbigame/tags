@@ -2,7 +2,7 @@ id: 4463
 slug: tag-4463
 
 value:
-  type: unknown
+  type: boolean
 
 description: 时空扭曲中立
 mode: bgs

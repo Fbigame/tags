@@ -2,7 +2,7 @@ id: 2156
 slug: tag-2156
 
 value:
-  type: unknown
+  type: boolean
 
 description: 与酒馆卡池相关的标记，与 in-bobs-tavern 并存，用途细节未定。
 

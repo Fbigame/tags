@@ -3,7 +3,7 @@ slug: bacon-awaiting-hand-protected-spawn
 enumName: BACON_AWAITING_HAND_PROTECTED_SPAWN
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋等待手牌保护生成。
 

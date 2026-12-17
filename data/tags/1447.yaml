@@ -3,7 +3,7 @@ slug: player-triples
 enumName: PLAYER_TRIPLES
 
 value:
-  type: unknown
+  type: number
 
 description: 玩家三连次数（战棋）。
 

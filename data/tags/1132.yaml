@@ -3,7 +3,7 @@ slug: alternate-mouse-over-card
 enumName: ALTERNATE_MOUSE_OVER_CARD
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 鼠标查看时替换为卡牌
 

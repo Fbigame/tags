@@ -2,7 +2,7 @@ id: 1567
 slug: tag-1567
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅出现于{战斗开始时英雄技能}相关实体的标记。
 

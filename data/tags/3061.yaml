@@ -2,7 +2,7 @@ id: 3061
 slug: tag-3061
 
 value:
-  type: unknown
+  type: boolean
 
 description: 废弃
 mode: bgs

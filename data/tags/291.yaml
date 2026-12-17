@@ -3,7 +3,7 @@ slug: current-spellpower-base
 enumName: CURRENT_SPELLPOWER_BASE
 
 value:
-  type: unknown
+  type: number
 
 description: 玩家身上法伤加成的基准值。
 

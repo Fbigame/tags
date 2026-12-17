@@ -3,7 +3,7 @@ slug: bacon-alt-tavern-in-progress
 enumName: BACON_ALT_TAVERN_IN_PROGRESS
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋另类酒馆进行中。
 

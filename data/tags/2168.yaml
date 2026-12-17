@@ -3,7 +3,7 @@ slug: lettuce-bounty-boss
 enumName: LETTUCE_BOUNTY_BOSS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 悬赏首领
 mode: merc

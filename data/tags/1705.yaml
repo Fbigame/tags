@@ -3,7 +3,7 @@ slug: lettuce-mercenaries-to-nominate
 enumName: LETTUCE_MERCENARIES_TO_NOMINATE
 
 value:
-  type: unknown
+  type: number
 
 description: 待提名的佣兵。
 

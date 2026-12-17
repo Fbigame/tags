@@ -3,7 +3,7 @@ slug: score-value-2
 enumName: SCORE_VALUE_2
 
 value:
-  type: unknown
+  type: number
 
 description: 计数2
 

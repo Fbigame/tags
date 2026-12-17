@@ -3,7 +3,7 @@ slug: puzzle-completed
 enumName: PUZZLE_COMPLETED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 谜题已完成。
 

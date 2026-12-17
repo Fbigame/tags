@@ -3,7 +3,7 @@ slug: copied-from-entity-id
 enumName: COPIED_FROM_ENTITY_ID
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 复制来源实体 id。
 

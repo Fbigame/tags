@@ -3,7 +3,7 @@ slug: lifesteal-damages-opposing-hero
 enumName: LIFESTEAL_DAMAGES_OPPOSING_HERO
 
 value:
-  type: unknown
+  type: number
 
 description: 吸血伤害敌方英雄（吸血效果反向变体）。
 

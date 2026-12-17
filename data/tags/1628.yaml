@@ -3,7 +3,7 @@ slug: use-leaderboard-as-spawn-origin
 enumName: USE_LEADERBOARD_AS_SPAWN_ORIGIN
 
 value:
-  type: unknown
+  type: number
 
 description: 以排行榜作为生成原点（棋盘生成位置参照）。
 

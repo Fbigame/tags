@@ -3,7 +3,7 @@ slug: progressbar-show
 enumName: PROGRESSBAR_SHOW
 
 value:
-  type: unknown
+  type: number
 
 description: 是否显示。
 

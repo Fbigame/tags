@@ -2,7 +2,7 @@ id: 3840
 slug: tag-3840
 
 value:
-  type: unknown
+  type: boolean
 
 description: 磁力变量。
 

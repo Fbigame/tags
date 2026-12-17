@@ -3,7 +3,7 @@ slug: building-up
 enumName: BUILDING_UP
 
 value:
-  type: unknown
+  type: boolean
 
 description: 蓄力中（多回合蓄力类效果状态）。
 

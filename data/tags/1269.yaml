@@ -3,7 +3,7 @@ slug: twinspellpending
 enumName: TWINSPELLPENDING
 
 value:
-  type: unknown
+  type: number
 
 description: 本牌打出后待生成复制。
 

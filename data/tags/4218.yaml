@@ -3,7 +3,7 @@ slug: bacon-hero-first-trinket-leaderboard-sdn3
 enumName: BACON_HERO_FIRST_TRINKET_LEADERBOARD_SDN3
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 酒馆战棋第一件饰品的 SDN3 排行榜展示参数。
 

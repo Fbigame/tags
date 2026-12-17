@@ -3,7 +3,7 @@ slug: suppress-evil-twin-mustache-sound
 enumName: SUPPRESS_EVIL_TWIN_MUSTACHE_SOUND
 
 value:
-  type: unknown
+  type: boolean
 
 description: 静音邪恶双胞胎音效。
 

@@ -3,7 +3,7 @@ slug: hide-cost
 enumName: HIDE_COST
 
 value:
-  type: unknown
+  type: number
 
 description: 隐藏法力值
 

@@ -3,7 +3,7 @@ slug: bacon-medivac-tooltip
 enumName: BACON_MEDIVAC_TOOLTIP
 
 value:
-  type: unknown
+  type: string
 
 description: 酒馆战棋医疗运输机提示文本。
 

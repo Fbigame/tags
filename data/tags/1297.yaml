@@ -3,7 +3,7 @@ slug: ui-buff-atk-up
 enumName: UI_BUFF_ATK_UP
 
 value:
-  type: unknown
+  type: number
 
 description: 攻击力增加
 

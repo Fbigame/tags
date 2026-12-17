@@ -3,7 +3,7 @@ slug: score-labelid-1
 enumName: SCORE_LABELID_1
 
 value:
-  type: unknown
+  type: number
 
 description: 任务/成就界面的展示文本引用。
 

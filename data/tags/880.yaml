@@ -3,7 +3,7 @@ slug: ethereal
 enumName: ETHEREAL
 
 value:
-  type: unknown
+  type: boolean
 
 description: 灵体状态。
 

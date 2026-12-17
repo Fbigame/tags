@@ -2,7 +2,7 @@ id: 2573
 slug: tag-2573
 
 value:
-  type: unknown
+  type: boolean
 
 description: 深渊守卫内部标记。
 

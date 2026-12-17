@@ -3,7 +3,7 @@ slug: drustvar-horror-debug-current-spell-database-id
 enumName: DRUSTVAR_HORROR_DEBUG_CURRENT_SPELL_DATABASE_ID
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 当前法术 dbf id/迭代/最大迭代。
 

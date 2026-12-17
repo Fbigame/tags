@@ -3,7 +3,7 @@ slug: wait-for-player-reconnect-period
 enumName: WAIT_FOR_PLAYER_RECONNECT_PERIOD
 
 value:
-  type: unknown
+  type: number
 
 description: 等待玩家重连时长（秒）。
 

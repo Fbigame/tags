@@ -3,7 +3,7 @@ slug: bacon-duos-punish-leavers
 enumName: BACON_DUOS_PUNISH_LEAVERS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 双打惩罚退赛者。
 

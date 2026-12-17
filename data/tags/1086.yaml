@@ -2,7 +2,7 @@ id: 1086
 slug: tag-1086
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 英雄技能升级
 

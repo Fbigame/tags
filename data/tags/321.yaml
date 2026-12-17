@@ -3,7 +3,7 @@ slug: collectible
 enumName: COLLECTIBLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 可收集
 

@@ -3,7 +3,7 @@ slug: player-leaderboard-place
 enumName: PLAYER_LEADERBOARD_PLACE
 
 value:
-  type: unknown
+  type: number
 
 description: 排行榜名次（战棋实时排名）。
 

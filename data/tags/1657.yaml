@@ -3,7 +3,7 @@ slug: lettuce-selected-target
 enumName: LETTUCE_SELECTED_TARGET
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 佣兵已选择的目标。
 

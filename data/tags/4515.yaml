@@ -3,7 +3,7 @@ slug: madness
 enumName: MADNESS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 疯狂（状态/机制标记）。
 

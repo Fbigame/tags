@@ -3,7 +3,7 @@ slug: hidden-choice-override
 enumName: HIDDEN_CHOICE_OVERRIDE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 隐藏选项覆盖。
 

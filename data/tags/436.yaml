@@ -3,7 +3,7 @@ slug: cthun
 enumName: CTHUN
 
 value:
-  type: unknown
+  type: boolean
 
 description: 上古之神克苏恩
 

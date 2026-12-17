@@ -3,7 +3,7 @@ slug: all-targets-random
 enumName: ALL_TARGETS_RANDOM
 
 value:
-  type: unknown
+  type: boolean
 
 description: 指定目标改为随机。
 

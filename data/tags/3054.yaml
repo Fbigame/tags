@@ -3,7 +3,7 @@ slug: cthun-attack-buff
 enumName: CTHUN_ATTACK_BUFF
 
 value:
-  type: unknown
+  type: number
 
 description: 克苏恩攻击力增益。
 

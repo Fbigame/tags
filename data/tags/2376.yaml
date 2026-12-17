@@ -3,7 +3,7 @@ slug: bacon-heropower-base-hero-id
 enumName: BACON_HEROPOWER_BASE_HERO_ID
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: "英雄技能->英雄"
 mode: bgs

@@ -3,7 +3,7 @@ slug: bacon-pirate-buffatkvalue
 enumName: BACON_PIRATE_BUFFATKVALUE
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋海盗攻击力加成值。
 

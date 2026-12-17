@@ -3,7 +3,7 @@ slug: extra-battlecries-additional
 enumName: EXTRA_BATTLECRIES_ADDITIONAL
 
 value:
-  type: unknown
+  type: number
 
 description: 与 base 相对。
 

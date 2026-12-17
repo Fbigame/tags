@@ -2,7 +2,7 @@ id: 2433
 slug: tag-2433
 
 value:
-  type: unknown
+  type: boolean
 
 description: 条件性伤害全部敌人。
 

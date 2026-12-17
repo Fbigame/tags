@@ -3,7 +3,7 @@ slug: bacon-quests-active
 enumName: BACON_QUESTS_ACTIVE
 
 value:
-  type: unknown
+  type: boolean
 
 description: "BACON_QUESTS_ACTIVE 是酒馆战棋中控制\"任务奖励\"系统是否启用的全局开关 tag"
 mode: bgs

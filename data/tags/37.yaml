@@ -3,7 +3,7 @@ slug: proposed-defender
 enumName: PROPOSED_DEFENDER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 攻击结算流程中被提议的防御方实体。
 

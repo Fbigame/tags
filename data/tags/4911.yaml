@@ -3,7 +3,7 @@ slug: old-god-cthun-tooltip
 enumName: OLD_GOD_CTHUN_TOOLTIP
 
 value:
-  type: unknown
+  type: string
 
 description: 克苏恩
 

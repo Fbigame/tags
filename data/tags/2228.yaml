@@ -3,7 +3,7 @@ slug: lettuce-versus-spell-state
 enumName: LETTUCE_VERSUS_SPELL_STATE
 
 value:
-  type: unknown
+  type: enum
 
 description: 佣兵对战法术状态。
 

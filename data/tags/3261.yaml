@@ -2,7 +2,7 @@ id: 3261
 slug: tag-3261
 
 value:
-  type: unknown
+  type: boolean
 
 description: 酒馆内增益
 mode: bgs

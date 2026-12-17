@@ -3,7 +3,7 @@ slug: lettuce-selected-subcard-index
 enumName: LETTUCE_SELECTED_SUBCARD_INDEX
 
 value:
-  type: unknown
+  type: number
 
 description: 佣兵已选择的子卡牌索引。
 

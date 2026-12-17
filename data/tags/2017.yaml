@@ -3,7 +3,7 @@ slug: max-slots-per-player-override
 enumName: MAX_SLOTS_PER_PLAYER_OVERRIDE
 
 value:
-  type: unknown
+  type: number
 
 description: 每玩家槽位上限覆盖。
 

@@ -3,7 +3,7 @@ slug: creator-dbid
 enumName: CREATOR_DBID
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 创建者 dbf id（区别于 CREATOR 实体 id）。
 

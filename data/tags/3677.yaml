@@ -3,7 +3,7 @@ slug: client-list-replacements-when-played
 enumName: CLIENT_LIST_REPLACEMENTS_WHEN_PLAYED
 
 value:
-  type: unknown
+  type: number
 
 description: 打出时客户端列出替换项。
 

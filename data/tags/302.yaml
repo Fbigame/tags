@@ -3,7 +3,7 @@ slug: next-ally-buff
 enumName: NEXT_ALLY_BUFF
 
 value:
-  type: unknown
+  type: number
 
 description: "战棋佣兵式\"下一个友方获得+X/+X\"的参数缓存。"
 

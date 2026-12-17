@@ -3,7 +3,7 @@ slug: bacon-anomaly-all-heroes-are-this-dbid
 enumName: BACON_ANOMALY_ALL_HEROES_ARE_THIS_DBID
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: "酒馆畸变·全员特定英雄牌"
 mode: bgs

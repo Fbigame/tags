@@ -3,7 +3,7 @@ slug: darkmoon-ticket
 enumName: DARKMOON_TICKET
 
 value:
-  type: unknown
+  type: number
 
 description: 暗月奖券（竞速赛资源计数）。
 

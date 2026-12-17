@@ -3,7 +3,7 @@ slug: smart-discover-debug-test-complete
 enumName: SMART_DISCOVER_DEBUG_TEST_COMPLETE
 
 value:
-  type: unknown
+  type: boolean
 
 description: “智能发现”调试字段：测试完成标记。
 

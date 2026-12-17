@@ -3,7 +3,7 @@ slug: current-temp-spellpower-shadow
 enumName: CURRENT_TEMP_SPELLPOWER_SHADOW
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合临时的暗影派系法术伤害加成。
 

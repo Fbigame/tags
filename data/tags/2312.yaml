@@ -3,7 +3,7 @@ slug: lettuce-refresh
 enumName: LETTUCE_REFRESH
 
 value:
-  type: unknown
+  type: number
 
 description: 刷新
 mode: merc

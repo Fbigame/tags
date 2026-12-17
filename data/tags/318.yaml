@@ -3,7 +3,7 @@ slug: predamage
 enumName: PREDAMAGE
 
 value:
-  type: unknown
+  type: number
 
 description: 伤害结算前记录的数值。
 

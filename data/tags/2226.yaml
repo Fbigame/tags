@@ -3,7 +3,7 @@ slug: bacon-diablo-fight-diablo-player-id
 enumName: BACON_DIABLO_FIGHT_DIABLO_PLAYER_ID
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 战棋迪亚波罗对战中的迪亚波罗玩家 id。
 

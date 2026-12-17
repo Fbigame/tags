@@ -3,7 +3,7 @@ slug: lettuce-passive-ability
 enumName: LETTUCE_PASSIVE_ABILITY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 被动技能
 mode: merc

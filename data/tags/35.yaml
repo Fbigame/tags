@@ -3,7 +3,7 @@ slug: protected
 enumName: PROTECTED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 被嘲讽随从挡住的实体。
 

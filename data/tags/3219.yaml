@@ -2,7 +2,7 @@ id: 3219
 slug: tag-3219
 
 value:
-  type: unknown
+  type: boolean
 
 description: 购买后自动刷新
 mode: bgs

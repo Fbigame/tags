@@ -3,7 +3,7 @@ slug: smart-discover-debug-entity-2
 enumName: SMART_DISCOVER_DEBUG_ENTITY_2
 
 value:
-  type: unknown
+  type: boolean
 
 description: “智能发现”调试字段：候选实体 2。
 

@@ -3,7 +3,7 @@ slug: zombeast
 enumName: ZOMBEAST
 
 value:
-  type: unknown
+  type: boolean
 
 description: "猎人\"合体兽\"衍生物标记。"
 

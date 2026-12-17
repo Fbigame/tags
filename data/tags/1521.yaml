@@ -3,7 +3,7 @@ slug: suppress-summon-vo-for-player
 enumName: SUPPRESS_SUMMON_VO_FOR_PLAYER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 对某玩家静音召唤语音。
 

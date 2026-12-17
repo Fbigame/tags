@@ -3,7 +3,7 @@ slug: bacon-buddy-3-times
 enumName: BACON_BUDDY_3_TIMES
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋伙伴第 3 次。
 

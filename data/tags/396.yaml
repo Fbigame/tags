@@ -3,7 +3,7 @@ slug: heropower-damage
 enumName: HEROPOWER_DAMAGE
 
 value:
-  type: unknown
+  type: number
 
 description: "英雄技能伤害"
 

@@ -3,7 +3,7 @@ slug: hall-of-fame
 enumName: HALL_OF_FAME
 
 value:
-  type: unknown
+  type: boolean
 
 description: "荣誉室"
 

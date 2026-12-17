@@ -2,7 +2,7 @@ id: 3124
 slug: tag-3124
 
 value:
-  type: unknown
+  type: boolean
 
 description: 废弃金色
 mode: bgs

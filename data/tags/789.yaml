@@ -3,7 +3,7 @@ slug: secret-deathrattle
 enumName: SECRET_DEATHRATTLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 秘密亡语
 

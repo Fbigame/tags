@@ -2,7 +2,7 @@ id: 349
 slug: tag-349
 
 value:
-  type: unknown
+  type: boolean
 
 description: "ImmuneToSpellpower不受法术伤害影响"
 

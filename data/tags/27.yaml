@@ -3,7 +3,7 @@ slug: hero-entity
 enumName: HERO_ENTITY
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 指向该玩家当前英雄实体的 id。
 

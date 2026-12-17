@@ -3,7 +3,7 @@ slug: pet-treats-generated
 enumName: PET_TREATS_GENERATED
 
 value:
-  type: unknown
+  type: number
 
 description: 已生成的宠物零食数。
 

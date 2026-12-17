@@ -3,7 +3,7 @@ slug: launchpad
 enumName: LAUNCHPAD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 发射台（星舰发射相关）。
 

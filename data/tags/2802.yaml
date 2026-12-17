@@ -3,7 +3,7 @@ slug: cardtext-entity-as-numbers
 enumName: CARDTEXT_ENTITY_AS_NUMBERS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 卡牌文本实体按数字显示。
 

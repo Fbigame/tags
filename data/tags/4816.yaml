@@ -3,7 +3,7 @@ slug: race-also-update-count
 enumName: RACE_ALSO_UPDATE_COUNT
 
 value:
-  type: unknown
+  type: number
 
 description: 种族同时更新计数。
 

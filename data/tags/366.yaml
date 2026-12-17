@@ -3,7 +3,7 @@ slug: hero-power-double
 enumName: HERO_POWER_DOUBLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: "英雄技能翻倍（如\"技能可以用两次\"）。"
 

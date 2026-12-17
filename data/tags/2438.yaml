@@ -3,7 +3,7 @@ slug: bacon-reduce-buy-cost
 enumName: BACON_REDUCE_BUY_COST
 
 value:
-  type: unknown
+  type: number
 
 description: 降低酒馆战棋购买费用。
 

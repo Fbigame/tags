@@ -3,7 +3,7 @@ slug: ghostly
 enumName: GHOSTLY
 
 value:
-  type: unknown
+  type: boolean
 
 description: "回响状态"
 

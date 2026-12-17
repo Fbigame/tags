@@ -3,7 +3,7 @@ slug: suppress-death-sound
 enumName: SUPPRESS_DEATH_SOUND
 
 value:
-  type: unknown
+  type: boolean
 
 description: 静音死亡音效（视觉/听觉控制）。
 

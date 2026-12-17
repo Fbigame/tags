@@ -3,7 +3,7 @@ slug: bacon-buy-buddy
 enumName: BACON_BUY_BUDDY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 酒馆战棋购买伙伴标记。
 

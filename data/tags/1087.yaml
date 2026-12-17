@@ -3,7 +3,7 @@ slug: squelch-non-game-triggers-and-modifiers
 enumName: SQUELCH_NON_GAME_TRIGGERS_AND_MODIFIERS
 
 value:
-  type: unknown
+  type: boolean
 
 description: 屏蔽非游戏触发与修正器（谜题重放时静默无关效果）。
 

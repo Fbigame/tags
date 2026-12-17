@@ -3,7 +3,7 @@ slug: bacon-buddy-enabled
 enumName: BACON_BUDDY_ENABLED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 启用伙伴机制
 mode: bgs

@@ -3,7 +3,7 @@ slug: progressbar-progress
 enumName: PROGRESSBAR_PROGRESS
 
 value:
-  type: unknown
+  type: number
 
 description: 当前值。
 

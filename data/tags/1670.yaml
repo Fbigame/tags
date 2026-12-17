@@ -3,7 +3,7 @@ slug: lettuce-current-cooldown
 enumName: LETTUCE_CURRENT_COOLDOWN
 
 value:
-  type: unknown
+  type: number
 
 description: 当前冷却
 mode: merc

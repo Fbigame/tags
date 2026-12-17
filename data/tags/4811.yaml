@@ -2,7 +2,7 @@ id: 4811
 slug: tag-4811
 
 value:
-  type: unknown
+  type: boolean
 
 description: 指向性酒馆法术
 mode: bgs

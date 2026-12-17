@@ -3,7 +3,7 @@ slug: lettuce-node-type
 enumName: LETTUCE_NODE_TYPE
 
 value:
-  type: unknown
+  type: enum
 
 description: 佣兵地图节点类型枚举。
 

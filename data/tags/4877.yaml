@@ -3,7 +3,7 @@ slug: was-ever-an-interactable-object
 enumName: WAS_EVER_AN_INTERACTABLE_OBJECT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 曾是可交互对象。
 

@@ -3,7 +3,7 @@ slug: bacon-num-paid-rerolls-used
 enumName: BACON_NUM_PAID_REROLLS_USED
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋已使用付费重掷次数。
 

@@ -3,7 +3,7 @@ slug: damage-dealt-to-hero-last-turn
 enumName: DAMAGE_DEALT_TO_HERO_LAST_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 上回合对英雄造成的伤害。
 

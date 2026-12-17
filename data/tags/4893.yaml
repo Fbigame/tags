@@ -3,7 +3,7 @@ slug: allow-targeting-arrow-with-no-target
 enumName: ALLOW_TARGETING_ARROW_WITH_NO_TARGET
 
 value:
-  type: unknown
+  type: boolean
 
 description: 允许无目标箭头。
 

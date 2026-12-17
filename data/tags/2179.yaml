@@ -3,7 +3,7 @@ slug: rooted
 enumName: ROOTED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 被定身，无法行动（佣兵状态）。
 

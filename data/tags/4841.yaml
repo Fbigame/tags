@@ -3,7 +3,7 @@ slug: genn-even-requirement
 enumName: GENN_EVEN_REQUIREMENT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 吉恩·格雷迈恩_偶数
 

@@ -3,7 +3,7 @@ slug: tho-teammate-player-id
 enumName: THO_TEAMMATE_PLAYER_ID
 
 value:
-  type: unknown
+  type: entityReference
 
 description: THO 模式中队友的玩家 ID。
 

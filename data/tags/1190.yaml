@@ -3,7 +3,7 @@ slug: proxy-galakrond
 enumName: PROXY_GALAKROND
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 命运抽取的迦拉克隆替身实体。
 

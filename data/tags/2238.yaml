@@ -2,7 +2,7 @@ id: 2238
 slug: tag-2238
 
 value:
-  type: unknown
+  type: boolean
 
 description: 金色
 mode: bgs

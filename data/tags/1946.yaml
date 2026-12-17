@@ -3,7 +3,7 @@ slug: spellpower-fire
 enumName: SPELLPOWER_FIRE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 火焰法术伤害
 

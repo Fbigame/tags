@@ -3,7 +3,7 @@ slug: num-turns-in-hand
 enumName: NUM_TURNS_IN_HAND
 
 value:
-  type: unknown
+  type: number
 
 description: 在手回合数。
 

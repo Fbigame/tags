@@ -3,7 +3,7 @@ slug: bacon-duo-teammate-player-id
 enumName: BACON_DUO_TEAMMATE_PLAYER_ID
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 战棋双打队友玩家 id。
 

@@ -3,7 +3,7 @@ slug: sinful-brand
 enumName: SINFUL_BRAND
 
 value:
-  type: unknown
+  type: boolean
 
 description: 罪孽烙印（恶魔猎手烙印体系标记）。
 

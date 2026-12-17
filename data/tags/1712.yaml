@@ -3,7 +3,7 @@ slug: lettuce-combat-from-high-to-low
 enumName: LETTUCE_COMBAT_FROM_HIGH_TO_LOW
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵战斗速度从高到低排序。
 

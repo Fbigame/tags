@@ -3,7 +3,7 @@ slug: zilliax-customizable-linked-cosmeticmoudle
 enumName: ZILLIAX_CUSTOMIZABLE_LINKED_COSMETICMOUDLE
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 奇3000模块对应外观
 

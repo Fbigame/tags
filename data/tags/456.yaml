@@ -3,7 +3,7 @@ slug: cant-be-fatigued
 enumName: CANT_BE_FATIGUED
 
 value:
-  type: unknown
+  type: boolean
 
 description: "不触发疲劳"
 

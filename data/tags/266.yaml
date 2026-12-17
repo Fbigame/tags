@@ -3,7 +3,7 @@ slug: combo-active
 enumName: COMBO_ACTIVE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 本次打出满足连击条件（此前已打出过牌）。
 

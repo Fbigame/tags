@@ -3,7 +3,7 @@ slug: mythic
 enumName: MYTHIC
 
 value:
-  type: unknown
+  type: boolean
 
 description: 神话（异变/品质标记）。
 

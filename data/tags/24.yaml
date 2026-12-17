@@ -3,7 +3,7 @@ slug: first-player
 enumName: FIRST_PLAYER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 先手玩家标记。
 

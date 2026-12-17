@@ -3,7 +3,7 @@ slug: bacon-current-combat-player-id
 enumName: BACON_CURRENT_COMBAT_PLAYER_ID
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 酒馆战棋当前战斗玩家 ID。
 

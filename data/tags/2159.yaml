@@ -3,7 +3,7 @@ slug: lettuce-keyword-attack
 enumName: LETTUCE_KEYWORD_ATTACK
 
 value:
-  type: unknown
+  type: boolean
 
 description: 攻击
 mode: merc

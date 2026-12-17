@@ -3,7 +3,7 @@ slug: fx-datanum-1
 enumName: FX_DATANUM_1
 
 value:
-  type: unknown
+  type: number
 
 description: 特效参数槽 1（客户端特效数值）。
 

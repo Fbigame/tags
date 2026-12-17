@@ -3,7 +3,7 @@ slug: cthun-health-buff
 enumName: CTHUN_HEALTH_BUFF
 
 value:
-  type: unknown
+  type: number
 
 description: 克苏恩生命值增益。
 

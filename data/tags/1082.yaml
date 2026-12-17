@@ -3,7 +3,7 @@ slug: sidekick-hero-power
 enumName: SIDEKICK_HERO_POWER
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 助手英雄技能。
 

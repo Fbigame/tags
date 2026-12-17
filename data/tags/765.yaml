@@ -3,7 +3,7 @@ slug: loot-card-2
 enumName: LOOT_CARD_2
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 战利品卡槽 2。
 

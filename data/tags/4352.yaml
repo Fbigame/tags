@@ -3,7 +3,7 @@ slug: locked
 enumName: LOCKED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 已锁定。
 

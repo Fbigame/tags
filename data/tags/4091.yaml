@@ -3,7 +3,7 @@ slug: arcane-ticket
 enumName: ARCANE_TICKET
 
 value:
-  type: unknown
+  type: number
 
 description: 奥术门票（战棋货币类）。
 

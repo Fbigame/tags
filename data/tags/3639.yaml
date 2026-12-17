@@ -2,7 +2,7 @@ id: 3639
 slug: tag-3639
 
 value:
-  type: unknown
+  type: boolean
 
 description: "饰品相关bool型tag"
 mode: bgs

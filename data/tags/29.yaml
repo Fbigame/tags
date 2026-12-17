@@ -3,7 +3,7 @@ slug: starthandsize
 enumName: STARTHANDSIZE
 
 value:
-  type: unknown
+  type: number
 
 description: 开局手牌数（先手 3 / 后手 4）。
 

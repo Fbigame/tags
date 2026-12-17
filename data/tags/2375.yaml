@@ -2,7 +2,7 @@ id: 2375
 slug: tag-2375
 
 value:
-  type: unknown
+  type: boolean
 
 description: 移回后备
 mode: merc

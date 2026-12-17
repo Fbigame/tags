@@ -2,7 +2,7 @@ id: 4559
 slug: tag-4559
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 视为畸变
 mode: bgs

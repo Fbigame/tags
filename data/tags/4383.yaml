@@ -3,7 +3,7 @@ slug: bacon-faction-banners-enabled
 enumName: BACON_FACTION_BANNERS_ENABLED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋派系横幅启用。
 

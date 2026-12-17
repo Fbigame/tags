@@ -3,7 +3,7 @@ slug: craftable-second-half-dbid
 enumName: CRAFTABLE_SECOND_HALF_DBID
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 可合成卡牌后半部分的 DBF ID。
 

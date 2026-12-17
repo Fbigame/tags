@@ -3,7 +3,7 @@ slug: card-set
 enumName: CARD_SET
 
 value:
-  type: unknown
+  type: enum
 
 description: "set_id，CARD_SET加载后会放到这里来"
 

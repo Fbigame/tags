@@ -3,7 +3,7 @@ slug: puzzle
 enumName: PUZZLE
 
 value:
-  type: unknown
+  type: boolean
 
 description: "标记一个实体为谜题（Puzzle）卡牌。"
 

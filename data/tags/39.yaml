@@ -3,7 +3,7 @@ slug: proposed-attacker
 enumName: PROPOSED_ATTACKER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 攻击结算流程中被提议的攻击方实体。
 

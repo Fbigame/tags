@@ -3,7 +3,7 @@ slug: corrupted
 enumName: CORRUPTED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 腐蚀卡升级形态标记。
 

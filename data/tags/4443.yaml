@@ -3,7 +3,7 @@ slug: bacon-alt-tavern-coin
 enumName: BACON_ALT_TAVERN_COIN
 
 value:
-  type: unknown
+  type: boolean
 
 description: 酒馆战棋另类酒馆铸币。
 

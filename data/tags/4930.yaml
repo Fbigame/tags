@@ -2,7 +2,7 @@ id: 4930
 slug: tag-4930
 
 value:
-  type: unknown
+  type: boolean
 
 description: 拼装-施法互斥
 

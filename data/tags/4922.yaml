@@ -3,7 +3,7 @@ slug: bacon-deity-sigil
 enumName: BACON_DEITY_SIGIL
 
 value:
-  type: unknown
+  type: boolean
 
 description: 神明咒符
 mode: bgs

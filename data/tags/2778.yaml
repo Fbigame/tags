@@ -3,7 +3,7 @@ slug: hero-armor-given-additional
 enumName: HERO_ARMOR_GIVEN_ADDITIONAL
 
 value:
-  type: unknown
+  type: number
 
 description: 英雄获得的额外护甲。
 

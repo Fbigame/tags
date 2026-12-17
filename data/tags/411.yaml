@@ -3,7 +3,7 @@ slug: extra-battlecries-base
 enumName: EXTRA_BATTLECRIES_BASE
 
 value:
-  type: unknown
+  type: number
 
 description: 战吼触发多次的引擎计数。
 

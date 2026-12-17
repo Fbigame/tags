@@ -3,7 +3,7 @@ slug: ignore-suppress-mill-animation
 enumName: IGNORE_SUPPRESS_MILL_ANIMATION
 
 value:
-  type: unknown
+  type: boolean
 
 description: 无视爆牌动画
 

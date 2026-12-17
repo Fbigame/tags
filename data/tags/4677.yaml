@@ -2,7 +2,7 @@ id: 4677
 slug: tag-4677
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅出现于贪吃的穴居人等实体的标记。
 

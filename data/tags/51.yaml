@@ -3,7 +3,7 @@ slug: owner
 enumName: OWNER
 
 value:
-  type: unknown
+  type: entityReference
 
 description: 创建此实体的实体（如衍生物的生成者）。
 

@@ -3,7 +3,7 @@ slug: bacon-timewarped
 enumName: BACON_TIMEWARPED
 
 value:
-  type: unknown
+  type: boolean
 
 description: "酒馆·时空扭曲·视效"
 mode: bgs

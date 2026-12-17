@@ -3,7 +3,7 @@ slug: shouldexitcombat
 enumName: SHOULDEXITCOMBAT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 应退出战斗（战棋战斗阶段提前结束标记）。
 

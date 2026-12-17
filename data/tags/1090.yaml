@@ -3,7 +3,7 @@ slug: dormant-visual
 enumName: DORMANT_VISUAL
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: "休眠视效"
 

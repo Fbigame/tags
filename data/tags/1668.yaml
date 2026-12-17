@@ -3,7 +3,7 @@ slug: lettuce-is-combat-action-taken
 enumName: LETTUCE_IS_COMBAT_ACTION_TAKEN
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵是否已执行战斗动作。
 

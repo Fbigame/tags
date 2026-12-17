@@ -3,7 +3,7 @@ slug: bacon-elemental-buffhealthvalue
 enumName: BACON_ELEMENTAL_BUFFHEALTHVALUE
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋元素生命值加成。
 

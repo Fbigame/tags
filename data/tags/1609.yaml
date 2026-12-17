@@ -3,7 +3,7 @@ slug: opponent-side-ghostly
 enumName: OPPONENT_SIDE_GHOSTLY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅对手侧半透明显示。
 

@@ -3,7 +3,7 @@ slug: bacon-show-heropower-buddy-as-evolving-big-card
 enumName: BACON_SHOW_HEROPOWER_BUDDY_AS_EVOLVING_BIG_CARD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 英雄技能伙伴以进化大卡展示。
 

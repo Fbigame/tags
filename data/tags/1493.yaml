@@ -3,7 +3,7 @@ slug: transient-entity
 enumName: TRANSIENT_ENTITY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 不持久存在的临时实体。
 

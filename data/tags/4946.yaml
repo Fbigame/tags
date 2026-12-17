@@ -2,7 +2,7 @@ id: 4946
 slug: tag-4946
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅出现于{秘密神明}相关实体的标记。
 

@@ -3,7 +3,7 @@ slug: lettuce-max-in-play-mercenaries
 enumName: LETTUCE_MAX_IN_PLAY_MERCENARIES
 
 value:
-  type: unknown
+  type: number
 
 description: 场上佣兵数量上限。
 

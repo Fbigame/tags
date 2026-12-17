@@ -3,7 +3,7 @@ slug: handfull-spell-override
 enumName: HANDFULL_SPELL_OVERRIDE
 
 value:
-  type: unknown
+  type: cardDbfId
 
 description: 手牌满时法术覆盖。
 

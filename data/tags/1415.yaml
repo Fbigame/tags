@@ -3,7 +3,7 @@ slug: bacon-odd-player-out
 enumName: BACON_ODD_PLAYER_OUT
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋奇数名玩家（淘汰赛轮空/单数玩家处理）。
 

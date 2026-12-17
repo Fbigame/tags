@@ -3,7 +3,7 @@ slug: bacon-combat-damage-cap-enabled
 enumName: BACON_COMBAT_DAMAGE_CAP_ENABLED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋战斗伤害上限已启用。
 

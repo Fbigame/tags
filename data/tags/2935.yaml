@@ -3,7 +3,7 @@ slug: bacon-use-coin-based-buddy-meter
 enumName: BACON_USE_COIN_BASED_BUDDY_METER
 
 value:
-  type: unknown
+  type: number
 
 description: 战棋使用铸币型伙伴进度条。
 

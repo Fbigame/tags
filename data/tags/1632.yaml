@@ -3,7 +3,7 @@ slug: replacement-entity
 enumName: REPLACEMENT_ENTITY
 
 value:
-  type: unknown
+  type: number
 
 description: 取代另一实体的新实体。
 

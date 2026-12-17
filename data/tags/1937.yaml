@@ -3,7 +3,7 @@ slug: current-spellpower-fire
 enumName: CURRENT_SPELLPOWER_FIRE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 当前火焰法术伤害
 

@@ -2,7 +2,7 @@ id: 4403
 slug: tag-4403
 
 value:
-  type: unknown
+  type: boolean
 
 description: "非关键字回溯？"
 

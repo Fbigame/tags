@@ -2,7 +2,7 @@ id: 3181
 slug: tag-3181
 
 value:
-  type: unknown
+  type: boolean
 
 description: "酒馆塑造法术相关booltag"
 mode: bgs

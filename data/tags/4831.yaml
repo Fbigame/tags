@@ -3,7 +3,7 @@ slug: hidden-script-data-5
 enumName: HIDDEN_SCRIPT_DATA_5
 
 value:
-  type: unknown
+  type: multipurpose
 
 description: 隐藏脚本数据槽 1–6（对客户端隐藏的效果参数）。
 

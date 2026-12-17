@@ -3,7 +3,7 @@ slug: elite
 enumName: ELITE
 
 value:
-  type: unknown
+  type: boolean
 
 description: 精英龙框
 

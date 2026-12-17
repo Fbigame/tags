@@ -3,7 +3,7 @@ slug: study
 enumName: STUDY
 
 value:
-  type: unknown
+  type: boolean
 
 description: "研习（\"研习\"关键字相关标记）。"
 

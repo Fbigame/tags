@@ -3,7 +3,7 @@ slug: hero-frame-type
 enumName: HERO_FRAME_TYPE
 
 value:
-  type: unknown
+  type: enum
 
 description: 英雄框架类型
 

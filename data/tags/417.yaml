@@ -3,7 +3,7 @@ slug: num-friendly-minions-that-attacked-this-turn
 enumName: NUM_FRIENDLY_MINIONS_THAT_ATTACKED_THIS_TURN
 
 value:
-  type: unknown
+  type: number
 
 description: 本回合友方随从攻击次数。
 

@@ -3,7 +3,7 @@ slug: history-proxy-no-big-card
 enumName: HISTORY_PROXY_NO_BIG_CARD
 
 value:
-  type: unknown
+  type: boolean
 
 description: 回放中代理实体不用大卡展示。
 

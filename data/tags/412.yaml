@@ -3,7 +3,7 @@ slug: num-friendly-minions-that-died-this-game
 enumName: NUM_FRIENDLY_MINIONS_THAT_DIED_THIS_GAME
 
 value:
-  type: unknown
+  type: number
 
 description: 本局友方随从死亡总数。
 

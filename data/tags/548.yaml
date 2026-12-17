@@ -3,7 +3,7 @@ slug: extra-turns-taken-this-game
 enumName: EXTRA_TURNS_TAKEN_THIS_GAME
 
 value:
-  type: unknown
+  type: number
 
 description: 本局已获得的额外回合数。
 

@@ -3,7 +3,7 @@ slug: display-entity-on-mouseover
 enumName: DISPLAY_ENTITY_ON_MOUSEOVER
 
 value:
-  type: unknown
+  type: boolean
 
 description: 悬停显示实体。
 

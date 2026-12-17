@@ -2,7 +2,7 @@ id: 4610
 slug: tag-4610
 
 value:
-  type: unknown
+  type: boolean
 
 description: 仅出现于[三连奖励]相关实体的标记。
 

@@ -3,7 +3,7 @@ slug: previous-puzzle-completed
 enumName: PREVIOUS_PUZZLE_COMPLETED
 
 value:
-  type: unknown
+  type: boolean
 
 description: 上一谜题已完成。
 

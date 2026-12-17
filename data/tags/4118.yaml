@@ -3,7 +3,7 @@ slug: goldrinn-multiplier
 enumName: GOLDRINN_MULTIPLIER
 
 value:
-  type: unknown
+  type: number
 
 description: 戈德林倍率。
 

@@ -3,7 +3,7 @@ slug: lettuce-mercenary
 enumName: LETTUCE_MERCENARY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 佣兵
 mode: merc

@@ -3,7 +3,7 @@ slug: lettuce-keyword-spell-combo
 enumName: LETTUCE_KEYWORD_SPELL_COMBO
 
 value:
-  type: unknown
+  type: boolean
 
 description: 法术连击
 mode: merc

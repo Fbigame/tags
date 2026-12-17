@@ -3,7 +3,7 @@ slug: bacon-num-free-rerolls-used
 enumName: BACON_NUM_FREE_REROLLS_USED
 
 value:
-  type: unknown
+  type: number
 
 description: 酒馆战棋已使用免费重掷次数。
 

@@ -3,7 +3,7 @@ slug: cant-damage
 enumName: CANT_DAMAGE
 
 value:
-  type: unknown
+  type: number
 
 description: 禁止造成伤害。
 

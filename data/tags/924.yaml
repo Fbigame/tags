@@ -3,7 +3,7 @@ slug: prophecy
 enumName: PROPHECY
 
 value:
-  type: unknown
+  type: boolean
 
 description: 预言（天降预言/凤凰系机制标记）。
 

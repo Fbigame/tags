@@ -3,7 +3,7 @@ slug: treasure-defintional-cost
 enumName: TREASURE_DEFINTIONAL_COST
 
 value:
-  type: unknown
+  type: number
 
 description: 宝藏定义费用。
 

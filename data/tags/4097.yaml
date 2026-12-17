@@ -3,7 +3,7 @@ slug: bacon-magicshop
 enumName: BACON_MAGICSHOP
 
 value:
-  type: unknown
+  type: boolean
 
 description: 战棋魔法商店。
 

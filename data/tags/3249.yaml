@@ -3,7 +3,7 @@ slug: current-excavate-tier
 enumName: CURRENT_EXCAVATE_TIER
 
 value:
-  type: unknown
+  type: number
 
 description: 当前挖掘层数。
 
