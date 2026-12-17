@@ -1,0 +1,10 @@
+id: 344
+slug: localization-notes
+enumName: LocalizationNotes
+
+value:
+  type: localizedString
+
+description: 本地化备注
+
+appearInStaticData: false

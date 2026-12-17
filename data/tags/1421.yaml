@@ -1,0 +1,10 @@
+id: 1421
+slug: battlegrounds-minion-summoned
+enumName: BACON_MINION_IS_LEVEL_TWO
+
+value:
+  type: boolean
+
+description: 战棋随从已召唤标记
+
+appearInStaticData: false

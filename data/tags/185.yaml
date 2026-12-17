@@ -1,0 +1,10 @@
+id: 185
+slug: name
+enumName: CARDNAME
+
+value:
+  type: localizedString
+
+description: 卡牌名称（本地化文本）
+
+appearInStaticData: false

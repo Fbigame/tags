@@ -1,0 +1,9 @@
+id: 871
+slug: magnetic-enchantment-871
+
+value:
+  type: cardDbfId
+
+description: 磁力附魔内部标记
+
+appearInStaticData: false

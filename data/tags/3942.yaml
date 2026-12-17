@@ -1,0 +1,9 @@
+id: 3942
+slug: transform-after-play-minion
+
+value:
+  type: boolean
+
+description: 打出随从后变形
+
+appearInStaticData: false

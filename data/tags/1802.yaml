@@ -1,0 +1,9 @@
+id: 1802
+slug: lettuce-mimic-ability-dev
+
+value:
+  type: boolean
+
+description: 仅见于模拟技能测试的开发测试实体
+
+appearInStaticData: false

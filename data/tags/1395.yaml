@@ -1,0 +1,9 @@
+id: 1395
+slug: mercenaries-1395
+
+value:
+  type: number
+
+description: 佣兵战纪内部字段（值 15）
+
+appearInStaticData: false

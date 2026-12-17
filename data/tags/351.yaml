@@ -1,0 +1,10 @@
+id: 351
+slug: flavor-text
+enumName: FLAVORTEXT
+
+value:
+  type: localizedString
+
+description: 风味文本
+
+appearInStaticData: false

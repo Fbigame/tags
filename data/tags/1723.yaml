@@ -1,0 +1,10 @@
+id: 1723
+slug: armor-bucket
+enumName: BATTLEGROUNDS_HERO_ARMOR_TIER
+
+value:
+  type: number
+
+description: 护甲分组
+
+appearInStaticData: false

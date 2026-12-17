@@ -1,0 +1,10 @@
+id: 355
+slug: grant-charge
+enumName: GrantCharge
+
+value:
+  type: boolean
+
+description: 可被移除的临时冲锋来源标记
+
+appearInStaticData: false

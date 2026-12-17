@@ -1,0 +1,10 @@
+id: 361
+slug: heal-target
+enumName: HealTarget
+
+value:
+  type: entityReference
+
+description: 治疗目标
+
+appearInStaticData: false

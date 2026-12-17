@@ -1,0 +1,9 @@
+id: 1548
+slug: pack-tactics
+
+value:
+  type: boolean
+
+description: 伏击（猎人被动奥秘式标记）
+
+appearInStaticData: false

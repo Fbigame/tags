@@ -1,0 +1,9 @@
+id: 4296
+slug: possibly-awake
+
+value:
+  type: boolean
+
+description: 可能已苏醒
+
+appearInStaticData: false

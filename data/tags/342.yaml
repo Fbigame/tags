@@ -1,0 +1,10 @@
+id: 342
+slug: artist
+enumName: ARTISTNAME
+
+value:
+  type: string
+
+description: 卡面画师名
+
+appearInStaticData: false

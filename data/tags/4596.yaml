@@ -1,0 +1,9 @@
+id: 4596
+slug: unknown-4596
+
+value:
+  type: boolean
+
+description: 仅出现于青铜多彩幼龙等实体的标记
+
+appearInStaticData: false

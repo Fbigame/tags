@@ -1,0 +1,10 @@
+id: 364
+slug: how-to-earn
+enumName: HOW_TO_EARN
+
+value:
+  type: localizedString
+
+description: 获取卡牌的说明文本
+
+appearInStaticData: false
