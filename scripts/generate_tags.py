@@ -10,6 +10,9 @@ from collections.abc import Iterator, Mapping, Sequence
 from pathlib import Path
 from typing import TypeVar
 
+import release_version
+from tag_description import REVIEW_REQUIRED
+
 
 DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / "data" / "tags"
 DEFAULT_UNITY_VERSION = "6000.3.11f1"
@@ -217,7 +220,7 @@ def render_tag(tag_id: int, names: list[str], in_static_data: bool | None) -> st
         lines.append(f"enumName: {yaml_string(names[0])}")
     if len(names) > 1:
         lines.append(f"# GAME_TAG aliases: {', '.join(names[1:])}")
-    lines.extend(("", "value:", "  type: unknown", "", "description: <TODO>", ""))
+    lines.extend(("", "value:", "  type: unknown", "", f"description: {REVIEW_REQUIRED}", ""))
     if in_static_data is not None:
         lines.append(f"appearInStaticData: {str(in_static_data).lower()}")
     return "\n".join(lines) + "\n"
@@ -262,13 +265,20 @@ def main() -> int:
 
     try:
         assembly, bundle = select_inputs(args.game_dir)
+        output = args.output_dir.expanduser().resolve()
+        root = bundle.parents[2]
+        build = release_version.installed_build(root) if output == DEFAULT_OUTPUT else None
         print("正在反编译 GAME_TAG…", file=sys.stderr, flush=True)
         enum = decompile_tags(assembly, args.ilspycmd)
         static_ids, missing_tables = read_static_tags(bundle, args.unity_version)
         if missing_tables:
             print(f"静态数据覆盖不全，缺少可读取的表：{', '.join(sorted(missing_tables))}", file=sys.stderr)
-        output = args.output_dir.expanduser().resolve()
         created, skipped = generate(output, enum, static_ids, complete=not missing_tables)
+        if build is not None:
+            if release_version.installed_build(root) != build:
+                raise ValueError("生成期间游戏 Build 已变化，请重新运行")
+            release_version.update(release_version.VERSION, build)
+            print(f"游戏数据 Build：{build}")
     except (ValueError, OSError) as exc:
         print(f"生成失败：{exc}", file=sys.stderr)
         return 1

@@ -1,0 +1,40 @@
+name: 发布标签
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tags-release
+  queue: max
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/validate.yml
+
+  release:
+    needs: check
+    if: needs.check.outputs.tag != ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: dataset
+          path: dist
+      - name: 核对附件
+        working-directory: dist
+        run: sha256sum --check --strict SHA256SUMS
+      - name: 比较数据并发布
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.check.outputs.tag }}
+        run: python3 scripts/publish_release.py "$TAG" "$GITHUB_SHA"

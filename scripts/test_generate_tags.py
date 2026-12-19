@@ -116,7 +116,7 @@ class GenerateTagsTests(unittest.TestCase):
             self.assertIn("type: unknown", static_only)
             self.assertIn("appearInStaticData: true", static_only)
             self.assertNotIn("enumName:", static_only)
-            self.assertIn("\ndescription: <TODO>\n\nappearInStaticData: true\n", static_only)
+            self.assertIn("\ndescription: <REVIEW_REQUIRED>\n\nappearInStaticData: true\n", static_only)
             self.assertEqual(tags.generate(output, enum, {47, 99}, complete=True), (0, 3))
 
     def test_enum_name_and_hyphenated_slug_are_unquoted(self):
@@ -133,7 +133,7 @@ class GenerateTagsTests(unittest.TestCase):
             tags.generate(output, {47: ["ATK"]}, set(), complete=False)
             content = (output / "47.yaml").read_text(encoding="utf-8")
             self.assertNotIn("appearInStaticData:", content)
-            self.assertTrue(content.endswith("description: <TODO>\n\n"))
+            self.assertTrue(content.endswith("description: <REVIEW_REQUIRED>\n\n"))
 
 
 if __name__ == "__main__":
