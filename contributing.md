@@ -12,4 +12,4 @@
 
 在 Pull Request 中列出受影响的标签编号，概述改动，有可用证据时附上链接。纠正条目时，说明证据修正了哪条原有结论。
 
-当前请按[条目结构规范](schema/tag.schema.json)和[数据模型](docs/data-model.md)检查改动。校验与构建工具尚待实现，计划将本地构建产物写入 `dist/`。
+提交前按[校验与聚合](README.md#校验与聚合)安装依赖，运行 `.venv/bin/python scripts/build_tags.py --check`。请根据[数据模型](docs/data-model.md)人工核对证据和语义。构建产物位于 `dist/`，无需提交。

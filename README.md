@@ -8,8 +8,8 @@
 | --- | --- |
 | [`data/tags/`](data/tags/) | 人工维护的源数据，每个标签一个文件。 |
 | [`schema/`](schema/) | 标签条目的结构规范。 |
-| [`scripts/`](scripts/) | 从本地客户端生成缺失标签的工具。 |
-| [`dist/`](dist/) | 构建产物，计划包含聚合数据集 `tags.json`。 |
+| [`scripts/`](scripts/) | 校验、聚合标签和从本地客户端生成缺失标签的工具。 |
+| [`dist/`](dist/) | 本地构建产物，包含聚合数据集 `tags.json`。 |
 | [`packages/npm/`](packages/npm/) | npm 打包目录。 |
 | [`packages/python/`](packages/python/) | 用于发布到 PyPI 的 Python 打包目录。 |
 
@@ -17,7 +17,24 @@
 
 新增或更新标签时，请遵循[标签条目结构规范](schema/tag.schema.json)和[贡献指南](contributing.md)。[ATK 条目](data/tags/47.yaml)提供了填写示例。
 
-校验与构建工具尚待实现。首发计划通过 GitHub Releases、npm 和 PyPI 分发同一份 `tags.json`。
+首发计划通过 GitHub Releases、npm 和 PyPI 分发同一份 `tags.json`。
+
+## 校验与聚合
+
+在仓库根目录使用 Python 3.10 或更新版本。已有 `.venv` 时跳过第一行。Windows PowerShell 下用 `py` 创建环境，并将后续命令中的 `.venv/bin/python` 换成 `.venv\Scripts\python.exe`。构建无需游戏客户端或 .NET。
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r scripts/requirements-build.txt
+.venv/bin/python scripts/build_tags.py --check
+.venv/bin/python scripts/build_tags.py
+```
+
+`--check` 校验源文件和内存中的聚合结果，不写入文件。默认命令在校验通过后替换 `dist/tags.json`。脚本检查 YAML 重复键、条目结构、文件名与编号的一致性、编号和名称（`slug`、`enumName`）各自的唯一性、取值上下限、枚举成员顺序和历史 build 顺序。
+
+[聚合数据集](schema/dataset.schema.json)包含结构版本 `schemaVersion`（当前为 1）、数据集版本 `version`（默认 `0.1.0-dev`，通过 `--version` 指定）和按数字编号升序排列的 `tags` 数组。编号不连续，请按 `id` 查找。缺少描述和描述为 `<TODO>` 的条目会触发汇总警告，产物中均省略该字段。其他字段保留原有的缺省状态、零值和布尔值。YAML 注释中的枚举别名不进入 JSON。
+
+运行脚本测试使用 `.venv/bin/python -B -m unittest discover -s scripts`。
 
 ## 从本地客户端生成标签
 

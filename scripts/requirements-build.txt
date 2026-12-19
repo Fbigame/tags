@@ -1,0 +1,2 @@
+ruamel.yaml==0.18.16
+jsonschema==4.25.1
