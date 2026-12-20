@@ -1,7 +1,8 @@
 id: 849
 slug: magnetic
 enumName: MAGNETIC
-# GAME_TAG aliases: MODULAR
+enumAliases:
+  - MODULAR
 
 value:
   type: boolean

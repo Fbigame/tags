@@ -5,7 +5,7 @@ enumName: CANT_SET_ASIDE
 value:
   type: boolean
 
-description: 不能被移出对局（置除外区）。
+note: 不能被移出对局（置除外区）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

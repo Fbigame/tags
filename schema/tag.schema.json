@@ -7,15 +7,26 @@
   "properties": {
     "id": {"type": "integer", "minimum": 0},
     "slug": {
-      "description": "供读者称呼和程序引用的稳定名称。",
+      "description": "供读者称呼和程序引用的英文名称，如 attack；含义未查明的标签可使用 tag-<id> 占位。",
       "type": "string",
-      "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$"
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
     },
     "enumName": {
       "description": "游戏中的原始枚举名，保留拼写和大小写。",
       "$ref": "#/$defs/nonEmptyString"
     },
+    "enumAliases": {
+      "description": "同一编号的其它游戏原始枚举名，按声明顺序排列，保留拼写和大小写。",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/nonEmptyString"}
+    },
     "description": {"$ref": "#/$defs/nonEmptyString"},
+    "note": {
+      "description": "对该标签的研究情况，例如推断依据、待确认问题、废弃情况或观测到的异常值。",
+      "$ref": "#/$defs/nonEmptyString"
+    },
     "mode": {
       "description": "标签适用的游戏模式；通用标签省略。",
       "$ref": "#/$defs/mode"
@@ -79,6 +90,7 @@
       ]
     }
   },
+  "dependentRequired": {"enumAliases": ["enumName"]},
   "$defs": {
     "nonEmptyString": {"type": "string", "minLength": 1, "pattern": "\\S"},
     "build": {"type": "integer", "minimum": 1},
@@ -110,7 +122,8 @@
       ]
     },
     "valueEncoding": {
-      "description": "值在数据中的表示形式。",
+      "description": "值在数据中的表示形式；省略时默认为 integer。",
+      "default": "integer",
       "enum": ["integer", "boolean", "string", "localizedString", "cardReference", "json"]
     },
     "valueType": {

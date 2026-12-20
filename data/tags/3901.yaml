@@ -5,7 +5,7 @@ enumName: BACON_PREMIUM_FREE_REROLLS
 value:
   type: number
 
-description: 酒馆战棋高级免费重掷次数。
+note: 酒馆战棋高级免费重掷次数。
 
 appearInStaticData: false
 firstSeenBuild: 212197

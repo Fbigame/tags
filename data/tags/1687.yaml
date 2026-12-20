@@ -12,7 +12,7 @@ value:
     - value: 2
       name: HERO
 
-description: 发现/抉择界面中选项名称的显示类型枚举。
+note: 发现/抉择界面中选项名称的显示类型枚举。
 
 appearInStaticData: true
 firstSeenBuild: 58213

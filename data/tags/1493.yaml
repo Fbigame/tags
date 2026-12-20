@@ -5,7 +5,7 @@ enumName: TRANSIENT_ENTITY
 value:
   type: boolean
 
-description: 不持久存在的临时实体。
+note: 不持久存在的临时实体。
 
 appearInStaticData: false
 firstSeenBuild: 158725

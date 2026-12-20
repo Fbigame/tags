@@ -5,7 +5,8 @@ enumName: BACON_CARD_DBID_REWARD
 value:
   type: cardDbfId
 
-description: "默认的奖励牌card id"
+note: 默认的奖励牌card id
+
 mode: bgs
 
 appearInStaticData: true

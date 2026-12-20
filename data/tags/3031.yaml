@@ -5,7 +5,7 @@ enumName: BACON_PAIR_CANDIDATE
 value:
   type: boolean
 
-description: 战棋配对候选（双打配对提示）。
+note: 战棋配对候选（双打配对提示）。
 
 appearInStaticData: false
 firstSeenBuild: 176014

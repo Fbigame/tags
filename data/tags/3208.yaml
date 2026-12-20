@@ -5,7 +5,8 @@ enumName: BACON_ANOMALY_ALL_HEROES_ARE_THIS_DBID
 value:
   type: cardDbfId
 
-description: "酒馆畸变·全员特定英雄牌"
+note: 酒馆畸变·全员特定英雄牌
+
 mode: bgs
 
 appearInStaticData: true

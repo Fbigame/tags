@@ -4,7 +4,7 @@ slug: tag-1784
 value:
   type: boolean
 
-description: 仅出现于冷饮制冰机、洛克霍拉的使者等实体的标记。
+note: 仅出现于冷饮制冰机、洛克霍拉的使者等实体的标记。
 
 appearInStaticData: true
 firstSeenBuild: 126807

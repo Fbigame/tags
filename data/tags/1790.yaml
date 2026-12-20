@@ -4,6 +4,6 @@ slug: elistra-the-immortal
 value:
   type: boolean
 
-description: 永恒者艾丽斯特拉内部标记
+note: 永恒者艾丽斯特拉内部标记
 
 appearInStaticData: false

@@ -5,7 +5,7 @@ enumName: NUM_TURNS_LEFT
 value:
   type: number
 
-description: 剩余回合数（限时效果/抉择倒计时）。
+note: 剩余回合数（限时效果/抉择倒计时）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

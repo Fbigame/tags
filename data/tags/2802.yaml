@@ -5,7 +5,7 @@ enumName: CARDTEXT_ENTITY_AS_NUMBERS
 value:
   type: boolean
 
-description: 卡牌文本实体按数字显示。
+note: 卡牌文本实体按数字显示。
 
 appearInStaticData: false
 firstSeenBuild: 165029

@@ -5,7 +5,7 @@ enumName: ZILLIAX_CUSTOMIZABLE_SAVED_VERSION
 value:
   type: boolean
 
-description: 泽瑞克斯自定义已保存版本。
+note: 泽瑞克斯自定义已保存版本。
 
 appearInStaticData: false
 firstSeenBuild: 195635

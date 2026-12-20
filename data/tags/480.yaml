@@ -1,10 +1,12 @@
 id: 480
-slug: tag-480
+slug: multi-class-group
 
 value:
   type: enum
 
-description: "MULTI_CLASS_GROUP多职业分组"
+description: "多职业分组"
+
+note: 已废弃
 
 appearInStaticData: true
 firstSeenBuild: 15590

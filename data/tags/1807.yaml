@@ -5,7 +5,7 @@ enumName: LETTUCE_ABILITY_USED_LAST_TURN
 value:
   type: number
 
-description: 上回合已使用佣兵技能。
+note: 上回合已使用佣兵技能。
 
 appearInStaticData: false
 firstSeenBuild: 93227

@@ -5,7 +5,7 @@ enumName: BACON_TIMEWARP_TURN2_TOOLTIP
 value:
   type: number
 
-description: 酒馆战棋时光扭曲第 2 回合提示文本。
+note: 酒馆战棋时光扭曲第 2 回合提示文本。
 
 appearInStaticData: false
 firstSeenBuild: 235290

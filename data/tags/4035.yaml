@@ -5,7 +5,7 @@ enumName: BG_COMBAT_SPEED_MIN_COMBAT_EVENTS_REMAINING_TO_START
 value:
   type: number
 
-description: 战斗加速启动所需的最小剩余事件数。
+note: 战斗加速启动所需的最小剩余事件数。
 
 appearInStaticData: false
 firstSeenBuild: 216423

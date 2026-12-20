@@ -4,6 +4,6 @@ slug: lettuce-dynamic-damage-marker
 value:
   type: boolean
 
-description: 佣兵开发期标记，仅见于伤害动态计算的技能（巫术之火、火山之焰）
+note: 佣兵开发期标记，仅见于伤害动态计算的技能（巫术之火、火山之焰）
 
 appearInStaticData: false

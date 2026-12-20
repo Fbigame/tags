@@ -5,7 +5,7 @@ enumName: PLAYER_ABANDONED_BY_TEAMMATE
 value:
   type: boolean
 
-description: 玩家被队友抛弃（双打退赛处理）。
+note: 玩家被队友抛弃（双打退赛处理）。
 
 appearInStaticData: false
 firstSeenBuild: 198037

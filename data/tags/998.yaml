@@ -5,7 +5,7 @@ enumName: FAST_BATTLECRY
 value:
   type: boolean
 
-description: "战吼动画以快速模式播放"
+note: 战吼动画以快速模式播放
 
 appearInStaticData: true
 firstSeenBuild: 24377

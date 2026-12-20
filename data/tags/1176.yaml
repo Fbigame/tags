@@ -4,7 +4,7 @@ slug: tag-1176
 value:
   type: boolean
 
-description: 仅出现于西瓦尔拉的复仇等实体的标记。
+note: 仅出现于西瓦尔拉的复仇等实体的标记。
 
 appearInStaticData: true
 firstSeenBuild: 27845

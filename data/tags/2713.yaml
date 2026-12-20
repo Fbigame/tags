@@ -5,7 +5,7 @@ enumName: BACON_HERO_QUEST_REWARD_DATABASE_ID
 value:
   type: cardDbfId
 
-description: 酒馆战棋英雄任务奖励卡牌的 ID。
+note: 酒馆战棋英雄任务奖励卡牌的 ID。
 
 appearInStaticData: false
 firstSeenBuild: 148211

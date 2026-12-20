@@ -5,7 +5,7 @@ enumName: FATIGUE
 value:
   type: number
 
-description: 抽空牌库后受到的递增疲劳伤害层数。
+note: 抽空牌库后受到的递增疲劳伤害层数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

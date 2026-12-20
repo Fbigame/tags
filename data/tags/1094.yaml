@@ -5,7 +5,7 @@ enumName: CUSTOMTEXT2
 value:
   type: localizedString
 
-description: 动态拼装卡牌文本的参数引用。
+note: 动态拼装卡牌文本的参数引用。
 
 appearInStaticData: false
 firstSeenBuild: 27845

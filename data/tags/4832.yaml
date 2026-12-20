@@ -5,7 +5,7 @@ enumName: HIDDEN_SCRIPT_DATA_6
 value:
   type: multipurpose
 
-description: 隐藏脚本数据槽 1–6（对客户端隐藏的效果参数）。
+note: 隐藏脚本数据槽 1–6（对客户端隐藏的效果参数）。
 
 appearInStaticData: false
 firstSeenBuild: 245258

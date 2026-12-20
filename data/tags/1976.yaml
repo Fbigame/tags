@@ -5,7 +5,7 @@ enumName: LETTUCE_KEEP_LAST_STANDING_MINION_ACTOR
 value:
   type: boolean
 
-description: 佣兵保留最后存活的随从展示。
+note: 佣兵保留最后存活的随从展示。
 
 appearInStaticData: false
 firstSeenBuild: 93227

@@ -5,7 +5,7 @@ enumName: OBFUSCATED
 value:
   type: boolean
 
-description: 文本待揭示（如发现/随机展示前隐藏真实文本）。
+note: 文本待揭示（如发现/随机展示前隐藏真实文本）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

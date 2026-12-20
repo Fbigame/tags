@@ -5,7 +5,7 @@ enumName: LETTUCE_SPELLDAMAGEFROST
 value:
   type: number
 
-description: 提供冰霜派系的法术伤害加成（佣兵战纪中为技能法强）。
+note: 提供冰霜派系的法术伤害加成（佣兵战纪中为技能法强）。
 
 appearInStaticData: false
 firstSeenBuild: 93227

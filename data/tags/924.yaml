@@ -5,7 +5,7 @@ enumName: PROPHECY
 value:
   type: boolean
 
-description: 预言（天降预言/凤凰系机制标记）。
+note: 预言（天降预言/凤凰系机制标记）。
 
 appearInStaticData: true
 firstSeenBuild: 27845

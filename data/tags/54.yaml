@@ -5,7 +5,7 @@ enumName: HISTORY_PROXY
 value:
   type: entityReference
 
-description: 回放历史中代表另一实体的代理实体。
+note: 回放历史中代表另一实体的代理实体。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -5,7 +5,7 @@ enumName: ZILLIAX_CUSTOMIZABLE_LINKED_FUNCTIONALMOUDLE
 value:
   type: cardDbfId
 
-description: 奇-3000外观对应模块
+note: 奇-3000外观对应模块
 
 appearInStaticData: true
 firstSeenBuild: 195635

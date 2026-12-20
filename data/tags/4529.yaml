@@ -5,7 +5,7 @@ enumName: BACON_TURNS_UNTIL_ALT_TAVERN
 value:
   type: number
 
-description: 距离下次另类酒馆的回合数。
+note: 距离下次另类酒馆的回合数。
 
 appearInStaticData: false
 firstSeenBuild: 231720

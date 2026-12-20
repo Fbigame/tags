@@ -5,7 +5,7 @@ enumName: MAGNET
 value:
   type: boolean
 
-description: 机械可吸附于另一机械。
+note: 机械可吸附于另一机械。
 
 appearInStaticData: false
 firstSeenBuild: 13921

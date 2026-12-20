@@ -5,7 +5,7 @@ enumName: COMBO_ACTIVE
 value:
   type: boolean
 
-description: 本次打出满足连击条件（此前已打出过牌）。
+note: 本次打出满足连击条件（此前已打出过牌）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

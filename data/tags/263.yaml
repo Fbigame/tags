@@ -5,7 +5,7 @@ enumName: ZONE_POSITION
 value:
   type: number
 
-description: 在手牌/牌库/战场中的序号。
+note: 在手牌/牌库/战场中的序号。
 
 appearInStaticData: false
 firstSeenBuild: 13921

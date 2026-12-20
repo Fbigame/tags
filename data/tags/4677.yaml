@@ -4,7 +4,7 @@ slug: tag-4677
 value:
   type: boolean
 
-description: 仅出现于贪吃的穴居人等实体的标记。
+note: 仅出现于贪吃的穴居人等实体的标记。
 
 appearInStaticData: true
 firstSeenBuild: 239550

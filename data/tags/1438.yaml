@@ -16,9 +16,12 @@ value:
       description: 酒馆等级
     - value: 5
       name: DARK_DISCOVERY_BUTTON_SLOT
-      description: 黑暗发现
+      description: 黑暗之赐
 
-description: "GAME_MODE_BUTTON_SLOT 是一个枚举型 tag，指定一张 GAME_MODE_BUTTON 类型的卡牌应该放置在哪个 UI 槽位。"
+description: "游戏按钮类型"
+
+note: GAME_MODE_BUTTON_SLOT 是一个枚举型 tag，指定一张 GAME_MODE_BUTTON 类型的卡牌应该放置在哪个 UI 槽位。
+
 mode: bgs
 
 appearInStaticData: true

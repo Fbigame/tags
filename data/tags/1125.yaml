@@ -5,7 +5,7 @@ enumName: DECK_LIST_SORT_ORDER
 value:
   type: number
 
-description: "默认值int.MaxValue"
+note: 默认值int.MaxValue
 
 appearInStaticData: true
 firstSeenBuild: 27845

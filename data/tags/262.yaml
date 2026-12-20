@@ -5,7 +5,7 @@ enumName: LINKED_ENTITY
 value:
   type: entityReference
 
-description: 与此实体存在关联的另一实体 id（亡语给牌、注能等链接）。
+note: 与此实体存在关联的另一实体 id（亡语给牌、注能等链接）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

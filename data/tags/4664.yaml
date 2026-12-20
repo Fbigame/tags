@@ -1,7 +1,8 @@
 id: 4664
 slug: bacon-fodder-tooltip
 enumName: BACON_FODDER_TOOLTIP
-# GAME_TAG aliases: BACON_FODDERS_IN_REFRESH
+enumAliases:
+  - BACON_FODDERS_IN_REFRESH
 
 value:
   type: number

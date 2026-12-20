@@ -5,7 +5,7 @@ enumName: JADE_GOLEM
 value:
   type: number
 
-description: "青玉模型大小会更新在这个tag上"
+note: 青玉模型大小会更新在这个tag上
 
 appearInStaticData: true
 firstSeenBuild: 15590

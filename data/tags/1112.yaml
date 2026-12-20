@@ -5,7 +5,7 @@ enumName: EXTRA_MINION_BATTLECRIES_BASE
 value:
   type: number
 
-description: 额外战吼次数（随从本体版，与 411 相对的另一种实现）。
+note: 额外战吼次数（随从本体版，与 411 相对的另一种实现）。
 
 appearInStaticData: false
 firstSeenBuild: 27845

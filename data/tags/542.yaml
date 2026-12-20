@@ -4,7 +4,7 @@ slug: tag-542
 value:
   type: boolean
 
-description: "似乎和亡语位置移动有关系"
+note: 似乎和亡语位置移动有关系
 
 appearInStaticData: true
 firstSeenBuild: 18336

@@ -5,7 +5,7 @@ enumName: PLAYER_ID
 value:
   type: number
 
-description: 玩家槽位编号（1/2）。
+note: 玩家槽位编号（1/2）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

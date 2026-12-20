@@ -4,7 +4,7 @@ slug: tag-4065
 value:
   type: boolean
 
-description: 荒野之神（翡翠梦境大随从）。
+note: 荒野之神（翡翠梦境大随从）。
 
 appearInStaticData: true
 firstSeenBuild: 217964

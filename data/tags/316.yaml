@@ -5,7 +5,7 @@ enumName: PARENT_CARD
 value:
   type: entityReference
 
-description: 衍生物/附属物所属的卡牌。
+note: 衍生物/附属物所属的卡牌。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -5,6 +5,6 @@ enumName: THO_DEFEATED_ALLY
 value:
   type: boolean
 
-description: THO 模式中击败了队友。
+note: THO 模式中击败了队友。
 
 appearInStaticData: false

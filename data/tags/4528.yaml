@@ -1,11 +1,12 @@
 id: 4528
 slug: old-god-text
 enumName: OLD_GOD_TEXT
-# GAME_TAG aliases: UNDECIPHERED
+enumAliases:
+  - UNDECIPHERED
 
 value:
   type: boolean
 
-description: 未破译（发现前状态）。
+note: 未破译（发现前状态）。
 
 appearInStaticData: true

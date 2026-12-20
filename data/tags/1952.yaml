@@ -5,7 +5,7 @@ enumName: SPELLPOWER_PHYSICAL
 value:
   type: number
 
-description: 物理派系当前法术伤害加成。
+note: 物理派系当前法术伤害加成。
 
 appearInStaticData: true
 firstSeenBuild: 77662

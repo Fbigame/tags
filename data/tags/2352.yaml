@@ -5,7 +5,7 @@ enumName: LOCATION_ACTION_COST
 value:
   type: number
 
-description: 激活地标法力值消耗(疑似废弃)
+note: 激活地标法力值消耗(疑似废弃)
 
 appearInStaticData: true
 firstSeenBuild: 145077

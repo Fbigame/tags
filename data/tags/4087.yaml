@@ -5,7 +5,8 @@ enumName: BACON_DONT_DISPLAY_HP_IN_LEADERBOARD_OR_STATS
 value:
   type: boolean
 
-description: 不在排行榜显示英雄技能
+note: 不在排行榜显示英雄技能
+
 mode: bgs
 
 appearInStaticData: true

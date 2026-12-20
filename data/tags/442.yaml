@@ -5,7 +5,7 @@ enumName: EMBRACE_THE_SHADOW
 value:
   type: boolean
 
-description: 拥抱暗影（牧师相关技能/形态标记）。
+note: 拥抱暗影（牧师相关技能/形态标记）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

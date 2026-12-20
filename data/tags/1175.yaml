@@ -4,7 +4,7 @@ slug: tag-1175
 value:
   type: boolean
 
-description: 拉斯塔哈宝藏内部标记。
+note: 拉斯塔哈宝藏内部标记。
 
 appearInStaticData: true
 firstSeenBuild: 27845

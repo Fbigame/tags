@@ -5,6 +5,6 @@ enumName: CRAFTABLE_FIRST_HALF_DBID
 value:
   type: cardDbfId
 
-description: 可合成卡牌前半部分的 DBF ID。
+note: 可合成卡牌前半部分的 DBF ID。
 
 appearInStaticData: false

@@ -4,7 +4,7 @@ slug: tag-2595
 value:
   type: boolean
 
-description: 仅出现于[加尔]相关实体的标记。
+note: 仅出现于[加尔]相关实体的标记。
 
 mode: merc
 

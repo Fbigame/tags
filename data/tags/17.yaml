@@ -24,7 +24,7 @@ value:
     - value: 8
       name: CONCEDED
 
-description: 如 WINNING/LOST/TIED/QUIT 等终局与进行中状态。
+note: 如 WINNING/LOST/TIED/QUIT 等终局与进行中状态。
 
 appearInStaticData: false
 firstSeenBuild: 13921

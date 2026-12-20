@@ -5,7 +5,7 @@ enumName: EXTRA_BATTLECRIES_BASE
 value:
   type: number
 
-description: 战吼触发多次的引擎计数。
+note: 战吼触发多次的引擎计数。
 
 appearInStaticData: false
 firstSeenBuild: 27845

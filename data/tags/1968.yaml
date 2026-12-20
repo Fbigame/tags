@@ -4,7 +4,8 @@ slug: tag-1968
 value:
   type: subsetId
 
-description: "对决模式绑定规则，已废弃"
+note: 对决模式绑定规则，已废弃
+
 mode: pvpdr
 
 appearInStaticData: true

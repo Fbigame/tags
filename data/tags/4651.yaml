@@ -4,7 +4,7 @@ slug: tag-4651
 value:
   type: boolean
 
-description: 与鲜血宝石相关的标记。
+note: 与鲜血宝石相关的标记。
 
 appearInStaticData: true
 firstSeenBuild: 239550

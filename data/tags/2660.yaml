@@ -5,7 +5,7 @@ enumName: CARDTEXT_ENTITY_5
 value:
   type: entityReference
 
-description: 动态文本中引用的实体（如 {0} 占位符对应的实体）。
+note: 动态文本中引用的实体（如 {0} 占位符对应的实体）。
 
 appearInStaticData: false
 firstSeenBuild: 148211

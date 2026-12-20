@@ -5,7 +5,7 @@ enumName: LAUNCHPAD
 value:
   type: boolean
 
-description: 发射台（星舰发射相关）。
+note: 发射台（星舰发射相关）。
 
 appearInStaticData: false
 firstSeenBuild: 208591

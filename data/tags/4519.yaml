@@ -5,7 +5,7 @@ enumName: BACON_ALT_TAVERN_SYSTEM_ACTIVE
 value:
   type: boolean
 
-description: 酒馆战棋另类酒馆系统已激活。
+note: 酒馆战棋另类酒馆系统已激活。
 
 appearInStaticData: false
 firstSeenBuild: 231720

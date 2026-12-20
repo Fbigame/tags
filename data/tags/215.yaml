@@ -5,7 +5,7 @@ enumName: OVERLOAD
 value:
   type: number
 
-description: "打出此卡牌时，下回合会锁定指定数量的法力水晶"
+note: 打出此卡牌时，下回合会锁定指定数量的法力水晶
 
 appearInStaticData: true
 firstSeenBuild: 3140

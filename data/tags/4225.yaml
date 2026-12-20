@@ -5,7 +5,7 @@ enumName: DISPLAY_ENTITY_IN_PLAY_ID
 value:
   type: entityReference
 
-description: 在场展示实体 id（用另一实体展示）。
+note: 在场展示实体 id（用另一实体展示）。
 
 appearInStaticData: false
 firstSeenBuild: 221175

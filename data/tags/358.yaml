@@ -5,7 +5,7 @@ enumName: NUM_OPTIONS_PLAYED_THIS_TURN
 value:
   type: number
 
-description: 本回合已执行的操作数（出牌/技能/攻击统称 option）。
+note: 本回合已执行的操作数（出牌/技能/攻击统称 option）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

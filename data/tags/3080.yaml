@@ -4,7 +4,8 @@ slug: tag-3080
 value:
   type: cardDbfId
 
-description: 惊喜元素额外效果关联卡牌
+note: 惊喜元素额外效果关联卡牌
+
 mode: bgs
 
 appearInStaticData: true

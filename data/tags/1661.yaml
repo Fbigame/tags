@@ -5,7 +5,7 @@ enumName: LETTUCE_SELECTED_SUBCARD_INDEX
 value:
   type: number
 
-description: 佣兵已选择的子卡牌索引。
+note: 佣兵已选择的子卡牌索引。
 
 appearInStaticData: false
 firstSeenBuild: 93227

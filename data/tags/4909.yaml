@@ -5,6 +5,6 @@ enumName: BLACK_EMPIRE_WEAPON_VFX_IDLE
 value:
   type: boolean
 
-description: 黑帝国武器空闲视觉特效。
+note: 黑帝国武器空闲视觉特效。
 
 appearInStaticData: false

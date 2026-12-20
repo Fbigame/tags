@@ -5,7 +5,7 @@ enumName: MINION_TYPE_MASK
 value:
   type: bitmask
 
-description: 随从类型位掩码（多种族掩码）。
+note: 随从类型位掩码（多种族掩码）。
 
 appearInStaticData: false
 firstSeenBuild: 205267

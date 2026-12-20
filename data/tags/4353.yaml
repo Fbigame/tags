@@ -5,7 +5,7 @@ enumName: CONTRABAND
 value:
   type: boolean
 
-description: 走私品（黑市体系标记）。
+note: 走私品（黑市体系标记）。
 
 appearInStaticData: true
 firstSeenBuild: 245258

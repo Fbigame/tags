@@ -18,7 +18,7 @@ value:
     - value: 5
       name: PURCHASABLE_HERO_SKIN
 
-description: "MOUSE_OVER_CARD_APPEARANCE 控制鼠标悬停在卡牌上时显示的\"幻影卡牌\"（GhostCard）视觉效果类型。"
+note: MOUSE_OVER_CARD_APPEARANCE 控制鼠标悬停在卡牌上时显示的"幻影卡牌"（GhostCard）视觉效果类型。
 
 appearInStaticData: true
 firstSeenBuild: 27845

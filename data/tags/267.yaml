@@ -5,7 +5,7 @@ enumName: CARD_TARGET
 value:
   type: entityReference
 
-description: 打出时指定的目标实体 id。
+note: 打出时指定的目标实体 id。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -5,7 +5,7 @@ enumName: MODIFY_DEFINITION_ATTACK
 value:
   type: number
 
-description: 直接改卡牌定义的攻（影响所有同卡实体）。
+note: 直接改卡牌定义的攻（影响所有同卡实体）。
 
 appearInStaticData: false
 firstSeenBuild: 15590

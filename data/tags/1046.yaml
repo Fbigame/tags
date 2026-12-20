@@ -5,7 +5,7 @@ enumName: HEALTH_DISPLAY_COLOR
 value:
   type: number
 
-description: 生命值显示颜色（改血条颜色）。
+note: 生命值显示颜色（改血条颜色）。
 
 appearInStaticData: false
 firstSeenBuild: 25770

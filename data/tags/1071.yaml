@@ -5,7 +5,7 @@ enumName: BLOCK_ALL_INPUT
 value:
   type: boolean
 
-description: 屏蔽所有输入（过场动画期间锁操作）。
+note: 屏蔽所有输入（过场动画期间锁操作）。
 
 appearInStaticData: false
 firstSeenBuild: 25770

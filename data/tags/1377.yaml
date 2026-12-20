@@ -5,7 +5,7 @@ enumName: PLAYER_TECH_LEVEL
 value:
   type: number
 
-description: 玩家科技等级（战棋酒馆等级）。
+note: 玩家科技等级（战棋酒馆等级）。
 
 appearInStaticData: false
 firstSeenBuild: 35747

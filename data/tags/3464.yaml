@@ -5,7 +5,7 @@ enumName: NUM_TURNS_LAST_AFFECTED_BY
 value:
   type: number
 
-description: 被最后影响者影响的回合数。
+note: 被最后影响者影响的回合数。
 
 appearInStaticData: false
 firstSeenBuild: 195635

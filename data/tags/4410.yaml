@@ -5,7 +5,7 @@ enumName: NOZDORMU_DORMANT_EFFECT_WATCHER
 value:
   type: boolean
 
-description: 时光之主诺兹多姆休眠效果监视
+note: 时光之主诺兹多姆休眠效果监视
 
 appearInStaticData: true
 firstSeenBuild: 229984

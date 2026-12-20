@@ -4,6 +4,6 @@ slug: tag-4618
 value:
   type: cardDbfId
 
-description: 仅出现于古言术等实体的标记。
+note: 仅出现于古言术等实体的标记。
 
 appearInStaticData: true

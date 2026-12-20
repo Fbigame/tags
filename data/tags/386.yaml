@@ -5,7 +5,7 @@ enumName: POWERED_UP
 value:
   type: boolean
 
-description: "打出时条件达成、进入强化态（如\"生效中\"的强化战吼）。"
+note: 打出时条件达成、进入强化态（如"生效中"的强化战吼）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

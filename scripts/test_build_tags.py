@@ -115,3 +115,46 @@ class BuildTagsTests(unittest.TestCase):
         self.assertEqual(self.run_cli("--check", "--version", "")[0], 1)
         _, validator = build_tags.validators()
         self.assertFalse(validator.is_valid({"schemaVersion": 1, "version": "1", "tags": [{"id": 1}]}))
+
+    def test_value_encoding_defaults_to_integer(self):
+        schema = json.loads((build_tags.ROOT / "schema/tag.schema.json").read_text(encoding="utf-8"))
+        self.assertEqual(schema["$defs"]["valueEncoding"]["default"], "integer")
+        self.write("1.yaml", "id: 1\nslug: one\nvalue:\n  type: boolean\n")
+        self.assertEqual(self.run_cli("--check")[0], 0)
+        self.write("1.yaml", "id: 1\nslug: one\nvalue:\n  encoding: integer\n  type: boolean\n")
+        self.assertEqual(self.run_cli("--check")[0], 0)
+
+    def test_members_only_for_enum(self):
+        self.write("1.yaml", "id: 1\nslug: one\nvalue:\n  type: boolean\n  members: [{value: 1, name: A}]\n")
+        status, message = self.run_cli("--check")
+        self.assertEqual(status, 1)
+        self.assertIn("value", message)
+
+    def test_enum_aliases_and_note(self):
+        self.write(
+            "1.yaml",
+            "id: 1\nslug: one\nenumName: ONE\nenumAliases:\n  - OLD_ONE\n"
+            "note: 从名称推断，待代码确认。\n",
+        )
+        self.assertEqual(self.run_cli("--check")[0], 0)
+        for extra, error in [
+            ("enumName: ONE\nenumAliases: [ONE]", "enumAliases"),
+            ("enumAliases: [OLD_ONE]", "enumName"),
+            ("enumName: ONE\nenumAliases: [OLD_ONE, OLD_ONE]", "enumAliases"),
+            ("note: ''", "$.note"),
+            ("note: [text]", "$.note"),
+        ]:
+            with self.subTest(extra=extra):
+                self.write("1.yaml", f"id: 1\nslug: one\n{extra}\n")
+                status, message = self.run_cli("--check")
+                self.assertEqual(status, 1)
+                self.assertIn(error, message)
+
+    def test_enum_names_and_aliases_are_unique_across_entries(self):
+        self.write("1.yaml", "id: 1\nslug: one\nenumName: ONE\nenumAliases: [OLD]\n")
+        for name in ("enumName: OLD", "enumName: TWO\nenumAliases: [OLD]", "enumName: TWO\nenumAliases: [ONE]"):
+            with self.subTest(name=name):
+                self.write("2.yaml", f"id: 2\nslug: two\n{name}\n")
+                status, message = self.run_cli("--check")
+                self.assertEqual(status, 1)
+                self.assertIn("重复", message)

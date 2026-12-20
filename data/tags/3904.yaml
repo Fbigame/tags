@@ -5,7 +5,7 @@ enumName: BACON_NUM_FREE_REROLLS_USED
 value:
   type: number
 
-description: 酒馆战棋已使用免费重掷次数。
+note: 酒馆战棋已使用免费重掷次数。
 
 appearInStaticData: false
 firstSeenBuild: 212197

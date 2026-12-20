@@ -5,7 +5,7 @@ enumName: TIMEOUT
 value:
   type: number
 
-description: 对局操作计时器剩余秒数。
+note: 对局操作计时器剩余秒数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

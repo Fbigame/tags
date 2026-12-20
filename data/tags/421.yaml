@@ -5,7 +5,7 @@ enumName: HEAVILY_ARMORED
 value:
   type: number
 
-description: 重甲：护甲相关的英雄标记（酒馆战棋）。
+note: 重甲：护甲相关的英雄标记（酒馆战棋）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

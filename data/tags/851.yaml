@@ -4,7 +4,7 @@ slug: tag-851
 value:
   type: unknown
 
-description: 弑君（盗贼武器相关内部标记）。
+note: 弑君（盗贼武器相关内部标记）。
 
 appearInStaticData: true
 firstSeenBuild: 22611

@@ -5,7 +5,7 @@ enumName: TAG_SCRIPT_DATA_ENT_1
 value:
   type: entityReference
 
-description: "按代码来看，存储一个实体 ID（entity ID）整数引用，指向对局中的另一个实体。但实际存的似乎更多是card id"
+note: 按代码来看，存储一个实体 ID（entity ID）整数引用，指向对局中的另一个实体。但实际存的似乎更多是card id
 
 appearInStaticData: true
 firstSeenBuild: 13921

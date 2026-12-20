@@ -5,7 +5,7 @@ enumName: RUN_PROGRESS
 value:
   type: number
 
-description: 单局闯关进度（地下城/冒险本局进度计数）。
+note: 单局闯关进度（地下城/冒险本局进度计数）。
 
 appearInStaticData: false
 firstSeenBuild: 27845

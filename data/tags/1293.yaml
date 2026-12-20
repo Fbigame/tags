@@ -5,7 +5,7 @@ enumName: HERO_FLYING
 value:
   type: boolean
 
-description: 英雄飞行（棋盘特效/英雄漂浮状态）。
+note: 英雄飞行（棋盘特效/英雄漂浮状态）。
 
 appearInStaticData: false
 firstSeenBuild: 30795

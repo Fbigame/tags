@@ -5,7 +5,7 @@ enumName: BACON_ALT_TAVERN_IN_PROGRESS
 value:
   type: number
 
-description: 酒馆战棋另类酒馆进行中。
+note: 酒馆战棋另类酒馆进行中。
 
 appearInStaticData: false
 firstSeenBuild: 231720

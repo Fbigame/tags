@@ -4,6 +4,6 @@ slug: diablo
 value:
   type: boolean
 
-description: 迪亚波罗（战棋限时英雄内部标记）
+note: 迪亚波罗（战棋限时英雄内部标记）
 
 appearInStaticData: false

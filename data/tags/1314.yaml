@@ -5,7 +5,7 @@ enumName: DEBUG_DISPLAY_TAG_TOP_RIGHT
 value:
   type: tagId
 
-description: 在卡牌右上角显示指定标签值。
+note: 在卡牌右上角显示指定标签值。
 
 appearInStaticData: false
 firstSeenBuild: 30795

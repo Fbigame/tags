@@ -5,7 +5,9 @@ enumName: CARD_SET
 value:
   type: enum
 
-description: "set_id，CARD_SET加载后会放到这里来"
+description: "扩展包"
+
+note: set_id，CARD_SET加载后会放到这里来
 
 appearInStaticData: true
 firstSeenBuild: 13921

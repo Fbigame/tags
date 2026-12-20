@@ -5,7 +5,7 @@ enumName: PROPOSED_ATTACKER
 value:
   type: boolean
 
-description: 攻击结算流程中被提议的攻击方实体。
+note: 攻击结算流程中被提议的攻击方实体。
 
 appearInStaticData: false
 firstSeenBuild: 13921

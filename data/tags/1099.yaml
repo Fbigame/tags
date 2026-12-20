@@ -5,7 +5,9 @@ enumName: PLAYER_BASE_SHRINE_DECK_ID
 value:
   type: deckId
 
-description: "从名称推断：PLAYER_BASE_SHRINE_DECK_ID 标记玩家基础神龛套牌的 ID"
+description: "神龛对应基础套牌"
+
+note: 从名称推断：PLAYER_BASE_SHRINE_DECK_ID 标记玩家基础神龛套牌的 ID
 
 appearInStaticData: true
 firstSeenBuild: 27845

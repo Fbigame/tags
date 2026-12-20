@@ -5,7 +5,7 @@ enumName: MINION_IN_HAND_BUFF
 value:
   type: boolean
 
-description: 手牌中的随从获得增益（buff 挂在手上时的标记）。
+note: 手牌中的随从获得增益（buff 挂在手上时的标记）。
 
 appearInStaticData: false
 firstSeenBuild: 22611

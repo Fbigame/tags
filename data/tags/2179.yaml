@@ -5,7 +5,7 @@ enumName: ROOTED
 value:
   type: boolean
 
-description: 被定身，无法行动（佣兵状态）。
+note: 被定身，无法行动（佣兵状态）。
 
 appearInStaticData: false
 firstSeenBuild: 93227

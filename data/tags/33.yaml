@@ -5,7 +5,7 @@ enumName: RECENTLY_ARRIVED
 value:
   type: boolean
 
-description: "本回合中新进入战场的随从（呼应\"上回合/本回合入场\"类效果）。"
+note: 本回合中新进入战场的随从（呼应"上回合/本回合入场"类效果）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

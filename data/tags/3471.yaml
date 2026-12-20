@@ -5,7 +5,9 @@ enumName: HIDE_HEALTH_NUMBER
 value:
   type: boolean
 
-description: "3471只隐藏数字，682会隐藏生命图标"
+description: "隐藏生命值数值"
+
+note: 3471只隐藏数字，682会隐藏生命图标
 
 appearInStaticData: true
 firstSeenBuild: 195635

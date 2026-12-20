@@ -1,10 +1,10 @@
 id: 335
-slug: tag-335
+slug: invisible-deathrattle
 
 value:
   type: boolean
 
-description: "InvisibleDeathrattle隐形亡语"
+description: "隐形亡语"
 
 appearInStaticData: true
 firstSeenBuild: 3140

@@ -5,7 +5,7 @@ enumName: ARCANE_TICKET
 value:
   type: number
 
-description: 奥术门票（战棋货币类）。
+note: 奥术门票（战棋货币类）。
 
 appearInStaticData: false
 firstSeenBuild: 216423

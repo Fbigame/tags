@@ -5,7 +5,7 @@ enumName: USE_DISCOVER_VISUALS
 value:
   type: boolean
 
-description: "此 tag 标记一张卡牌应使用\"发现\"UI（三选一界面）展示选择效果"
+note: 此 tag 标记一张卡牌应使用"发现"UI（三选一界面）展示选择效果
 
 appearInStaticData: true
 firstSeenBuild: 32708

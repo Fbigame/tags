@@ -5,7 +5,7 @@ enumName: TAG_NOT_SET
 value:
   type: number
 
-description: 标签未设置时的哨兵值。
+note: 标签未设置时的哨兵值。
 
 appearInStaticData: false
 firstSeenBuild: 3140

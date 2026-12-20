@@ -4,7 +4,7 @@ slug: tag-4685
 value:
   type: boolean
 
-description: 仅出现于罪奔者布兰契等实体的标记。
+note: 仅出现于罪奔者布兰契等实体的标记。
 
 appearInStaticData: true
 firstSeenBuild: 239550

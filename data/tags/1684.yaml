@@ -4,7 +4,7 @@ slug: tag-1684
 value:
   type: unknown
 
-description: 引擎内部标签，原始枚举名已丢失，用途未定。
+note: 引擎内部标签，原始枚举名已丢失，用途未定。
 
 appearInStaticData: true
 firstSeenBuild: 93227

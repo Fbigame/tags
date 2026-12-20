@@ -5,7 +5,7 @@ enumName: CURRENT_NEGATIVE_SPELLPOWER
 value:
   type: number
 
-description: "法伤为负（\"法术伤害-X\"效果）。"
+note: 法伤为负（"法术伤害-X"效果）。
 
 appearInStaticData: false
 firstSeenBuild: 22611

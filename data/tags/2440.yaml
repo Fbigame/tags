@@ -5,7 +5,7 @@ enumName: DONT_SUPPRESS_SUMMON_VO
 value:
   type: boolean
 
-description: 不静音召唤语音（与全局静音相反的豁免）。
+note: 不静音召唤语音（与全局静音相反的豁免）。
 
 appearInStaticData: false
 firstSeenBuild: 133122

@@ -5,7 +5,7 @@ enumName: SHIFTING_TOP
 value:
   type: number
 
-description: 变幻-顶部（变幻效果顶部槽）。
+note: 变幻-顶部（变幻效果顶部槽）。
 
 appearInStaticData: true
 firstSeenBuild: 208591

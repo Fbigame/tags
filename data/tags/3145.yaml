@@ -5,7 +5,7 @@ enumName: BACON_DUO_TRIPLE_CANDIDATE_TEAMMATE
 value:
   type: boolean
 
-description: 酒馆战棋双打三连候选队友。
+note: 酒馆战棋双打三连候选队友。
 
 appearInStaticData: false
 firstSeenBuild: 198037

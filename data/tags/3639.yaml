@@ -4,7 +4,8 @@ slug: tag-3639
 value:
   type: boolean
 
-description: "饰品相关bool型tag"
+note: 饰品相关bool型tag
+
 mode: bgs
 
 appearInStaticData: true

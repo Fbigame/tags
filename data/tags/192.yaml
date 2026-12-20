@@ -5,7 +5,7 @@ enumName: SPELLPOWER
 value:
   type: number
 
-description: "具有法强就会有这个tag"
+note: 具有法强就会有这个tag
 
 appearInStaticData: true
 firstSeenBuild: 3140

@@ -5,7 +5,7 @@ enumName: SHOULDEXITCOMBAT
 value:
   type: boolean
 
-description: 应退出战斗（战棋战斗阶段提前结束标记）。
+note: 应退出战斗（战棋战斗阶段提前结束标记）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

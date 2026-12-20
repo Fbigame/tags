@@ -5,7 +5,7 @@ enumName: HEROPOWER_ACTIVATIONS_THIS_TURN
 value:
   type: number
 
-description: 本回合英雄技能已使用次数。
+note: 本回合英雄技能已使用次数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

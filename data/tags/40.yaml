@@ -5,7 +5,7 @@ enumName: ATTACHED
 value:
   type: boolean
 
-description: 该实体（附魔/光环/武器）正附着于某实体。
+note: 该实体（附魔/光环/武器）正附着于某实体。
 
 appearInStaticData: false
 firstSeenBuild: 13921

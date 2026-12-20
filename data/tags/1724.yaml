@@ -4,7 +4,7 @@ slug: tag-1724
 value:
   type: boolean
 
-description: "机制不明。已排除动态文本（PowerKeyword、boolean-like、无 DLL 引用，2026-07-24 调查存档）；2026-08-22 定性：利用不上的 tag"
+note: 机制不明。已排除动态文本（PowerKeyword、boolean-like、无 DLL 引用，2026-07-24 调查存档）；2026-08-22 定性：利用不上的 tag
 
 appearInStaticData: true
 firstSeenBuild: 58213

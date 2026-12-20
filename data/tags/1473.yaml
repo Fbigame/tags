@@ -5,7 +5,7 @@ enumName: ALWAYS_USE_FAST_ACTOR_TRIGGERS
 value:
   type: boolean
 
-description: 总是使用快速触发动画。
+note: 总是使用快速触发动画。
 
 appearInStaticData: false
 firstSeenBuild: 35747

@@ -5,7 +5,7 @@ enumName: MINION_TYPE_REFERENCE
 value:
   type: enum
 
-description: 该卡效果引用的种族枚举。
+note: 该卡效果引用的种族枚举。
 
 appearInStaticData: true
 firstSeenBuild: 13921

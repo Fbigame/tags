@@ -5,7 +5,7 @@ enumName: ONE_SIDED_GHOSTLY
 value:
   type: boolean
 
-description: 仅对一方呈半透明展示。
+note: 仅对一方呈半透明展示。
 
 appearInStaticData: false
 firstSeenBuild: 22611

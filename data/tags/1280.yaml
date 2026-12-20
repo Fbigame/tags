@@ -5,7 +5,7 @@ enumName: DRUSTVAR_HORROR_DEBUG_CURRENT_SPELL_DATABASE_ID
 value:
   type: cardDbfId
 
-description: 当前法术 dbf id/迭代/最大迭代。
+note: 当前法术 dbf id/迭代/最大迭代。
 
 appearInStaticData: false
 firstSeenBuild: 29933

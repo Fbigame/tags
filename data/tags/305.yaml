@@ -20,7 +20,7 @@ value:
     - value: 6
       name: PREREFRESHING
 
-description: 换牌阶段状态（待换牌/已确认等）。
+note: 换牌阶段状态（待换牌/已确认等）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

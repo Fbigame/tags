@@ -5,7 +5,7 @@ enumName: BACON_USE_COIN_BASED_BUDDY_METER
 value:
   type: number
 
-description: 战棋使用铸币型伙伴进度条。
+note: 战棋使用铸币型伙伴进度条。
 
 appearInStaticData: false
 firstSeenBuild: 170126

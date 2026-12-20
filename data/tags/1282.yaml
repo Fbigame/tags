@@ -5,7 +5,7 @@ enumName: HEROIC_HERO_POWER
 value:
   type: cardDbfId
 
-description: "BOSS在冒险模式英雄难度下的技能牌 ID"
+note: BOSS在冒险模式英雄难度下的技能牌 ID
 
 appearInStaticData: true
 firstSeenBuild: 30795

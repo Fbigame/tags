@@ -4,7 +4,7 @@ slug: tag-1206
 value:
   type: number
 
-description: 冒险 Boss 难度参数（数值疑为 Boss 血量/难度档位）。
+note: 冒险 Boss 难度参数（数值疑为 Boss 血量/难度档位）。
 
 appearInStaticData: true
 firstSeenBuild: 30795

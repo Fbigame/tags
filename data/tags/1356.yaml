@@ -5,7 +5,7 @@ enumName: ALLOW_MOVE_MINION
 value:
   type: boolean
 
-description: 允许拖动随从（战棋摆位）。
+note: 允许拖动随从（战棋摆位）。
 
 appearInStaticData: false
 firstSeenBuild: 35747

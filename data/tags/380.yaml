@@ -3,7 +3,7 @@ slug: hero-power
 enumName: HERO_POWER
 
 value:
-  type: cardId
+  type: cardDbfId
 
 description: 英雄技能
 

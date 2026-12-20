@@ -5,7 +5,7 @@ enumName: CURRENT_TEMP_SPELLPOWER_FIRE
 value:
   type: number
 
-description: 本回合临时的火焰派系法术伤害加成。
+note: 本回合临时的火焰派系法术伤害加成。
 
 appearInStaticData: false
 firstSeenBuild: 124497

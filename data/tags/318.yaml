@@ -5,7 +5,7 @@ enumName: PREDAMAGE
 value:
   type: number
 
-description: 伤害结算前记录的数值。
+note: 伤害结算前记录的数值。
 
 appearInStaticData: false
 firstSeenBuild: 13921

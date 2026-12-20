@@ -5,7 +5,7 @@ enumName: VALEERASHADOW
 value:
   type: boolean
 
-description: 瓦莉拉的暗影（盗贼皮肤相关内部标记）。
+note: 瓦莉拉的暗影（盗贼皮肤相关内部标记）。
 
 appearInStaticData: false
 firstSeenBuild: 20457

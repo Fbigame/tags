@@ -4,7 +4,7 @@ slug: tag-2887
 value:
   type: boolean
 
-description: 仅出现于[特邀侦探]相关实体的标记。
+note: 仅出现于[特邀侦探]相关实体的标记。
 
 mode: bgs
 

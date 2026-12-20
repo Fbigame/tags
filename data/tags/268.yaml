@@ -1,10 +1,12 @@
 id: 268
-slug: tag-268
+slug: dev-state
 
 value:
   type: enum
 
-description: "DevState开发状态标记"
+description: "开发状态标记"
+
+note: 看描述是开发状态标记，但用途未知
 
 appearInStaticData: true
 firstSeenBuild: 3140

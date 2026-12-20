@@ -4,7 +4,7 @@ slug: tag-2242
 value:
   type: boolean
 
-description: 佣兵战纪内部标签，具体含义未确认。
+note: 佣兵战纪内部标签，具体含义未确认。
 
 appearInStaticData: true
 firstSeenBuild: 145077

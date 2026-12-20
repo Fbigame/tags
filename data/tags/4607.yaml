@@ -5,7 +5,7 @@ enumName: BACON_MISSION
 value:
   type: boolean
 
-description: 仅出现于被禁锢的矮劣魔、血色幸存飞龙等实体的标记。
+note: 仅出现于被禁锢的矮劣魔、血色幸存飞龙等实体的标记。
 
 appearInStaticData: true
 firstSeenBuild: 239550

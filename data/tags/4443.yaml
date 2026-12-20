@@ -5,7 +5,7 @@ enumName: BACON_ALT_TAVERN_COIN
 value:
   type: boolean
 
-description: 酒馆战棋另类酒馆铸币。
+note: 酒馆战棋另类酒馆铸币。
 
 appearInStaticData: false
 firstSeenBuild: 231720

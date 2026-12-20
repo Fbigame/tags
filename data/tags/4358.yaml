@@ -5,6 +5,6 @@ enumName: THO_PORTAL_ID
 value:
   type: unknown
 
-description: THO 模式中传送门 ID。
+note: THO 模式中传送门 ID。
 
 appearInStaticData: false

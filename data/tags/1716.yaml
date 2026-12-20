@@ -5,7 +5,7 @@ enumName: PENDING_TRANSFORM_TO_CARD
 value:
   type: cardDbfId
 
-description: 待变形为某卡（延迟变形队列）。
+note: 待变形为某卡（延迟变形队列）。
 
 appearInStaticData: false
 firstSeenBuild: 65614

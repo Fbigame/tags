@@ -5,7 +5,7 @@ enumName: PROXY_GALAKROND
 value:
   type: entityReference
 
-description: 命运抽取的迦拉克隆替身实体。
+note: 命运抽取的迦拉克隆替身实体。
 
 appearInStaticData: false
 firstSeenBuild: 37060

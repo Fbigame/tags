@@ -5,7 +5,7 @@ enumName: SECRET_LOCKED
 value:
   type: boolean
 
-description: 奥秘锁定（暂不触发的奥秘）。
+note: 奥秘锁定（暂不触发的奥秘）。
 
 appearInStaticData: false
 firstSeenBuild: 150659

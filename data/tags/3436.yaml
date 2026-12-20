@@ -5,7 +5,7 @@ enumName: BACON_SUBSET_ALL
 value:
   type: boolean
 
-description: 酒馆战棋卡池中全部族卡牌的子集标记。
+note: 酒馆战棋卡池中全部族卡牌的子集标记。
 
 appearInStaticData: false
 firstSeenBuild: 239550

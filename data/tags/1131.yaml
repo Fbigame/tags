@@ -5,7 +5,7 @@ enumName: EXTRA_DEATHRATTLES_ADDITIONAL
 value:
   type: number
 
-description: 额外亡语次数（附加分量）。
+note: 额外亡语次数（附加分量）。
 
 appearInStaticData: false
 firstSeenBuild: 27845

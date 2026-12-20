@@ -5,7 +5,7 @@ enumName: LOCK_AND_LOAD
 value:
   type: boolean
 
-description: "猎人\"上膛\"buff 激活标记（本回合每用一张牌获得随机猎人牌）。"
+note: 猎人"上膛"buff 激活标记（本回合每用一张牌获得随机猎人牌）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

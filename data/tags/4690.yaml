@@ -5,7 +5,7 @@ enumName: DISGUISED
 value:
   type: boolean
 
-description: "可以使用在对战面板的任意一侧。"
+note: 可以使用在对战面板的任意一侧。
 
 appearInStaticData: true
 firstSeenBuild: 245258

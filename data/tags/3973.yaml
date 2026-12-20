@@ -5,7 +5,7 @@ enumName: BACON_SHOW_OVERRIDEN_MINION_COST
 value:
   type: number
 
-description: 战棋显示被覆盖的随从费用。
+note: 战棋显示被覆盖的随从费用。
 
 appearInStaticData: false
 firstSeenBuild: 212197

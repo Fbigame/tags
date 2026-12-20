@@ -5,7 +5,7 @@ enumName: SCORE_LABELID_1
 value:
   type: number
 
-description: 任务/成就界面的展示文本引用。
+note: 任务/成就界面的展示文本引用。
 
 appearInStaticData: false
 firstSeenBuild: 13921

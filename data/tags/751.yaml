@@ -5,7 +5,7 @@ enumName: SCORE_FOOTERID
 value:
   type: number
 
-description: 计分界面脚注文本引用。
+note: 计分界面脚注文本引用。
 
 appearInStaticData: false
 firstSeenBuild: 18792

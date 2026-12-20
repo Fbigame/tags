@@ -5,7 +5,7 @@ enumName: GLORIOUSGLOOP
 value:
   type: unknown
 
-description: 内部代号（glorious gloop，疑为某测试/活动实体）。
+note: 内部代号（glorious gloop，疑为某测试/活动实体）。
 
 appearInStaticData: false
 firstSeenBuild: 25770

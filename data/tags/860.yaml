@@ -5,7 +5,7 @@ enumName: WAIT_FOR_PLAYER_RECONNECT_PERIOD
 value:
   type: number
 
-description: 等待玩家重连时长（秒）。
+note: 等待玩家重连时长（秒）。
 
 appearInStaticData: false
 firstSeenBuild: 22611

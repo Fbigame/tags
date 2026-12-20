@@ -4,6 +4,6 @@ slug: unknown-test-subject
 value:
   type: boolean
 
-description: 仅用于实验体（Test Subject）测试实体
+note: 仅用于实验体（Test Subject）测试实体
 
 appearInStaticData: false

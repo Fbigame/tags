@@ -5,7 +5,7 @@ enumName: TAG_ONE_TURN_EFFECT
 value:
   type: boolean
 
-description: "TAG_ONE_TURN_EFFECT一回合效果"
+description: "一回合效果"
 
 appearInStaticData: true
 firstSeenBuild: 3140

@@ -142,7 +142,9 @@ value:
       name: ABERRATION
       description: 畸变怪
 
-description: "磁力可吸附的额外种族。值为 TAG_RACE 枚举值，默认吸附机械，此 tag 使磁力可同额外吸附至指定种族。"
+description: "磁力可吸附的额外种族"
+
+note: 值为 TAG_RACE 枚举值，默认吸附机械，此 tag 使磁力可同额外吸附至指定种族。
 
 appearInStaticData: true
 firstSeenBuild: 162867

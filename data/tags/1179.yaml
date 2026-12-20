@@ -4,7 +4,7 @@ slug: tag-1179
 value:
   type: boolean
 
-description: 与神龛（Shrine）相关的标记。
+note: 与神龛（Shrine）相关的标记。
 
 appearInStaticData: true
 firstSeenBuild: 27845

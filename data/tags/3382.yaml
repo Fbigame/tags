@@ -5,7 +5,7 @@ enumName: KEEP_HERO_CLASS
 value:
   type: boolean
 
-description: "此 tag 标记替换英雄时保留原英雄职业的卡牌。"
+note: 此 tag 标记替换英雄时保留原英雄职业的卡牌。
 
 appearInStaticData: true
 firstSeenBuild: 190145

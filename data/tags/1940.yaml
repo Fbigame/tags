@@ -5,7 +5,7 @@ enumName: CURRENT_SPELLPOWER_HOLY
 value:
   type: number
 
-description: 神圣派系当前法术伤害加成。
+note: 神圣派系当前法术伤害加成。
 
 appearInStaticData: false
 firstSeenBuild: 77662

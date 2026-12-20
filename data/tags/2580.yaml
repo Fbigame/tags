@@ -4,7 +4,7 @@ slug: tag-2580
 value:
   type: boolean
 
-description: 酒馆战棋任务内部标签，具体含义未确认。
+note: 酒馆战棋任务内部标签，具体含义未确认。
 
 mode: bgs
 

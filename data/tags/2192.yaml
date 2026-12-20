@@ -5,7 +5,7 @@ enumName: RESOURCES_BLOOD
 value:
   type: number
 
-description: 死亡骑士血符文资源的当前值。
+note: 死亡骑士血符文资源的当前值。
 
 appearInStaticData: false
 firstSeenBuild: 158725

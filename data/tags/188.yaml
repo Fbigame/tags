@@ -5,7 +5,7 @@ enumName: SILENCED
 value:
   type: boolean
 
-description: "SILENCED 是一个布尔 tag，标记实体是否被沉默。"
+note: SILENCED 是一个布尔 tag，标记实体是否被沉默。
 
 appearInStaticData: true
 firstSeenBuild: 13921

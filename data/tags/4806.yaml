@@ -5,7 +5,7 @@ enumName: SILVER_HAND_RECRUIT_HP_BUFF
 value:
   type: number
 
-description: 白银之手新兵生命值增益。
+note: 白银之手新兵生命值增益。
 
 appearInStaticData: false
 firstSeenBuild: 245258

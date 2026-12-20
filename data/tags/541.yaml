@@ -5,7 +5,7 @@ enumName: QUEST_CONTRIBUTOR
 value:
   type: number
 
-description: 为任务进度做出贡献的实体。
+note: 为任务进度做出贡献的实体。
 
 appearInStaticData: false
 firstSeenBuild: 18336

@@ -5,7 +5,7 @@ enumName: TWINSPELLPENDING
 value:
   type: number
 
-description: 本牌打出后待生成复制。
+note: 本牌打出后待生成复制。
 
 appearInStaticData: false
 firstSeenBuild: 29933

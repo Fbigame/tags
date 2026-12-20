@@ -5,7 +5,7 @@ enumName: SKIP_HERO_TWEEN
 value:
   type: boolean
 
-description: "英雄不会像其他随从或卡牌那样慢慢滑行或旋转过去，而是“啪”的一下直接瞬移（闪现）到目标位置，瞬间完成旋转和缩放。"
+note: 英雄不会像其他随从或卡牌那样慢慢滑行或旋转过去，而是“啪”的一下直接瞬移（闪现）到目标位置，瞬间完成旋转和缩放。
 
 appearInStaticData: true
 firstSeenBuild: 237510

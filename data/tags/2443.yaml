@@ -4,7 +4,7 @@ slug: tag-2443
 value:
   type: enum
 
-description: 酒馆战棋双打内部标签，具体含义未确认。
+note: 酒馆战棋双打内部标签，具体含义未确认。
 
 mode: bgs
 

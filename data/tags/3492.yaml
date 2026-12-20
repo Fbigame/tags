@@ -5,7 +5,7 @@ enumName: BACON_TEAMMATE_BONUS_MINION_DAMAGE_LAST_COMBAT
 value:
   type: number
 
-description: 双打队友额外随从伤害（上场战斗）。
+note: 双打队友额外随从伤害（上场战斗）。
 
 appearInStaticData: false
 firstSeenBuild: 198037

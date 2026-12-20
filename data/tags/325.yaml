@@ -5,7 +5,7 @@ enumName: TARGETING_ARROW_TEXT
 value:
   type: localizedString
 
-description: 指定目标时的箭头提示文本。
+note: 指定目标时的箭头提示文本。
 
 appearInStaticData: false
 firstSeenBuild: 13921

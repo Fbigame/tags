@@ -4,7 +4,6 @@ slug: tag-3324
 value:
   type: subsetId
 
-description: 疑似 UNKNOWN3324
 mode: bgs
 
 appearInStaticData: true

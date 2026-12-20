@@ -5,7 +5,7 @@ enumName: EXTRA_TURNS_TAKEN_THIS_GAME
 value:
   type: number
 
-description: 本局已获得的额外回合数。
+note: 本局已获得的额外回合数。
 
 appearInStaticData: false
 firstSeenBuild: 18336

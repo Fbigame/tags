@@ -4,7 +4,8 @@ slug: tag-3169
 value:
   type: boolean
 
-description: (不可见的)启用特殊规则
+note: (不可见的)启用特殊规则
+
 mode: bgs
 
 appearInStaticData: true

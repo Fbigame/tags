@@ -5,7 +5,7 @@ enumName: BG_COMBAT_SPEED_ATTACKS_REMAINING_BEFORE_SLOW_DOWN_MAX
 value:
   type: number
 
-description: 降速前剩余攻击数上限。
+note: 降速前剩余攻击数上限。
 
 appearInStaticData: false
 firstSeenBuild: 216423

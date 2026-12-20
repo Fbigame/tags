@@ -104,7 +104,7 @@ value:
     - value: 48
       name: SUBSTITUTE_ENTITY_CARD_TEXT
 
-description: "用于覆盖text builder type"
+note: 用于覆盖text builder type
 
 appearInStaticData: true
 firstSeenBuild: 20457

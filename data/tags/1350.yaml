@@ -5,7 +5,7 @@ enumName: SQUELCH_LIFETIME_EFFECTS
 value:
   type: boolean
 
-description: 屏蔽生命周期效果（静默实体的一生期触发）。
+note: 屏蔽生命周期效果（静默实体的一生期触发）。
 
 appearInStaticData: false
 firstSeenBuild: 30795

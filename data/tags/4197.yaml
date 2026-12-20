@@ -5,7 +5,7 @@ enumName: BACON_ELEMENTAL_TOOLTIP
 value:
   type: string
 
-description: 酒馆战棋元素提示文本。
+note: 酒馆战棋元素提示文本。
 
 appearInStaticData: true
 firstSeenBuild: 219846

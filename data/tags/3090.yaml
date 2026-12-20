@@ -4,7 +4,6 @@ slug: tag-3090
 value:
   type: unknown
 
-description: 未知的UNKNOWN3090
 mode: bgs
 
 appearInStaticData: true

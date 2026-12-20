@@ -5,7 +5,7 @@ enumName: OVERLOAD_LOCKED
 value:
   type: number
 
-description: 已锁定法力水晶数（当前因过载被锁的数量）。
+note: 已锁定法力水晶数（当前因过载被锁的数量）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -141,7 +141,7 @@ value:
       name: ABERRATION
       description: 畸变怪
 
-description: "酒馆畸变·只有[种族]"
+description: "畸变只有某种族"
 mode: bgs
 
 appearInStaticData: true

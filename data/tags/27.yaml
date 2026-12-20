@@ -5,7 +5,7 @@ enumName: HERO_ENTITY
 value:
   type: entityReference
 
-description: 指向该玩家当前英雄实体的 id。
+note: 指向该玩家当前英雄实体的 id。
 
 appearInStaticData: false
 firstSeenBuild: 13921

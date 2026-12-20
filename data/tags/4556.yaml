@@ -1,7 +1,8 @@
 id: 4556
 slug: craft
 enumName: CRAFT
-# GAME_TAG aliases: ASSEMBLE
+enumAliases:
+  - ASSEMBLE
 
 value:
   type: boolean

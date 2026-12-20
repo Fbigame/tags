@@ -5,7 +5,7 @@ enumName: SPELL_SHIELD
 value:
   type: boolean
 
-description: 法术护盾（抵挡下一次法术）。
+note: 法术护盾（抵挡下一次法术）。
 
 appearInStaticData: false
 firstSeenBuild: 237510

@@ -5,7 +5,7 @@ enumName: BACON_TIMES_VISITED_ALT_TAVERN
 value:
   type: number
 
-description: 酒馆战棋访问另类酒馆次数。
+note: 酒馆战棋访问另类酒馆次数。
 
 appearInStaticData: false
 firstSeenBuild: 231720

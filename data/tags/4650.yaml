@@ -5,7 +5,7 @@ enumName: ALEXSTRASZA_HEALTHTRACKER
 value:
   type: number
 
-description: 阿莱克丝塔萨生命追踪。
+note: 阿莱克丝塔萨生命追踪。
 
 appearInStaticData: false
 firstSeenBuild: 237510

@@ -5,7 +5,8 @@ enumName: HEROPOWER_UNLIMITED_USES
 value:
   type: boolean
 
-description: "此 tag 控制英雄技能或游戏模式按钮是否可以被多次使用"
+note: 此 tag 控制英雄技能或游戏模式按钮是否可以被多次使用
+
 mode: bgs
 
 appearInStaticData: true

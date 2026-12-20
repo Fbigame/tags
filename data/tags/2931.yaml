@@ -5,7 +5,9 @@ enumName: MAX_SIDEBOARD_CARDS
 value:
   type: number
 
-description: "MAX_SIDEBOARD_CARDS 定义一张副牌（Sideboard）来源卡牌允许携带的副牌卡牌数量上限"
+description: "附加栏卡牌上限"
+
+note: MAX_SIDEBOARD_CARDS 定义一张副牌（Sideboard）来源卡牌允许携带的副牌卡牌数量上限
 
 appearInStaticData: true
 firstSeenBuild: 168788

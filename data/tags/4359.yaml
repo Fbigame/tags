@@ -5,7 +5,7 @@ enumName: HAMUUL_REQUIREMENT
 value:
   type: boolean
 
-description: "哈缪尔·构筑限制检测用"
+note: 哈缪尔·构筑限制检测用
 
 appearInStaticData: true
 firstSeenBuild: 245258

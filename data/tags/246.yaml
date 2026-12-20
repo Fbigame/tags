@@ -5,7 +5,7 @@ enumName: CANT_BE_TARGETED
 value:
   type: boolean
 
-description: 不可被指定为目标（泛指）。
+note: 不可被指定为目标（泛指）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -4,7 +4,7 @@ slug: tag-1655
 value:
   type: number
 
-description: 配方检查（佣兵任务/组合配方）。
+note: 配方检查（佣兵任务/组合配方）。
 
 appearInStaticData: true
 firstSeenBuild: 63160

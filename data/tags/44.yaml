@@ -5,7 +5,7 @@ enumName: DAMAGE
 value:
   type: number
 
-description: 实体当前累积的伤害（满血 - 已扣血）。
+note: 实体当前累积的伤害（满血 - 已扣血）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -4,7 +4,10 @@ slug: tag-3181
 value:
   type: boolean
 
-description: "酒馆塑造法术相关booltag"
+description: "非额外效果塑造法术"
+
+note: 酒馆塑造法术相关booltag
+
 mode: bgs
 
 appearInStaticData: true

@@ -5,7 +5,7 @@ enumName: NOZDORMU_DORMANT_EFFECT_HELPER
 value:
   type: boolean
 
-description: 诺兹多姆休眠效果的辅助实体。
+note: 诺兹多姆休眠效果的辅助实体。
 
 appearInStaticData: false
 firstSeenBuild: 229984

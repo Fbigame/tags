@@ -5,7 +5,7 @@ enumName: USE_ALTERNATE_CARD_TEXT
 value:
   type: boolean
 
-description: 使用替代卡牌文本（皮肤/动态文本切换）。
+note: 使用替代卡牌文本（皮肤/动态文本切换）。
 
 appearInStaticData: false
 firstSeenBuild: 23576

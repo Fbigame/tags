@@ -5,7 +5,9 @@ enumName: COLOSSAL_LIMB_ON_LEFT
 value:
   type: boolean
 
-description: "COLOSSAL_LIMB_ON_LEFT 是\"巨型\"（Colossal）随从系统中控制附属肢体（Limb）摆放位置的标记 tag。巨型随从在打出时会在战场两侧召唤附属肢体，此 tag 标记哪些肢体应当放置在左侧。"
+description: "巨型衍生物置左"
+
+note: COLOSSAL_LIMB_ON_LEFT 是"巨型"（Colossal）随从系统中控制附属肢体（Limb）摆放位置的标记 tag。巨型随从在打出时会在战场两侧召唤附属肢体，此 tag 标记哪些肢体应当放置在左侧。
 
 appearInStaticData: true
 firstSeenBuild: 137436

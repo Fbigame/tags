@@ -4,7 +4,10 @@ slug: tag-2643
 value:
   type: number
 
-description: "目标值公式中的种族系数，仅在对应种族被禁用时启动。任务牌与奖励牌各自独立计算。完整公式见 tag 2642。"
+description: "禁用野兽修正系数"
+
+note: 目标值公式中的种族系数，仅在对应种族被禁用时启动。任务牌与奖励牌各自独立计算。完整公式见 tag 2642。
+
 mode: bgs
 
 appearInStaticData: true

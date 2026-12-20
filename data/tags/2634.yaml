@@ -5,7 +5,7 @@ enumName: HAUNTED_SECRET
 value:
   type: boolean
 
-description: 被附身的奥秘（对局中标记，奥秘由复制或亡语触发）。
+note: 被附身的奥秘（对局中标记，奥秘由复制或亡语触发）。
 
 appearInStaticData: false
 firstSeenBuild: 145077

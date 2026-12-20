@@ -5,6 +5,6 @@ enumName: THO_UNPASSABLE
 value:
   type: boolean
 
-description: THO 模式中不可通过。
+note: THO 模式中不可通过。
 
 appearInStaticData: false

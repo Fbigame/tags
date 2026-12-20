@@ -5,7 +5,7 @@ enumName: SUPPRESS_ALT_CARD_TEXT_FOR_OPPONENT
 value:
   type: boolean
 
-description: "此 tag 控制卡牌的备用文本（alternate card text）是否对对手隐藏。"
+note: 此 tag 控制卡牌的备用文本（alternate card text）是否对对手隐藏。
 
 appearInStaticData: true
 firstSeenBuild: 221175

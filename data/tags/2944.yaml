@@ -4,7 +4,7 @@ slug: tag-2944
 value:
   type: boolean
 
-description: "酒馆·三连随从继承计数器数值"
+description: "三连随从继承计数器数值"
 mode: bgs
 
 appearInStaticData: true

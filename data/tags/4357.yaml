@@ -4,6 +4,6 @@ slug: tag-4357
 value:
   type: boolean
 
-description: 仅出现于一些游客和其他卡牌等实体的标记。
+note: 仅出现于一些游客和其他卡牌等实体的标记。
 
 appearInStaticData: true

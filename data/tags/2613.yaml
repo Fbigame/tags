@@ -5,7 +5,7 @@ enumName: SINFUL_BRAND
 value:
   type: boolean
 
-description: 罪孽烙印（恶魔猎手烙印体系标记）。
+note: 罪孽烙印（恶魔猎手烙印体系标记）。
 
 appearInStaticData: false
 firstSeenBuild: 145077

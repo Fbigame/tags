@@ -1,7 +1,8 @@
 id: 994
 slug: mark-of-evil
 enumName: MARK_OF_EVIL
-# GAME_TAG aliases: EVILZUG
+enumAliases:
+  - EVILZUG
 
 value:
   type: boolean

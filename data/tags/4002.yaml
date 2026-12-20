@@ -5,7 +5,7 @@ enumName: BACON_ELEMENTAL_BUFFATKVALUE
 value:
   type: number
 
-description: 酒馆战棋元素攻击力加成。
+note: 酒馆战棋元素攻击力加成。
 
 appearInStaticData: false
 firstSeenBuild: 219846

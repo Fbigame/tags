@@ -5,7 +5,7 @@ enumName: ALTERNATE_CHAPTER_VO
 value:
   type: boolean
 
-description: 替代章节语音（冒险模式章节切换配音）。
+note: 替代章节语音（冒险模式章节切换配音）。
 
 appearInStaticData: false
 firstSeenBuild: 30795

@@ -5,7 +5,7 @@ enumName: SHIFTING_MINION
 value:
   type: boolean
 
-description: 形态会轮换的随从（shift 系列随从）。
+note: 形态会轮换的随从（shift 系列随从）。
 
 appearInStaticData: true
 firstSeenBuild: 18336

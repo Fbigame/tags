@@ -5,7 +5,7 @@ enumName: HIDDEN_CHOICE
 value:
   type: boolean
 
-description: 对客户端不显示的抉择项。
+note: 对客户端不显示的抉择项。
 
 appearInStaticData: false
 firstSeenBuild: 20457

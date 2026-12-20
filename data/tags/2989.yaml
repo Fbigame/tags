@@ -5,7 +5,7 @@ enumName: BACON_CURRENT_COMBAT_PLAYER_ID
 value:
   type: entityReference
 
-description: 酒馆战棋当前战斗玩家 ID。
+note: 酒馆战棋当前战斗玩家 ID。
 
 appearInStaticData: false
 firstSeenBuild: 198037

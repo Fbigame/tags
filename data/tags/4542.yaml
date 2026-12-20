@@ -5,7 +5,7 @@ enumName: BACON_BLACK_MARKET_EXTRA_CHRONUM
 value:
   type: number
 
-description: 战棋黑市额外克洛诺姆。
+note: 战棋黑市额外克洛诺姆。
 
 appearInStaticData: false
 firstSeenBuild: 231720

@@ -5,7 +5,7 @@ enumName: IGNORE_HIDE_STATS_FOR_BIG_CARD
 value:
   type: boolean
 
-description: 隐藏“巨大”卡牌属性(疑似废弃)
+note: 隐藏“巨大”卡牌属性(疑似废弃)
 
 appearInStaticData: true
 firstSeenBuild: 22611

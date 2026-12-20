@@ -5,7 +5,7 @@ enumName: BACON_EVOLUTION_CARD_TEXT_ADDITIONAL_HEALTH
 value:
   type: number
 
-description: 酒馆战棋进化卡牌文本附加生命值。
+note: 酒馆战棋进化卡牌文本附加生命值。
 
 appearInStaticData: false
 firstSeenBuild: 239550

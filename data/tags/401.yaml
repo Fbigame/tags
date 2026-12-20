@@ -5,7 +5,7 @@ enumName: EVIL_GLOW
 value:
   type: boolean
 
-description: "曾经是诅咒牌在用。现在似乎是视效，但没找到代码"
+note: 曾经是诅咒牌在用。现在似乎是视效，但没找到代码
 
 appearInStaticData: true
 firstSeenBuild: 8311

@@ -4,7 +4,7 @@ slug: tag-4603
 value:
   type: subsetId
 
-description: 值存储子集（subset）引用。
+note: 值存储子集（subset）引用。
 
 appearInStaticData: true
 firstSeenBuild: 239550

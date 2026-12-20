@@ -5,7 +5,7 @@ enumName: ECHOING_OOZE_SPELL
 value:
   type: boolean
 
-description: "回响软泥法术（\"软泥怪回响\"内部标记）。"
+note: 回响软泥法术（"软泥怪回响"内部标记）。
 
 appearInStaticData: false
 firstSeenBuild: 23966

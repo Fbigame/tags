@@ -5,7 +5,7 @@ enumName: CANT_BE_REMOVED_FROM_GAME
 value:
   type: boolean
 
-description: 不可从游戏中移除（受动）。
+note: 不可从游戏中移除（受动）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

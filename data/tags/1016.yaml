@@ -5,7 +5,7 @@ enumName: TREAT_AS_PLAYED_HERO_CARD
 value:
   type: boolean
 
-description: "视为打出英雄牌，触发英雄召唤的完整入场特效"
+note: 视为打出英雄牌，触发英雄召唤的完整入场特效
 
 appearInStaticData: true
 firstSeenBuild: 24769

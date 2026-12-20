@@ -4,7 +4,7 @@ slug: tag-974
 value:
   type: boolean
 
-description: "对手回合生效，冰封王座的服务端老代码在用这个tag大概"
+note: 对手回合生效，冰封王座的服务端老代码在用这个tag大概
 
 appearInStaticData: true
 firstSeenBuild: 23966

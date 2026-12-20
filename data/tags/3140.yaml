@@ -5,7 +5,7 @@ enumName: ACTIVATABLE_MINION_ABILITY_USED_1
 value:
   type: number
 
-description: 可激活随从的第 1 个技能已使用。
+note: 可激活随从的第 1 个技能已使用。
 
 appearInStaticData: false
 firstSeenBuild: 181554

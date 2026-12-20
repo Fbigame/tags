@@ -5,7 +5,7 @@ enumName: WAND
 value:
   type: boolean
 
-description: 魔杖（暗月竞速赛法杖相关内部标记）。
+note: 魔杖（暗月竞速赛法杖相关内部标记）。
 
 appearInStaticData: true
 firstSeenBuild: 29933

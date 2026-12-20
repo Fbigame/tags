@@ -1,12 +1,13 @@
 id: 449
 slug: red-mana-crystals
 enumName: RED_MANA_CRYSTALS
-# GAME_TAG aliases: RED_MANA_GEM
+enumAliases:
+  - RED_MANA_GEM
 
 value:
   type: number
 
-description: 红法力宝石（开发期字段，未见正式使用）。
+note: 红法力宝石（开发期字段，未见正式使用）。
 
 appearInStaticData: false
 firstSeenBuild: 15590

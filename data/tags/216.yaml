@@ -5,7 +5,7 @@ enumName: LOYALTY
 value:
   type: number
 
-description: "战棋/佣兵早期设计字段（随从\"忠诚\"计数）。"
+note: 战棋/佣兵早期设计字段（随从"忠诚"计数）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

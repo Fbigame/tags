@@ -4,7 +4,7 @@ slug: tag-4610
 value:
   type: boolean
 
-description: 仅出现于[三连奖励]相关实体的标记。
+note: 仅出现于[三连奖励]相关实体的标记。
 
 mode: bgs
 

@@ -5,7 +5,9 @@ enumName: TAG_SCRIPT_DATA_NUM_1
 value:
   type: multipurpose
 
-description: 卡牌效果脚本使用的通用参数槽（如"溢出的治疗量"等脚本间传递的数值）。
+description: '{0}/@'
+
+note: 卡牌效果脚本使用的通用参数槽（如"溢出的治疗量"等脚本间传递的数值）。
 
 appearInStaticData: true
 firstSeenBuild: 13921

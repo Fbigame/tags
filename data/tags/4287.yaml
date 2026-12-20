@@ -5,7 +5,7 @@ enumName: BACON_PLAYER_OVERDRAWN_GOLD_NEXT_TURN
 value:
   type: number
 
-description: 酒馆战棋玩家下回合透支金币。
+note: 酒馆战棋玩家下回合透支金币。
 
 appearInStaticData: false
 firstSeenBuild: 221175

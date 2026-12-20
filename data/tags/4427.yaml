@@ -5,7 +5,7 @@ enumName: BACON_HERO_HEROPOWER_QUEST_REWARD_SDN2
 value:
   type: cardDbfId
 
-description: 酒馆战棋英雄技能任务奖励的 SDN2 展示参数。
+note: 酒馆战棋英雄技能任务奖励的 SDN2 展示参数。
 
 appearInStaticData: false
 firstSeenBuild: 228587

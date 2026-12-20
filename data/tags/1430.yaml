@@ -5,7 +5,7 @@ enumName: RULEBOOK
 value:
   type: boolean
 
-description: 规则书（教程/规则引导实体）。
+note: 规则书（教程/规则引导实体）。
 
 appearInStaticData: false
 firstSeenBuild: 35747

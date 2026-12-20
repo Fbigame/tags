@@ -109,7 +109,8 @@ class GenerateTagsTests(unittest.TestCase):
             enum_only = (output / "13.yaml").read_text(encoding="utf-8")
             self.assertIn("enumName: !!str TRUE\n", enum_only)
             self.assertIn("slug: !!str true\n", enum_only)
-            self.assertIn("# GAME_TAG aliases: ORIGINAL_NAME", enum_only)
+            self.assertIn("enumName: !!str TRUE\nenumAliases:\n  - ORIGINAL_NAME\n", enum_only)
+            self.assertNotIn("# GAME_TAG aliases", enum_only)
             self.assertIn("appearInStaticData: false", enum_only)
             static_only = (output / "99.yaml").read_text(encoding="utf-8")
             self.assertIn("slug: tag-99\n", static_only)
@@ -126,6 +127,10 @@ class GenerateTagsTests(unittest.TestCase):
     def test_numeric_slug_remains_a_string(self):
         content = tags.render_tag(47, ["_123"], True)
         self.assertIn("slug: !!str 123\nenumName: _123\n", content)
+
+    def test_render_tag_writes_structured_aliases_in_declaration_order(self):
+        content = tags.render_tag(47, ["ATK", "ATTACK", "TRUE"], True)
+        self.assertIn("enumName: ATK\nenumAliases:\n  - ATTACK\n  - !!str TRUE\n\nvalue:\n", content)
 
     def test_incomplete_static_coverage_leaves_absence_unknown(self):
         with tempfile.TemporaryDirectory() as temp:

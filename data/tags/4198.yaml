@@ -5,7 +5,7 @@ enumName: BACON_TAVERN_SPELL_TOOLTIP
 value:
   type: string
 
-description: 酒馆战棋酒馆法术提示文本。
+note: 酒馆战棋酒馆法术提示文本。
 
 appearInStaticData: true
 firstSeenBuild: 219846

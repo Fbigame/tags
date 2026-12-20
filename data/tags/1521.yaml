@@ -5,7 +5,7 @@ enumName: SUPPRESS_SUMMON_VO_FOR_PLAYER
 value:
   type: boolean
 
-description: 对某玩家静音召唤语音。
+note: 对某玩家静音召唤语音。
 
 appearInStaticData: false
 firstSeenBuild: 39954

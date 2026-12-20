@@ -4,6 +4,6 @@ slug: tag-4953
 value:
   type: boolean
 
-description: 仅出现于一些发动牌等实体的标记。
+note: 仅出现于一些发动牌等实体的标记。
 
 appearInStaticData: true

@@ -4,6 +4,6 @@ slug: anomaly-3209
 value:
   type: unknown
 
-description: 用途未确认的异变标签 3209
+note: 用途未确认的异变标签 3209
 
 appearInStaticData: false

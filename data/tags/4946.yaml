@@ -4,7 +4,7 @@ slug: tag-4946
 value:
   type: boolean
 
-description: 仅出现于{秘密神明}相关实体的标记。
+note: 仅出现于{秘密神明}相关实体的标记。
 
 mode: bgs
 

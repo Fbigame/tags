@@ -5,7 +5,7 @@ enumName: GOLDSPARKLES_HINT
 value:
   type: number
 
-description: 金色火花提示（金色卡牌提示）。
+note: 金色火花提示（金色卡牌提示）。
 
 appearInStaticData: false
 firstSeenBuild: 81706

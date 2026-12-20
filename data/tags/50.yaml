@@ -5,7 +5,7 @@ enumName: CONTROLLER
 value:
   type: entityReference
 
-description: 当前控制者（玩家 id）。
+note: 当前控制者（玩家 id）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

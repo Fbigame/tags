@@ -5,7 +5,7 @@ enumName: LETTUCE_DISABLE_AUTO_SELECT_NEXT_MERC
 value:
   type: boolean
 
-description: 禁用自动选择下一佣兵。
+note: 禁用自动选择下一佣兵。
 
 appearInStaticData: false
 firstSeenBuild: 93227

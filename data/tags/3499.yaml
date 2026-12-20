@@ -5,7 +5,7 @@ enumName: BACON_TRIPLED_BASE_MINION_ID2
 value:
   type: cardDbfId
 
-description: 酒馆战棋三连后的第 2 个基础随从 ID。
+note: 酒馆战棋三连后的第 2 个基础随从 ID。
 
 appearInStaticData: false
 firstSeenBuild: 198037

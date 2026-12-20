@@ -5,7 +5,7 @@ enumName: PUZZLE
 value:
   type: boolean
 
-description: "标记一个实体为谜题（Puzzle）卡牌。"
+note: 标记一个实体为谜题（Puzzle）卡牌。
 
 appearInStaticData: true
 firstSeenBuild: 25770

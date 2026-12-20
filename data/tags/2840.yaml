@@ -5,7 +5,9 @@ enumName: HAS_ACTIVATE_POWER
 value:
   type: boolean
 
-description: "标记卡牌按钮拥有 Activate 技能。\n酒馆战棋中覆盖 TriggerVisual 的费用隐藏逻辑，使激活费用保持可见。"
+description: "具有发动"
+
+note: "标记卡牌按钮拥有 Activate 技能。\n酒馆战棋中覆盖 TriggerVisual 的费用隐藏逻辑，使激活费用保持可见。"
 
 appearInStaticData: true
 firstSeenBuild: 158725

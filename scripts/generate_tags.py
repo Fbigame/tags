@@ -219,7 +219,8 @@ def render_tag(tag_id: int, names: list[str], in_static_data: bool | None) -> st
     if names:
         lines.append(f"enumName: {yaml_string(names[0])}")
     if len(names) > 1:
-        lines.append(f"# GAME_TAG aliases: {', '.join(names[1:])}")
+        lines.append("enumAliases:")
+        lines.extend(f"  - {yaml_string(alias)}" for alias in names[1:])
     lines.extend(("", "value:", "  type: unknown", "", f"description: {REVIEW_REQUIRED}", ""))
     if in_static_data is not None:
         lines.append(f"appearInStaticData: {str(in_static_data).lower()}")

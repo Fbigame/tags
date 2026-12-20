@@ -5,7 +5,7 @@ enumName: PET_LARGE_XP_TRIGGER_COUNT
 value:
   type: number
 
-description: 大型宠物经验触发计数。
+note: 大型宠物经验触发计数。
 
 appearInStaticData: false
 firstSeenBuild: 221175

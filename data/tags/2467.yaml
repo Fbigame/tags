@@ -4,7 +4,8 @@ slug: tag-2467
 value:
   type: number
 
-description: "目标值公式末端的奖励基础系数。完整公式见 tag 2642。"
+note: 目标值公式末端的奖励基础系数。完整公式见 tag 2642。
+
 mode: bgs
 
 appearInStaticData: true

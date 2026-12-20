@@ -5,7 +5,7 @@ enumName: FROZEN
 value:
   type: boolean
 
-description: "用于描述已经被冻结的状态，而非关键字"
+note: 用于描述已经被冻结的状态，而非关键字
 
 appearInStaticData: true
 firstSeenBuild: 13921

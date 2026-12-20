@@ -1,10 +1,12 @@
 id: 349
-slug: tag-349
+slug: immune-to-spellpower
 
 value:
   type: boolean
 
-description: "ImmuneToSpellpower不受法术伤害影响"
+description: "不受法术伤害影响"
+
+note: 仅用于多段伤害卡牌，每段伤害不受法强影响
 
 appearInStaticData: true
 firstSeenBuild: 3140

@@ -5,7 +5,7 @@ enumName: EMPOWERED_TREASURE
 value:
   type: boolean
 
-description: 已强化宝藏（冒险模式升级后的宝藏标记）。
+note: 已强化宝藏（冒险模式升级后的宝藏标记）。
 
 appearInStaticData: false
 firstSeenBuild: 22611

@@ -5,7 +5,7 @@ enumName: STARTHANDSIZE
 value:
   type: number
 
-description: 开局手牌数（先手 3 / 后手 4）。
+note: 开局手牌数（先手 3 / 后手 4）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

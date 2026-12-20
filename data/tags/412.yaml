@@ -5,7 +5,7 @@ enumName: NUM_FRIENDLY_MINIONS_THAT_DIED_THIS_GAME
 value:
   type: number
 
-description: 本局友方随从死亡总数。
+note: 本局友方随从死亡总数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

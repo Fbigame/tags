@@ -5,7 +5,7 @@ enumName: DORMANT_AWAKEN_CONDITION_ENCHANT
 value:
   type: boolean
 
-description: "dbf 中有 41 张卡牌配置了 DORMANT_AWAKEN_CONDITION_ENCHANT，值均为 1"
+note: dbf 中有 41 张卡牌配置了 DORMANT_AWAKEN_CONDITION_ENCHANT，值均为 1
 
 appearInStaticData: true
 firstSeenBuild: 44222

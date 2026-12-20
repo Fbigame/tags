@@ -4,6 +4,6 @@ slug: unknown-blessing-of-might
 value:
   type: boolean
 
-description: 仅出现于力量祝福等实体的标记
+note: 仅出现于力量祝福等实体的标记
 
 appearInStaticData: false

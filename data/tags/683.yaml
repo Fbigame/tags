@@ -5,7 +5,9 @@ enumName: HIDE_ATTACK
 value:
   type: boolean
 
-description: "3472只隐藏数值，683还会隐藏图标"
+description: "隐藏攻击力"
+
+note: 3472只隐藏数值，683还会隐藏图标
 
 appearInStaticData: true
 firstSeenBuild: 22611

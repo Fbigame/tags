@@ -5,7 +5,7 @@ enumName: FREEZE
 value:
   type: boolean
 
-description: "这是关键字而非冻结状态"
+note: 这是关键字而非冻结状态
 
 appearInStaticData: true
 firstSeenBuild: 3140

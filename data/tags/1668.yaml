@@ -5,7 +5,7 @@ enumName: LETTUCE_IS_COMBAT_ACTION_TAKEN
 value:
   type: boolean
 
-description: 佣兵是否已执行战斗动作。
+note: 佣兵是否已执行战斗动作。
 
 appearInStaticData: false
 firstSeenBuild: 93227

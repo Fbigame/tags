@@ -4,7 +4,7 @@ slug: tag-251
 value:
   type: enum
 
-description: "AttackVisualType 攻击特效"
+description: "攻击特效"
 
 appearInStaticData: true
 firstSeenBuild: 3140

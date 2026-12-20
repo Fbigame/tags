@@ -5,7 +5,7 @@ enumName: BACON_SHOW_HEROPOWER_BUDDY_AS_EVOLVING_BIG_CARD
 value:
   type: boolean
 
-description: 英雄技能伙伴以进化大卡展示。
+note: 英雄技能伙伴以进化大卡展示。
 
 mode: bgs
 

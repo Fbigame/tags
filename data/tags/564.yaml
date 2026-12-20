@@ -5,7 +5,9 @@ enumName: STAMPEDE
 value:
   type: boolean
 
-description: "狂奔标记（猎人\"狂奔\"相关；疑同 414 上膛类 buff 标记）。"
+description: "奔踏状态标记"
+
+note: 狂奔标记（猎人"狂奔"相关；疑同 414 上膛类 buff 标记）。
 
 appearInStaticData: false
 firstSeenBuild: 18336

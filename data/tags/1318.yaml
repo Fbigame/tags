@@ -5,7 +5,7 @@ enumName: SMART_DISCOVER_DEBUG_ENTITY_1
 value:
   type: boolean
 
-description: “智能发现”调试字段：候选实体 1。
+note: “智能发现”调试字段：候选实体 1。
 
 appearInStaticData: false
 firstSeenBuild: 32708

@@ -5,7 +5,7 @@ enumName: NUM_FRIENDLY_MINIONS_THAT_DIED_THIS_TURN
 value:
   type: number
 
-description: 本回合友方随从死亡数。
+note: 本回合友方随从死亡数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

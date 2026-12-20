@@ -5,7 +5,7 @@ enumName: PROTECTING
 value:
   type: boolean
 
-description: 随从当前正作为嘲讽者拦截攻击。
+note: 随从当前正作为嘲讽者拦截攻击。
 
 appearInStaticData: false
 firstSeenBuild: 13921

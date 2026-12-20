@@ -5,6 +5,6 @@ enumName: ULDIR_QUARANTINE_PIP_UNHOLY
 value:
   type: number
 
-description: 奥杜尔检疫追踪器与血/冰/邪计数点。
+note: 奥杜尔检疫追踪器与血/冰/邪计数点。
 
 appearInStaticData: false

@@ -5,7 +5,7 @@ enumName: REVEAL_CHOICES
 value:
   type: boolean
 
-description: 抉择/发现时向对手展示选项。
+note: 抉择/发现时向对手展示选项。
 
 appearInStaticData: false
 firstSeenBuild: 23966

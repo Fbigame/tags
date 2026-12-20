@@ -5,7 +5,7 @@ enumName: ZOMBEAST_DEBUG_CURRENT_BEAST_DATABASE_ID
 value:
   type: cardDbfId
 
-description: 当前野兽 dbf id / 当前迭代 / 最大迭代。
+note: 当前野兽 dbf id / 当前迭代 / 最大迭代。
 
 appearInStaticData: false
 firstSeenBuild: 23966

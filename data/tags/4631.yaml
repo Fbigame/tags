@@ -4,5 +4,6 @@ slug: tag-4631
 value:
   type: boolean
 
-description: 仅出现于大地母亲之眼等实体的标记。
+note: 仅出现于大地母亲之眼等实体的标记。
+
 firstSeenBuild: 237510

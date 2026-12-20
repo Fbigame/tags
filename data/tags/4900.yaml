@@ -4,6 +4,6 @@ slug: tag-4900
 value:
   type: boolean
 
-description: 与传送门传递相关的标记。
+note: 与传送门传递相关的标记。
 
 appearInStaticData: true

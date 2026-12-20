@@ -5,7 +5,7 @@ enumName: ALONE_RANGER
 value:
   type: boolean
 
-description: 独行游侠（猎人体系标记）。
+note: 独行游侠（猎人体系标记）。
 
 appearInStaticData: false
 firstSeenBuild: 189017

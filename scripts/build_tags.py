@@ -43,10 +43,17 @@ def validate_order(tag):
         raise ValueError("history 应按 build 升序排列，同一 build 的变化需合并")
 
 
+def validate_aliases(tag):
+    aliases = tag.get("enumAliases", [])
+    if "enumName" in tag and tag["enumName"] in aliases:
+        raise ValueError("enumAliases 不能包含 enumName")
+
+
 def build(source: Path, version: str) -> tuple[bytes, list[int]]:
     tag_validator, dataset_validator = validators()
     tags = []
-    seen = {key: {} for key in ("id", "slug", "enumName")}
+    seen = {key: {} for key in ("id", "slug")}
+    seen_enum_names = {}
     errors = []
     pending = []
     missing = todo = 0
@@ -59,6 +66,7 @@ def build(source: Path, version: str) -> tuple[bytes, list[int]]:
             tag_validator.validate(tag)
             json.dumps(tag, allow_nan=False)
             validate_order(tag)
+            validate_aliases(tag)
         except ValidationError as exc:
             errors.append(f"{path} {exc.json_path}: {exc.message}")
             continue
@@ -73,6 +81,12 @@ def build(source: Path, version: str) -> tuple[bytes, list[int]]:
                 previous = index.setdefault(tag[key], path)
                 if previous != path:
                     errors.append(f"{path}: {key} {tag[key]!r} 与 {previous} 重复")
+        names = [("enumName", tag["enumName"])] if "enumName" in tag else []
+        names += [("enumAliases", alias) for alias in tag.get("enumAliases", [])]
+        for key, name in names:
+            previous = seen_enum_names.setdefault(name, path)
+            if previous != path:
+                errors.append(f"{path}: {key} {name!r} 与 {previous} 重复")
 
         if pending_review:
             pending.append(tag["id"])

@@ -5,7 +5,7 @@ enumName: EXTRA_MINION_DEATHRATTLES_BASE
 value:
   type: number
 
-description: 亡语触发多次的引擎计数。
+note: 亡语触发多次的引擎计数。
 
 appearInStaticData: false
 firstSeenBuild: 13921

@@ -5,7 +5,7 @@ enumName: CANT_BE_TARGETED_BY_SPELLS
 value:
   type: boolean
 
-description: 不可被法术指定为目标。
+note: 不可被法术指定为目标。
 
 appearInStaticData: false
 firstSeenBuild: 3140

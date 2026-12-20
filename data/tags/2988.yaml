@@ -5,7 +5,7 @@ enumName: NEXT_OPPONENT_TEAMMATE_PLAYER_ID
 value:
   type: entityReference
 
-description: 下一个对手队友的玩家 ID。
+note: 下一个对手队友的玩家 ID。
 
 appearInStaticData: false
 firstSeenBuild: 198037

@@ -5,7 +5,7 @@ enumName: BACON_MEDIVAC_TOOLTIP
 value:
   type: string
 
-description: 酒馆战棋医疗运输机提示文本。
+note: 酒馆战棋医疗运输机提示文本。
 
 appearInStaticData: true
 firstSeenBuild: 216423

@@ -4,7 +4,7 @@ slug: tag-1279
 value:
   type: deckId
 
-description: "英雄难度boss绑定套牌"
+description: "英雄难度Boss绑定套牌"
 
 appearInStaticData: true
 firstSeenBuild: 30795

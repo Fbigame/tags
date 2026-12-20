@@ -5,7 +5,7 @@ enumName: OUROBOSDEATHRATTLE
 value:
   type: boolean
 
-description: 乌洛波洛斯亡语（陨烬蛇相关）。
+note: 乌洛波洛斯亡语（陨烬蛇相关）。
 
 appearInStaticData: false
 firstSeenBuild: 203120

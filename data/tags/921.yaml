@@ -5,7 +5,9 @@ enumName: VOODOO_LINK
 value:
   type: entityReference
 
-description: "在战场上两个随从之间建立双向链接，用于 UI 视觉效果（连线 spell）。带有此 tag 的实体通过 tag 值（一个 entity ID）指向与之链接的另一个实体。"
+description: "巫毒链接"
+
+note: 在战场上两个随从之间建立双向链接，用于 UI 视觉效果（连线 spell）。带有此 tag 的实体通过 tag 值（一个 entity ID）指向与之链接的另一个实体。
 
 appearInStaticData: true
 firstSeenBuild: 23966

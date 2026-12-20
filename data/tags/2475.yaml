@@ -4,7 +4,6 @@ slug: tag-2475
 value:
   type: boolean
 
-description: UNKNOWN2475
 mode: bgs
 
 appearInStaticData: true

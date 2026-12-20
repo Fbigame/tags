@@ -5,7 +5,7 @@ enumName: MAXRESOURCES
 value:
   type: number
 
-description: 曾达到的最大法力水晶数（如古夫·血松的+法力上限效果）。
+note: 曾达到的最大法力水晶数（如古夫·血松的+法力上限效果）。
 
 appearInStaticData: false
 firstSeenBuild: 13921

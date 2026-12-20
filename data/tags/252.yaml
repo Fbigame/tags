@@ -5,6 +5,6 @@ enumName: CardTextInPlay
 value:
   type: localizedString
 
-description: 卡牌在场上的显示文本（区别于手牌文本）
+note: 卡牌在场上的显示文本（区别于手牌文本）
 
 appearInStaticData: false

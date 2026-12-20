@@ -5,7 +5,7 @@ enumName: STUDY
 value:
   type: boolean
 
-description: "研习（\"研习\"关键字相关标记）。"
+note: 研习（"研习"关键字相关标记）。
 
 appearInStaticData: true
 firstSeenBuild: 53261

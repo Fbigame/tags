@@ -5,7 +5,7 @@ enumName: HAS_FROST_PLAGUE
 value:
   type: boolean
 
-description: 实体身上带有冰霜瘟疫。
+note: 实体身上带有冰霜瘟疫。
 
 appearInStaticData: false
 firstSeenBuild: 158725

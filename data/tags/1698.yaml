@@ -5,7 +5,7 @@ enumName: LETTUCE_ABILITY_TILE_VISUAL_ALL_VISIBLE
 value:
   type: boolean
 
-description: 佣兵技能格视觉对所有玩家可见。
+note: 佣兵技能格视觉对所有玩家可见。
 
 appearInStaticData: false
 firstSeenBuild: 93227

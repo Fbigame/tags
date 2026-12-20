@@ -5,7 +5,7 @@ enumName: STEADY_SHOT_CAN_TARGET
 value:
   type: boolean
 
-description: 猎人技能可打随从的标记。
+note: 猎人技能可打随从的标记。
 
 appearInStaticData: false
 firstSeenBuild: 13921

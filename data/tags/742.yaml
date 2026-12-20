@@ -5,7 +5,7 @@ enumName: OVERRIDE_EMOTE_2
 value:
   type: localizedString
 
-description: 皮肤/特殊英雄替换默认快捷表情的文本引用。
+note: 皮肤/特殊英雄替换默认快捷表情的文本引用。
 
 appearInStaticData: false
 firstSeenBuild: 18792

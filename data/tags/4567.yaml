@@ -5,7 +5,7 @@ enumName: BACON_PIRATE_BUFFATKVALUE
 value:
   type: number
 
-description: 酒馆战棋海盗攻击力加成值。
+note: 酒馆战棋海盗攻击力加成值。
 
 appearInStaticData: false
 firstSeenBuild: 235290
